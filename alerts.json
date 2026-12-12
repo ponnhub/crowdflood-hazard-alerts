@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-12T04:10:30Z",
+ "updated_at": "2026-12-12T19:37:16Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -16,19 +16,86 @@
   "other"
  ],
  "counts": {
-  "flood": 12,
+  "flood": 9,
   "flash_flood": 1,
-  "storm": 9,
-  "landslide": 11,
-  "earthquake": 8,
-  "wildfire": 1,
+  "storm": 12,
+  "landslide": 3,
+  "earthquake": 6,
+  "wildfire": 0,
   "drought": 5,
-  "pm25": 17,
-  "heat": 0,
+  "pm25": 26,
+  "heat": 1,
   "tsunami": 0,
-  "other": 1
+  "other": 0
  },
  "items": [
+  {
+   "title": "ผู้ว่าฯ นราธิวาส แจ้งเตือนประชาชนทั้ง 13 อำเภอ เฝ้าระวังฝนตกหนัก 12–15 ธันวาคม 2569",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "NBT CONNEXT",
+   "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96ZVBSZHVnbHI4d0YzWkEwanh3NkxGdHBXZ003VzVhVzJBWnVKWlpLRFRONl9FR2Vvd09GRk40d0dRLV9kVWVLNHBGUXBjSnJPa1NZeFpka3VrOE9CZFdfdmJxUlVFWUdkbU1pSlVLTQ?oc=5",
+   "time": "2026-12-12T16:36:43Z",
+   "location": null,
+   "id": "32647118fa6dce3f",
+   "area": {
+    "code": "TH96",
+    "level": "province",
+    "name": "จ.นราธิวาส",
+    "bbox": [
+     101.371,
+     5.733,
+     102.093,
+     6.632
+    ]
+   }
+  },
+  {
+   "title": "ธันวาฯ แต่ร้อนตับแตก! เพจดังเปิดพื้นที่อากาศร้อนจัด เตือนภัยฮีตสโตรก",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "heat",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "มุมข่าว",
+   "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zMFlGWnZuM1VnZTVwZllkbDJhWTRSMEpmV2NlbGxMMjlmNGwxM1AwaTBjalpVUk00dmdIdVFMSjB0cWhuMU16WllrX2hXY3VobmVZSQ?oc=5",
+   "time": "2026-12-12T12:25:25Z",
+   "location": null,
+   "id": "79d2b0f92c3a87a3"
+  },
+  {
+   "title": "รับมือฝุ่น PM2.5 มาเร็วจากเอลนีโญ ‘เอกนิติ’ สั่ง 25 จังหวัดเชื่อมระบบแจ้งเตือนตรงถึงมือถือผู้ว่าฯ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxZFRtTTVweVprdUkyVWROV3JWaHVnWnNCWmZYaXZVbmU5cGR0bWJCTTNQV1BVTXFQNTB4NWNFYmR6bjVRNkxzM3dRWHlreDk0aTI0RExn?oc=5",
+   "time": "2026-12-12T06:45:19Z",
+   "location": null,
+   "id": "507498d053894df2"
+  },
+  {
+   "title": "'เอกนิติ'ถกด่วนรับมือฝุ่น PM2.5 เร่งแจ้งเตือน ปชช.ถึงโทษ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "Head Topics",
+   "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQmwyU29UTVc1YTdjemxJWVhFSVJDRFhGbWxsRnBYdkdMQVU5dTQwbENGZ2VvenZieF93Y1NpcktFMlFkVDFWSGRJcmpUaEtqMFc3SldxRTVVbTJ0M2t1SkUtWmpZdFY3MHljSlBB?oc=5",
+   "time": "2026-12-12T06:36:00Z",
+   "location": null,
+   "id": "f6eff32fa77ac455"
+  },
   {
    "title": "‘เอกนิติ’ ถกด่วนรับมือฝุ่น PM2.5 ภาคกลาง 17 จว. ชี้ปีนี้มาไวพิษเอลนีโญ สั่ง GISTDA พัฒนาระบบแจ้งเตือนเด้งตรงถึงผู้ว่าฯ",
    "summary": "",
@@ -44,18 +111,18 @@
    "id": "821542fd1670068d"
   },
   {
-   "title": "กรมอุตุฯ เตือน 6 จังหวัดใต้ฝนตกหนัก เหนืออุณหภูมิลด 1-2 องศา กทม.ฝน 20% | ข่าวหุ้นธุรกิจ",
+   "title": "สภาพอากาศวันนี้ กรมอุตุฯ เตือน ภาคใต้ฝนตกหนัก ส่วนภาคเหนือเย็นลง 1-2 องศา",
    "summary": "",
    "category": "news",
    "hazard_type": "storm",
    "severity": "high",
    "urgent": true,
    "official": true,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpTF95QUN4WnJrTjAycHdZRFZEZ0ZiUWZVMEJqYkNUbWE2WU1Yc3ZaZE5XeFZKSm1pQ2dqRU5ESEp5bTlWcVZseG1LaVctcEJMbGhfU1JR?oc=5",
-   "time": "2026-12-12T03:03:48Z",
+   "source": "Sanook",
+   "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sTHZya0NQSllPMWtvUHRiUV84VDdLR2V4c2JFMlpYTEhlSDNrN05zeXE2QXRPSEw3T1JTRVFmNHg5eFJCblpPeGlINHo?oc=5",
+   "time": "2026-12-12T00:53:32Z",
    "location": null,
-   "id": "a54f623f55b0c16e"
+   "id": "80b9470b5f72be12"
   },
   {
    "title": "กรมอุตุฯ ประกาศ ฉ.9 ภาคใต้รับมือฝนตกหนัก 12-15 ธ.ค.",
@@ -79,7 +146,7 @@
    "severity": "high",
    "urgent": true,
    "official": true,
-   "source": "thansettakij",
+   "source": "Thansettakij",
    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05ZlhEal82OFRzdzJvdUJrR19UaU9peE5ubkJla01UREx2VVRxRXRyUEV0TXBSWFAxcHY5UEpWdjhVTngzN0x2YnlRcmt2ck0tNC1yUXByVHQtLU93?oc=5",
    "time": "2026-12-11T11:48:00Z",
    "location": null,
@@ -128,32 +195,378 @@
    "id": "d92ad5a890a11904"
   },
   {
-   "title": "เตือนภัยน้ำท่วมฉับพลันและดินถล่มในจังหวัดฮาติ๋งและจังหวัดกวางตรี",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "high",
-   "urgent": true,
-   "official": true,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX0FnMEp5YTdyNHdDSF80YlR1UVVoendQS3JKbnNlaWl3NnpPblc0S1J5R0N2MHNjWk5NNHpVU2tKYXhDNnM1eGV2Rl9RTFlVazR0dzFBTjZnUERQVkE0dnMyVDc4QVE5UWozT2pPQ1JqSXpsZDR3dXE3NmFsY3JCa0xDT1V3MVQ0?oc=5",
-   "time": "2026-12-10T08:00:00Z",
-   "location": null,
-   "id": "111dee478e79e9a9"
-  },
-  {
-   "title": "กรมอุตุนิยมวิทยา. . สรุปประกาศฉบับที่ 6 พื้นที่ไหนได้รับผลกระทบบ้าง?\n⛈️ ช่วงวันที่ 10-11 ธ.ค.69 \nอีสาน ตะวันออก กลาง กรุงเทพฯและปริมณฑล\nระวัง!! ฝนฟ้าคะนอง ลมกระโชกแรง\n⛈️ ช่วงวันที่ 12-15 ธ.ค.69 \nภาคใต้ฝนเพิ่มขึ้นและมีฝนตกหนักบางแห่ง\n\n#กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+   "title": "สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 31 จังหวัด เตือน ฝนถล่มหนัก ลมแรง",
    "summary": "",
    "category": "news",
    "hazard_type": "storm",
    "severity": "high",
    "urgent": true,
    "official": true,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMijAdBVV95cUxOVW9QRmVIeldkcDZsSVpnclViMGRDUUs5VldYTEhfWktjWllQaU84SVpaamwtQ0NZeXQxY3FnbzFCVVNvdFZFMy1YM1dmdzRuWEhUbDNBYzVCU1MyOVZJQXB4bmNXbEtXV1pRUG5LWkdhZ0ZlajVmOXFSZUc0LUtkYXJHYVpTRnYydFlNZE5rRDc2dWp0VlZHZkxCMExuTUozZl85NWhTc2tuN1FiVi05ZS15Tlg5U0RTSnlmZFM0aVM1VlZfMUx0bkxkNXN1RGlTVU5aeXFuX044ZElTZ2NQdDkteW9QRDdLMWFrQm9sUXJBWmNMajlzUWYtU0dGMldNZWxPMkZFVzFuUEJtRVU0RENCX2ZiOG9ZNXlOdEY3R05lM0VrWDBnbk9DVGN5TEpXYWZERXlPMVVmYTdpTEt6bW91NVBaOG5BNkp3a3dMZVhHSWREQnhVcHFGck9YQ2NNVG1uME84dGxlcFNyeFRUVTkzSUs5OXhQZk5sTkJKQk1xWE83R1VBS0VVOEZIWWcwLWJSUVZZNWU3Vmxyb01VMTIwSWpmcFZxQURRYWs3UFViV1MwRzg0LWdBamxhaWszbVU4UHNrWmVPVHk3U1VDWHhSRHdRTGU2Z2J6TmxncHFocnp2d3RMTDdrOFljbWt4eWotNEpEeDBtN2hjTG5KU3NSNXl6U3VIaEFIa2FEQUxHaUFCbk9pQW1Ec2NCMmdSUnRJdzVJenJkdVV3MjhRVS1ZbHRYUW1mX09SRGJXM0xsd29FbjhUd1RiU2NUMDNOaGxJOWlPajlZSnhnUUk4WXh0QWx2U2xNTE04Tk5kdGk3YU5ZT0Jwd1hPaDA4eUJ1VmFaZTN3NWkteER3NEFQU3RqVnhBaWxOYllnYVpCMmlvRkZWWmpsOW1jbVNEVlBGbWtQLUl3SzNHa0hXcjJVdUpNRVlRMk9MSk5wRUxDODhlVUZ2dWx2VklXQnhaNWEwMDhTR3JKbmRzMnlScW5JY05LMF9DR3dGQ1BWNzh6N2FfbjZTSFByMUVWVWROTDl3RVo5M2dhUVZCN2c5MElZV0RGRHZyZmdpMVYxNU40VGM2SHk4OXpjVC1oUHNhWG03NWEyU1hYWnZDYXRKYmh3SnpCbFNvdEstclA1U3RCWDNwMHhZUjZ2bVg3SFZDeUptLW9NZFhsR1FXam5jbHNGS2VxX21iQmpDZjMzYw?oc=5",
-   "time": "2026-12-10T04:36:40Z",
+   "source": "ข่าวสด",
+   "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pcUZRbUhrMGcwSkJuYXl5X3dEWEgyUlVibTN3cFBVRFFqMVp3LUFGVzYyRDVxRnpXM3BfT3A2WUl2elRQMUEyc0JPd3BsX3pfT0pZWjR6OUVObVk0SEhBVW4xUQ?oc=5",
+   "time": "2026-12-10T23:39:00Z",
    "location": null,
-   "id": "277e68d021c32578"
+   "id": "2c37b9876b83117d"
+  },
+  {
+   "title": "ฝุ่นมาเร็วกว่าปกติ! รัฐบาลสั่ง 25 จังหวัด รับมือ PM2.5",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "ททบ. 5",
+   "source_url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxQV21wbmM1Z2JOcWtpZHBhUDJXMGU0VlA3eGRwQXhmbndvVG9mLVd3NkFvRE5UdXRpMXpmb1lTMGJJQTRBMlpKdXdvX3hwa3FzTFNfWV83bE9ianMzSGVHT0xHWC0zUDE0TTdHeHh5SVhGZDVLNHo3ZU5IUDFzMFNieHFOUUFOczF6SzlmWjg0TFI3Q293M3d3N2VEbGhza3NjOFdBZWF3SUVRSGdnNDRTQ3p0QmhLajBzMGpQanh3RVAyYUNSRl9MLUZrX25QWnNvR2hzMmhnUEJkWVJZNm1iX0JadkNBMktyUXh6b2tKLWRyY1RZenZ0b3NYVHVXZlU2VXJWc05NQWsxS3dTUjFxVGptaDdxa2JfNVpZNkU3VlVaanR5WXFzbFRQdzFPcEJqanJlQTB5Y2dvMldSaHBqTHZxMWhjdFJJcVlhVFNxYndmV25JdUk1Q3Q0T2dOTUN3bzdBeHhsU05kdDkxVXQyZVkyZ3VvNjFSa3FxS3FTbDNMS1dmSi0wNzNVemItblJnQ2hrZG9aM01ybW91bXZHNi0tRUtXaDNTdGtkNnFnaEd6QnlPb3duN1RZNzZMTE9QQUtrcU1iR0JIX040UkNhNlpGT0R0SmdpYWdOOFotcmgyNkR5MGdMVjl0Vk92SjViSHFMYXI2bWduZXZEQlB0RUhJWVlJLWhCVGtSMmN1QnpRZkxkS1JFQy1HZVcwUDI0SmxyQjZEMnRrdTV3Zk9hcElmemRJTEp6dXZNVktER2dYQkJha0RVZlR3?oc=5",
+   "time": "2026-12-12T18:40:24Z",
+   "location": null,
+   "id": "8bb9806fb03091d2"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 1.8 ประเทศเมียนมา (Myanmar)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.เมือง จ.แม่ฮ่องสอน ประมาณ 81 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17565",
+   "time": "2026-12-12T16:38:01Z",
+   "magnitude": 1.8,
+   "location": {
+    "name": "ประเทศเมียนมา (Myanmar)",
+    "lat": 19.704,
+    "lng": 97.326,
+    "precision": "epicentre"
+   },
+   "id": "56a3f2a2ef1c5656"
+  },
+  {
+   "title": "PM2.5 มาเร็วกว่าปกติจากเอลนีโญ \"เอกนิติ\" ชง ครม. 3 มาตรการ \"ช่วยไทยพลัส\" ลดฝุ่นจากยานพาหนะ เตรียมเปิดตัว 4 ม.ค. 70",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "RYT9",
+   "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PNFF2VEdCZTJDUExjSkFrcTBwcVp4U3dIbXl3cThtYjk0aWRfa1pKT0VOZVV1UTkxZ0pxNEwwV0Z5SlR6TjJwYjdR?oc=5",
+   "time": "2026-12-12T13:29:52Z",
+   "location": null,
+   "id": "5f1647611a46ee6d"
+  },
+  {
+   "title": "“ปิยะรัฐชย์” ลงพื้นที่น่าน สั่งเร่งฟื้นฟูฝายน้ำย่างหลังอุทกภัย เพิ่มประสิทธิภาพการบริหารจัดการน้ำท่วม - น้ำแล้ง พร้อมดูแลพื้นที่เกษตรกว่า 4,000 ไร่",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "banmuang.co.th",
+   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTZ3N3VEMyTk5NNlFFOFlYZWhJUTh4czhvUDY2aEJIYlRUMzA1d1FBUzk5V29iZ3BjZEpYdTk1eG9hVy00WkcxM3FLWEhTb09OM1lmbnI1T1ZEQQ?oc=5",
+   "time": "2026-12-12T13:22:00Z",
+   "location": null,
+   "area": {
+    "code": "TH55",
+    "level": "province",
+    "name": "จ.น่าน",
+    "bbox": [
+     100.337,
+     18.013,
+     101.354,
+     19.63
+    ]
+   },
+   "incident_id": "fr_news_73d140c4eb3091e43807",
+   "id": "73d140c4eb3091e4"
+  },
+  {
+   "title": "ฝุ่น PM2.5 เย็นนี้ พุ่งเกินมาตรฐาน 15 พื้นที่ - กทม. ขอความร่วมมือ WFH 14-15 ธ.ค.",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "bangkokbiznews",
+   "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qWTdWWU1Tb0M3bEtzR2hOVXg4RHQ2THFLcEkwM0lRZUNETkJoc2tOaVFIWHkxVVVjcTFXTThYSzB5aURtbkd2amtfNmUtcUQ3cjhhcHJCRi0wcjNZTXF0TVdaZXhFUQ?oc=5",
+   "time": "2026-12-12T12:02:08Z",
+   "location": null,
+   "id": "3a18ef5f423b1f47",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 1.7 ประเทศลาว (Laos)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ บ้านน้ำช้าง ต.ขุนน่าน อ.เฉลิมพระเกียรติ จ.น่าน ประมาณ 52 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17564",
+   "time": "2026-12-12T10:42:23Z",
+   "magnitude": 1.7,
+   "location": {
+    "name": "ประเทศลาว (Laos)",
+    "lat": 19.994,
+    "lng": 101.06,
+    "precision": "epicentre"
+   },
+   "id": "ee2e767fb37c15b6"
+  },
+  {
+   "title": "ฝุ่น PM2.5 สูง อย่าหยุดขยับ! กรมอนามัยชวนปรับกิจกรรมทางกาย เช็กฝุ่นก่อนออกกำลังกาย",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "สำนัก สารนิเทศ",
+   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZdFA5dmtnejFGUGRaVnZLMGVwcGxmempFUFBPdldiV1ZMSU9CRjJNVjhtcXJ6ODB5YTA0VFVuaXFMS3hYRGRFRmxITDFpNFdHNmlGZzZ2UU03Zw?oc=5",
+   "time": "2026-12-12T09:53:22Z",
+   "location": null,
+   "id": "5ae854b50080f200"
+  },
+  {
+   "title": "12 เขตกทม.ค่าฝุ่น PM2.5 เกินมาตรฐาน “ประเวศ” สูงสุด 45 มคก.",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "THE BETTER",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CRzdwS2ctZEhOSm0xYkRHdFppV0tDVFVSS0pOM0dMRGZHS3JhRjJpb0M0RVZQRC1BZHdGUDlrT01uZlZlQTlhdnFoMHFoMEtVSWo3UlF3?oc=5",
+   "time": "2026-12-12T09:51:20Z",
+   "location": null,
+   "id": "86907a710b7a8dea",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
+   "title": "“เอกนิติ” เร่งแก้ฝุ่น PM2.5 ดัน “ช่วยไทยพลัส” รถเก่าแลกใหม่ ลดมลพิษจากน้ำมัน | ข่าวหุ้นธุรกิจ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5keHRUNUtFOEFRNEdva1dsUGxQVU5aVnhsdnNEOW9uaXpTOHl2ZnlRXzZ3WWVWVi1vRTBsa1Z3THBfVFZUVGhNbFZpeTc4QXBhdFRtVnBR?oc=5",
+   "time": "2026-12-12T09:16:51Z",
+   "location": null,
+   "id": "e71dd988d5aa439b"
+  },
+  {
+   "title": "รองนายกฯ “เอกนิติ” วางมาตรการเชิงรุกสู้ฝุ่น PM2.5 ภาคกลาง ชู Checklist เตรียมพร้อมทุกพื้นที่ พร้อมเดินหน้า “ช่วยไทยพลัส” ลดมลพิษจากภาคยานยนต์ | สวพ.FM91",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVDVKc2l1S29mTTZ6SG0xdExBU09hWVk2UjFWc0dDejI5NW01NEpTczVvOTJaSXZ2OUtyMy1tbHNTdmNkSHpPN2dZSXNJYjhmVHktR2xRTWNTekozVTlkRXBVVGQ1R1Bfc29PaVJxT0pZVGRNMkpEU1B5WWlreUppYjR4N1BxOVBH?oc=5",
+   "time": "2026-12-12T08:51:00Z",
+   "location": null,
+   "id": "2957c3105709eb5e"
+  },
+  {
+   "title": "สพฐ. สั่งสถานศึกษาเฝ้าระวังเข้ม ฝุ่น PM2.5 เกินค่ามาตรฐานในหลายพื้นที่ | The Bangkok Insight",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyRDVZMS1zb0xZcXJ4SWZydnhkd29RS1FCcmxqVU5SbUJJYzNDMERiU0J2Mjl3YUlBM2NfdkZwSmdtWjk0RGFRSHFvWUFVd2RFUDFPUTFB?oc=5",
+   "time": "2026-12-12T08:40:13Z",
+   "location": null,
+   "id": "d588971aaebc13e4"
+  },
+  {
+   "title": "คาหนังคาเขา รถบรรทุก ลอบปล่อยของเหลวต้องสงสัย ลงท่อระบายน้ำริมถ.ศรีนครินทร์ หวั่นเป็นสารพิษ",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "ข่าวสด",
+   "source_url": "https://www.khaosod.co.th/special-stories/news_10501104",
+   "time": "2026-12-12T08:05:33Z",
+   "location": {
+    "name": "ถนนศรีนครินทร์",
+    "lat": 13.72,
+    "lng": 100.645,
+    "precision": "road"
+   },
+   "incident_id": "fr_rss_4703b1fd9c9f01b5f9dd",
+   "id": "4703b1fd9c9f01b5"
+  },
+  {
+   "title": "เชียงใหม่เริ่มอ่วม ค่าฝุ่น PM 2.5 ขยับเกินมาตรฐาน 19 จุด ผู้ว่าฯ สั่งคุมเข้มห้ามเผา",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Thairath.co.th",
+   "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DVXVic2J1TVpBc05nSkpjRlU1dndXV2J6b2tLTWo5N1BqTWFwb0lIUGI5b29sd0k2dDk5dnR5TFQ0eDFLWFdYTVdoVC0zTXpyUS1QRkJ2QmoxUE1UVzBJLQ?oc=5",
+   "time": "2026-12-12T07:59:51Z",
+   "location": null,
+   "id": "5c86ecf30d61696e",
+   "area": {
+    "code": "TH50",
+    "level": "province",
+    "name": "จ.เชียงใหม่",
+    "bbox": [
+     98.01,
+     17.244,
+     99.571,
+     20.147
+    ]
+   }
+  },
+  {
+   "title": "UPDATE:​ ‘ชัชชาติ’ เผยค่าฝุ่น PM2.5 รายชั่วโมงเริ่มลดลง เตือนเฝ้าระวังสะสมอีกระลอก 14-16 ธ.ค. นี้\n\nวันนี้ (12 ธันวาคม) ชัชชาติ สิทธิพันธุ์ ผู้ว่าราชการกรุงเทพมหานคร ลงพื้นที่ติดตามสถานการณ์ฝุ่นละอองขนาดเล็ก PM2.5 ณ ศูนย์ข้อมูลคุณภาพอากาศกรุงเทพมหานคร พร้อมรายงานผ่านการถ่ายทอดสดว่า ภาพรวมค่าฝุ่นที่ตรวจวัดเป็นรายชั่วโมงเริ่มมีแนวโน้มลดลง ขณะที่ค่าฝุ่น PM2.5 เฉลี่ย 24 ชั่วโมงของ\n\nกรุงเทพมหานคร อยู่ที่ 36.8 ไมโครกรัมต่อลูกบาศก์เมตร โดยพื้นที่ส่วนใหญ่อยู่ในระดับสีเหลืองถึงสีส้ม มีเพียงบางพื้นที่ฝั่งตะวันออก เช่น เขตหนองจอกและเขตลาดกระบัง ที่อยู่ในระดับสีเขียว ส่วนพื้นที่ชั้นในบางแห่ง เช่น เขตปทุมวันและเขตยานนาวา ยังคงมีค่าฝุ่นเกินมาตรฐาน\n\nชัชชาติ อธิบายเพิ่มเติมว่า สาเหตุที่ค่าเฉลี่ย 24 ชั่วโมงยังคงอยู่ในระดับสูง แม้ค่าฝุ่นรายชั่วโมงจะเริ่มปรับตัวลดลงแล้ว เป็นเพราะตัวเลขเฉลี่ยดังกล่าวยังคำนวณรวมปริมาณฝุ่นที่สะสมสูงจากช่วงวันก่อนหน้า จึงต้องใช้ระยะเวลาในการทยอยปรับลดลง สำหรับพื้นที่ชั้นในที่ยังมีค่าฝุ่นสูง ประเมินเบื้องต้นว่าการจราจรเป็นปัจจัยหลัก ประกอบกับสภาพอากาศในช่วงกลางคืนที่ระบายได้จำ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMi8AZBVV95cUxOVXVmTHdHMmxnTXJ1anBhT3FTTmNuSzg4dTlfM2ljMkU4OEFxa0lVaXhvYUJvWW95eTE5c0dUeDd3c2sxMDRJNEctTVNLNHpqNm8tRVJuYUZGUWthSm5IM1l2WmVnejE0QmR5NlFORkRKTG1TWlhxZi14VlpCVFJXanNDQjdOVmpKdmZjazhFQ3N0UzRxdi05QWN3d18wMEpOWTExcVhLdDN6QUtYTlk2S1dpQVZWRERpM1FWQzVVVWtObFQ1SXRhdlc5eUJMcUo1ZUxydzhhcmxTaUZPWld2S1I1OG5JY2dSNUUtT0FmdkhUQy1kTjF4eUpGWXhFeHNBSk85dUFCZWJZUFY3QVV0bDlFbTlDOEhxbmY2ZzZrWlV4b1Ywb09ENkY0VmZHc2lqbVAzNEkwdEs2V3pMSWFuajUyblhKb1g0OTEwZXlWeVhVcmdHQVhVUFlxeUxLSlVyNWJHWFRkVzRtcXFSZHZoRmR2dEEySk9ZSjZMNWd1eEhwWm5lZllMVU1kZDlfZTdVcUl0aFhFMHpuNnU3OEFXZkFzei1INDBhb1R6dDQ5WHlTZE9vY190MTNQeTFZQml2WkZ4Tnh1WlFkMm5saEFTdXJGWDdBOXdNWmExcUpwZUhjWUtCMHB3MDFRZWRGaTUxRk5zdmtidFdJZU92TEx0RjVmQWNfN01MRDBUZWdGaEhQamEzOU9EclRnTjRpdlFyckNybG9KYnFTdXlRS282VGMwU2VydDhORXBFUTRhWFpwQTdDWFVuSEJpYTR0bzRhOXBVc2htVEdjeTFYSWFZRm4zcERVUnpyNFVBU2tVQVgzS3dyOVVxYkZxNzJSd0VmMGpPVkR0a3lKUEtUX3JLOEFwcHMwa3lYTzJzRWNmMVY2MHM4bllDVVB2QTJ1dVluM2Nkck5rT2dRLVZMTlg3LUxMS0llQmtsbktTWlFmNV9OQzRaMXFUMllPREgyV2JXRTV0V0ZRcGVEOVBYeHBIRUM1MC00aUVyZnVtVmVtRU5WNkZqM2E0U0dTM1U2bUtqeVIwOWo0UTdKUkRwUUY0ZDY1SUpuUGZuYUtGLWJRbk1vek5NZ0lNaWswMWllR05Xd3NZVXlJei1QNGF4VzN0NDhpd1VuVGZwLXZxWTNwR01NRDlieTRrcE84U2NjZGZK?oc=5",
+   "time": "2026-12-12T07:15:44Z",
+   "location": null,
+   "id": "0bdc924a4cf89bfd",
+   "area": {
+    "code": "TH1011",
+    "level": "amphoe",
+    "name": "เขตลาดกระบัง กรุงเทพมหานคร",
+    "bbox": [
+     100.709,
+     13.69,
+     100.879,
+     13.794
+    ]
+   }
+  },
+  {
+   "title": "ฝุ่น PM2.5 สูง! เลี่ยงออกกำลังกายกลางแจ้ง ปรับรูปแบบ-ความหนัก ให้เหมาะกับอากาศ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Hfocus.org",
+   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4eDIyalBKU3piam40Y0RwZEFvRDF5UjljUTVwSFc1T2UwdWs5WHRjZnUxRjk0NmlxemJQaHhoMjVYbFp5WmxjbVd1NldNdkY4NzlCWVlQTQ?oc=5",
+   "time": "2026-12-12T07:14:06Z",
+   "location": null,
+   "id": "9f24fda9a62bf66d"
+  },
+  {
+   "title": "รัฐบาลเร่งสกัด PM2.5! เชื่อมระบบเตือนตรงถึงมือถือผู้ว่าฯ 25 จังหวัด จ่อคลอด 3 มาตรการลดฝุ่นรถยนต์",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "The Bangkok Insight",
+   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sdEN4bWJRQUpMQTBmOXp5YnJnTjZsaXZRQW5EeW5xRTdQR1BtaVBoY1ZSUDNOdjJWT3ZzZzY0czVuVDNWeFpqR1JaZ3pUNXBSUFV4LTR0X01fUF9QZ0hGYXhMZzFMZXRaNjBUdXJpWGxkYlJBWkgyVWZUdFc?oc=5",
+   "time": "2026-12-12T06:55:47Z",
+   "location": null,
+   "id": "793f77203c313f74"
+  },
+  {
+   "title": "'เอกนิติ' สั่ง 17 จังหวัดสกัดฝุ่น PM2.5 ลั่นไม่รอให้ภัยเกิดแล้วค่อยแก้",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "ไทยโพสต์",
+   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tcUYwU0JpZG1TXzk0c0s4VnJyTGROUVoyNHBxN09Qb1hSNGtmd3RZd1JjNm8xNjZGYjhrQUpSX2NJaTZLU1ktWHJaVTlIYmVuVU8xM3ItUU1tQQ?oc=5",
+   "time": "2026-12-12T06:20:38Z",
+   "location": null,
+   "id": "dfdd6fba1238379f"
+  },
+  {
+   "title": "เหิมหนักกลางกรุง! รถบรรทุกลอบปล่อยของเหลวลงท่อสาธารณะย่านศรีนครินทร์ หวั่นเป็นสารพิษ! เกิดเหตุที่สร้างความกังวลให้กับประชาชนในพื้นที่เขตสวนหลวง กรุงเทพมหานคร หลังเฟซบุ๊ก “มาโนช วงศ์เกตุใจ สวนหลวง” เผย",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxQcF9rS0RmajFOQ0pWeEt6M1ppOU5lTDFtalFKaVI1TmcxbE5KTVhOa294dXc4TmItNDJObkpPQWJqUlpabngySkVPdVRoUVdnT2RUdlpGM3U5MmstMEQzWW9BNTJxNlpPYUI2MnZBZzRoMzlrUTB5aFZIRHZ0RmhVczFkU3lQUHdoZzdrc3ZEdDB0U1d6Qms3UmRILU1WS1U1bVpNYWd0eHBIRWwxN2FBTDdRVUQ3a003MF9CVnozc0R2ZWVRMEVJeFNZc25RMloyUEIyVUREZS1lOTJ5Um54T3FpSG9UYU1iQ3ljQWhoRG5OMlgwa2U2MzR5Z3psSjVmQ3Vhb1NwVVBFVGlseXFfMkZJbVVWUzh6N2psaHMtSENBWEVpTUN6aHlfdFdpWEF1U1hsNHpKazFtdUlaTURseHNqRjVScmVTd25mdk0wSzNQWV9aaUphYnpiRVlhVmhHaHROTFhzV3hJbVBSVDBxbkU1M2FMM0xiN3lCSEFuZUY0S2NJd2VxMnZlbmdTT0FDSzN3UzBXUUhxeEtUOG10TDZidFJUVXNFTy1NUGJjTTFuTmcwb3pRSUs3QXRRbFdIVWN3UThGb1BhZ3E3RE4wVDlyZXVOcmItTGZ6NG5KcHg3MEZnSWI3NDNxS3Nvc21oYUpsV3c2VkFTMEozWFFINlBPOHBNaU9hRkJ1emppLTBPUmpYZWp4ZmxVbDZJc0ZweXBwQ19Fd0NhT3M1OHpDLUc4RG1STFh0Z08zRkQtSkdZdHFtaF9heFozd2w4VEV0cmxNODY2amJ6WENmUGJQaXp4RGJtV2N0SDVBMWpiUmlZUENiZFktdVo3SFh3OWs1WFVhYndXM0hqaGM4WFB4NllCdm9lbVYxZGNwUDNyM0ozVVpZazk3TXFjTl94Rmx3ZUVuWXdBREx0UmZhSUNCM2hycUQxeERTZHFKaGc2Q1I1OEJlTGRRblNqbEZhbWpEbDhOZ25YZ2xrSU15alF6WUpDNnROelBXWFZ1c1FQcmFCbEVkczZ6Ym5GcWtkUTRzN2xiVC1kYXhkTG0xdTFYWVJVS3dRZFhKX25xUmV2RnpHOGN4Q002cEpVZ3FFWWphU1c4UTBHb3BBTFh5amlHWTZCTFVkMWlQQWE5dk9ySTFlcTFZd2huU3lxaFZxUEZXUFU0cDM4RGU4TjVNaHpoUnluR1liRUF5WVluRkUtcjB0d0RWYzFsM0NRZGhHeUlxaVNNTExPWlJfeHF1NWFQR3loeC03VTFHd3I1SnJmSVJCZ2hsUTc2UmFTeFJzU3RhWERpaHpHLVFzU2JYVGUzU0F0bkp2cVpZZ1ZqVklOdFBRMldzdTdnLUFFMUNHd3lMeW41U1owTGluZFp5OXUtTzBEY1g?oc=5",
+   "time": "2026-12-12T06:00:04Z",
+   "location": {
+    "name": "ซอยศรีนครินทร์ 24",
+    "lat": 13.7202443,
+    "lng": 100.6399989,
+    "precision": "place"
+   },
+   "incident_id": "fr_news_1291d3c3e9bc5fb33302",
+   "id": "1291d3c3e9bc5fb3"
+  },
+  {
+   "title": "รัฐบาลเร่ง 3 มาตรการ “ช่วยไทยพลัส” สกัด PM2.5 เสนอ ครม. รับมือฝุ่นมาเร็วกว่าปกติ | การเงินธนาคาร",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NcG9FNGZhb2V6Y2F6ZElwRHg3RjNPZ0h4YzIyU1ljNnFwSkswNUR3M2xMWVVVTFpzTGFPeExhNmtwamFqalRSM0JsOTlESTFBQnBiclhn?oc=5",
+   "time": "2026-12-12T05:13:12Z",
+   "location": null,
+   "id": "267fdad9068290e7"
+  },
+  {
+   "title": "ดำเนินการอพยพประชาชนออกจากพื้นที่เสี่ยงภัยพิบัติอย่างเป็นเชิงรุก",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4dkQ4cmlOeTFGYmlPeVI4SU8waUFPMmJYSTIwelBYbWNRRFFybXRVcjBOUF92QU9YQjQwRWZ3dHJsUVRwT3ZheVc0ZG1TZVZRaDhIZXR1aTJuM0xCeXYwRXZlQUZaZGI2aDVwUk5NVzhMOXVZNFduaWVXdWY?oc=5",
+   "time": "2026-12-12T04:16:44Z",
+   "location": null,
+   "id": "e2fd1622be178229"
   },
   {
    "title": "ภัยแล้งเล่นงานฟาร์มต้นคริสต์มาสฝรั่งเศสเสี่ยงดันราคาพุ่ง | ทันโลก EXPRESS | 12 ธ.ค. 69",
@@ -170,7 +583,7 @@
    "id": "09fc3e6ff7741aac"
   },
   {
-   "title": "BANGKOK: ‘ชัชชาติ’ เผยฝุ่น PM2.5 กรุงเทพฯ เริ่มลดลง ค่าเฉลี่ย 24 ชั่วโมงอยู่ที่ 36.8 มคก./ลบ.ม. จับตา 14-16 ธ.ค. เสี่ยงฝุ่นสะสมอีกระลอก ก่อนอากาศระบายดีขึ้นช่วง 17-19 ธ.ค. เดินหน้าตรวจรถควันดำ-โรงงานอุตสาหกรรม\n\nวันนี้ (12 ธ.ค. 69) นายชัชชาติ สิทธิพันธุ์ ผู้ว่าราชการกรุงเทพมหานคร ติดตามสถานการณ์ฝุ่นละอองขนาดเล็ก PM2.5 ณ ศูนย์ข้อมูลคุณภาพอากาศกรุงเทพมหานคร ศาลาว่าการกรุงเทพมหานคร ดินแดง พร้อมรายงานสถานการณ์ผ่านการถ่ายทอดสด โดยระบุว่า ค่าฝุ่น PM2.5 รายชั่วโมงเริ่มปรับตัวลดลง ขณะที่ค่าเฉลี่ย 24 ชั่วโมงของกรุงเทพมหานครอยู่ที่ 36.8 ไมโครกรัมต่อลูกบาศก์เมตร (มคก./ลบ.ม.) พื้นที่ส่วนใหญ่อยู่ในระดับสีเหลืองถึงสีส้ม\n\nทั้งนี้ พื้นที่ฝั่งตะวันออกของกรุงเทพฯ บางแห่ง เช่น เขตหนองจอกและลาดกระบัง มีคุณภาพอากาศอยู่ในระดับสีเขียว ขณะที่พื้นที่ชั้นในบางแห่ง เช่น เขตปทุมวันและยานนาวา ยังคงมีค่าฝุ่นเกินมาตรฐาน\n\nนายชัชชาติ อธิบายว่า แม้ค่าฝุ่นรายชั่วโมงจะเริ่มลดลง แต่ค่าเฉลี่ย 24 ชั่วโมงยังรวมค่าฝุ่นที่อยู่ในระดับสูงจากวันก่อนหน้า จึงต้องใช้เวลาระยะหนึ่งกว่าค่าเฉลี่ยจะปรับลดลงตาม ส่วนพื้นที่ชั้นในที่ยังมีค่า",
+   "title": "😷 รู้ทันฝุ่น PM2.5 กรุงเทพฯ ฝุ่นมาจากไหน ทำไมถึงสะสม?\n\n🌫️ ฝุ่น PM2.5 ในกรุงเทพมหานคร ไม่ได้เกิดจากแหล่งกำเนิดในเมืองเพียงอย่างเดียว แต่ยังมาจากหลายปัจจัยร่วมกัน ได้แก่\n\n🚗 การจราจรและไอเสียรถยนต์\n🏭 อุตสาหกรรมและโรงงาน\n🔥 การเผาในที่โล่งและพื้นที่การเกษตร\n🏗️ การก่อสร้างและกิจกรรมในเมือง\n💨 การเคลื่อนตัวของฝุ่นจากพื้นที่อื่น\n🧪 การเกิดฝุ่นทุติยภูมิจากปฏิกิริยาเคมีในบรรยากาศ\n\n⚠️ เมื่อสภาพอากาศนิ่ง ลมอ่อน การระบายอากาศไม่ดี และเกิดชั้นอุณหภูมิผกผัน เปรียบเสมือนมีฝาปิดกั้นการระบายอากาศ ทำให้ฝุ่นสะสมและส่งผลกระทบต่อสุขภาพได้\n\n📢 คำแนะนำในการดูแลสุขภาพและลดความเสี่ยงจากฝุ่น PM2.5\n\n🔸 ตรวจสอบค่าฝุ่น PM2.5 ก่อนออกจากบ้าน\n🔸 สวมหน้ากาก N95 ที่กระชับใบหน้า เมื่ออยู่ในพื้นที่ที่มีค่าฝุ่นสูง\n🔸 ลดหรือหลีกเลี่ยงกิจกรรมและการออกกำลังกายกลางแจ้งเมื่อค่าฝุ่นสูง\n🔸 ปิดประตูและหน้าต่างเมื่ออากาศภายนอกมีฝุ่นสูง และใช้เครื่องฟอกอากาศหากมี\n🔸 เด็ก ผู้สูงอายุ หญิงตั้งครรภ์ และผู้มีโรคประจำตัว ควรเพิ่มความระมัดระวังเป็นพิเศษ\n🔸 หากมีอาการไอ แน่นหน้าอก หรือหายใจลำบาก ควรรีบพบแพทย์\n🔸 ร่วมกันลดการเผาในที่โล่ง ลดการใช้รถยนต",
    "summary": "",
    "category": "news",
    "hazard_type": "pm25",
@@ -178,21 +591,35 @@
    "urgent": false,
    "official": false,
    "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMimwZBVV95cUxQSmoxQWtXRXd5OHlfUEFVWUktajRTZV80X3hYZWppSDlVOEVaYU5icjNRWUxkTFFNMm1OUEwwcGlMdVVwU01IejFBUS0xeXZCZnlRZ2Q3VUxKLWxfWWl3SWxEWG5GQmdLSGt6V1BXX1F4SGtPcDhrdkVfb2Q2SlVhTUIySXRLWjhDdEhySE1tSnh6RVNKM0M1ejVJdlVEVER5M2RRUGtLc1o1Wkp5MjVURWlFeW9sblZ2RFFOWGVQVWozZ2JpUFRhejdOMHc0NmZ0UTg5dHRGdnNJbnJIaDhRaTBrZ1dhVWM1QVdqeXU5dVYxemtpWUVaSlBldnh6QU5iYTRqalp5cFZ4cGpxeGJJbnU1TERpTzV5SUJ0Y1MxcFVUcU80N0ZNd1d5SFZnQWdRaGQ0TERNR0pvRlNXenl2a1J1VFBfYXRCU09hb0pPNGlGTC03YWxqWG5PZkFtZ0JtZm1XRFJqMzRxNEpsTlJpWVN1dkU3dk5qNlBOX0JFX2lUQTNxR0FKYUpmMmgycFhsNWZPYU03NTV5Qnl1N1Zuc2xRR0hCUG5TNC1nTlhyUnlIOFVxYUkxZ19ZSzloeVgtZldnbDZRRHRkSGNka0psc2w4TlhkN1hYdUhtZ1FSNElzV1NFYmdseHItT1d3ZDVTMFNCaE1BbGZscWNBS2V5Q3ZZQk1FUzBlZTJKY1d1T2FOY2w2R0tDUmhKZkhCdXR2TzRITWlpZW5MYmRQMkpIa01WdkotMldTVmV1S0VtZkluOXhral9IUTZ0Y3lFWFRPdllKY1hPdFE0dmFPSnQ2dFZCVWVTTlFyYzU3Wm1pMjZrckxqTmc4UzJNQ2pYRmZVZDZnSlNVWlNSRW9EYmRmRW9jVGhoazFXVjl5V3QtY01LMVozcm53OFRDOEoyMkZDeDdVM2lreWFINW40TFRHLTh3WE4xdTZ6OW1wSEpVcUhkd25iTzdVb3A3SUlod0pMMDNmN2pKWnVnemdMdDBIajBFc0JadEtscHdNd3o3bklOTWhYbU4yZFg4TGVFb2ZCaktLYzFZX0Jzanc?oc=5",
-   "time": "2026-12-12T02:39:59Z",
+   "source_url": "https://news.google.com/rss/articles/CBMigAdBVV95cUxOVktDZ2JhOFFlUV8yMFpRNk8zVjRZMldCRVByZDFKS2ZJUHN6MXlvdlpMNm5Gb2lWaEV3cUtEcnhSZFREQlN4SHI5SFc0ZVpSRVJQWHR2UmZTWlV5ZVNlbmRnamRWM2FLYnI3OWh2eHgySGJmejlTSGdoNUhmcnVEQk5GVVcxUktYWHpxRmdfbXFkUlBHMWZPVGJ6QWFCNE9UZzY5aW9hcnI1RjZ3X3B3THNpZjdFSHBDV2RxbnB0N0NJd0lhOUVCLWhnZ3NzUjc2V2w1cWo2dUpsYzBERlZzY1FzUGZMNGRSX2JKUTZ1MWJKV25sSkxjV0NHaGdITi1qVTJIWldLaHB5WFkxYmFKRXJOV2Q0SUNzVFljMm4xaHRTR2FwTjFDS011ME12NHpyZW9IcHpmekJkVFIta3F0cnBWanVCeFNOb2J2a1drZXh6bDhqWU8zNnkzUVRFcGo3YUVkWnpmeHI2ZUVXeUFmTDBRUWxvLTdzZGF4TUxKQ0p0T0dRU2VfQmt4TkxUYV9DRkthLTQ0Smx0M0NHdng4NUl1ckdEZWJTTUdmaXhZb0ZQd2E3RGpDTi1ZNERmREJxb3dIdnhudW1QOERxRkNpQlhLeF9RYkFnMGF3dEl6OHFjVDVoaFFYUF9sT1loUWhwOGxZNnM2TnJHSG5JS1p5UUhzZEZwbGtZeW94aVlySEs3TkFDLXZpald5YkE4VEkxQVUwMFljTUwtbU16YUgyYTJGTkppMWZPcDA5SERiRDV4anVfcFF4NkYwVkVsTnFhcVF4RmZJazc5MXlvWXMtUE41czBoY2xiamc1ZG9LR2puTndwUDFtcFFfeklfV0lwNnhndVNsOE1LMmszT2VGdGpnWTNXWG1aaFZoMWtTbHF0UjhFTU94bnVNY0xWRVhmSkxMYUxONlI0U3hjVmoxMWNPRXNZTW5pTHdKcUM0dkdQQlhMNFJqN1B3WnFPMzRYb3ZQNklQU3p3RzdYZVVTRkp5TmhRaWJTZ1pMaDlJajhXWktxb0VTQ1lkcmdscXFqM1RuREpJTjdtUVM4NVFxWEJjV3RmSnR5Y182b19tdnF3S19kNHB6Y2R1dnNCbEJTdEVObkFKT1NYemVGcXRlOUNBblF5anF1aHNxOGZuQ2NOcDR2WGFwd25MQ0dZLTdBcmxfLTVqaWVLZDcyZktIQQ?oc=5",
+   "time": "2026-12-12T03:38:44Z",
    "location": null,
-   "id": "d0860e349167d3f6",
+   "id": "41f0ae71652c82bf",
    "area": {
-    "code": "TH1003",
-    "level": "amphoe",
-    "name": "เขตหนองจอก กรุงเทพมหานคร",
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
     "bbox": [
-     100.787,
-     13.738,
+     100.328,
+     13.493,
      100.939,
-     13.947
+     13.955
     ]
    }
+  },
+  {
+   "title": "🌪️⛈️🔥เตือนรับมือ \"เอลนีโญ\" ปี 70 ชี้ไทยเสี่ยงแล้งจัด ร้อนทุบสถิติใหม่ ฝุ่นพิษพุ่ง!\n\nผู้เชี่ยวชาญ เตือนจับตา “เอลนีโญ” ปี 2570 หวั่นเกิดภัยแล้งยาวนาน เช็ก 6 ผลกระทบใกล้ตัว แนะ 7 วิธีเตรียมพร้อมรับมือตั้งแต่วันนี้\n\nหลายครั้งเราคิดว่าการเปลี่ยนแปลงของธรรมชาติเป็นเรื่องไกลตัว ทั้งที่ความจริงมันอยู่ใกล้ตัวเรามากกว่าที่คิด และกำลังส่งผลกับประเทศไทยมากกว่าที่หลายคนคาด โดยเฉพาะเอลนีโญและลานีญา สองขั้วความแปรปรวนทางภูมิอากาศที่เปลี่ยนได้ทั้งปริมาณฝน อุณหภูมิ ไปจนถึงวิถีชีวิตของคนทั้งประเทศ\n\nปรากฏการณ์เอลนีโญ คือ ภาวะที่อุณหภูมิผิวน้ำทะเลบริเวณตอนกลางและตะวันออกของมหาสมุทรแปซิฟิกเขตร้อนอุ่นขึ้นผิดปกติอย่างต่อเนื่อง เกิดจากการอ่อนกำลังลงของลมค้าตะวันออก ทำให้กระแสน้ำอุ่นและลมฝนเปลี่ยนทิศทางและกระทบต่อสภาพอากาศทั่วโลก\n\nหลายคนมองว่าเป็นเรื่องที่ไกลตัว จึงละเลยและไม่ได้ให้ความสนใจ แต่หากมองดีๆ ปรากฏการณ์เอลนีโญและลานีญามีผลกระทบต่อประเทศไทยอยู่มาก\n\nเมื่อเกิดเอลนีโญขนาดรุนแรงขึ้น ปริมาณฝนของประเทศไทยมักมีค่าต่ำกว่าปกติ และอุณหภูมิของอากาศจะสูงกว่าปกติ เช่นเอลนีโญขนาดรุนแรง ปี พ.ศ. 2540 – 2541 ประเทศไ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMi1AdBVV95cUxQS3NfSTFqc1gyY3RReGdYRWFacV9oNGdDSWRES0pleVgxcWpqRm1GVkFrVnBCY3FQTHZiMmdrOS05UmdzMDI1YWgwc0tuZVBlNGhQS2xDUk9qNldKVklPU0dDMEhCZlhHcVg1LV9WbkpsTHdwYTdMQzRkZDVrUUhrLW1ZdlpCaTM1SDh6NGJQSW13MkVnYU5zTnBIMmYxS1A2Y0NzdkdORjhNQkIzTllhMFg1U1gwVFVWTWRlbVI1a2xWNmQ4UzRSeThxTEY2a0NRS2ROdEozU0d0LVdvN1p6X1ZoRWI4UHR1UzRROGJSVzVzcTZKZURONGFQbHlISjNLWnltaW5Iem1ON0QxUi1FWnl1LXNVQXZoTXQ5cFN1eHZ6OGVHUTJIVzZqUlpHbENmdUl2eTFVZW94eEhabjRGWXNHcVNvQ291TGdENUFuU1kyZmNtblAzNDB3dUE5SDFfUnJRb1RrYzFDdnBjTm51ZHNMcW1SOU41T0hRVjd2X2FCU3hhVGpXNTBNVk1HZjR4a1laSDU4X0dpMEdOX2xLako2VUxDMFdlVVdvQmpoOTA2dEFTWklOM3lqd3VyQlFYUGQ4N1lvTGxkUk1YOVpZRDZTdXhhb3pFWWFrQ09Ua1ZEY0lyTHJxSElmQ1JwbEs0TG01dkdOSm9qMktKLWR4anRQblh2OThOMmlYWXdTNmNYYnlJNS1uTUJfUnF2eEppTEFDTExTWUJZaDFIaEx5UHAzcVNWd2lMYXZWVjZSb2REcmsxaUdsanlSVVFZVnZGRmFnY3Y3MHlKdTBlR09sTGd2ZHN5bWNTaUI3RXZYY2pqeElUN3d2bHVyNXN2eHpFOU16VHZnOEwzaU0zLTBrME80NVR4N05XYlMxXzVzTWU0d2JqNS04Sm5BaFI4a0lGR25jb085cHJTVjcxM1N4X2Y1aHJjbmF3YmlpdFctcjM4WUt6LWl3UGZIT0t6cHh2SUl3Y1NaaGxnQmV1aE9tZk1EWU9BQUJxU19qNmtwbWE5WDVHSmp3OTkwVUhhaDEtaDZqQXJselBKVGl0WWk2Y3FsSFc2dkZzUzdnUnlIVHpFRUJ5WnRYZDJ1ZGRpSkpyZDdoeHV5TGU0d0JjOEttOG1yMkhCcUVMZmF0dl9iclJrTDl3c1VDMVN1di1NZkc0V05TZnJuV2pwYXpCMTl2Y0pxMllFM1Y0ZC1OVnhJOHhmSGZLdEhWTVU0N3FVcWtzcnRNNW5lbG1oWjUxLXRmZE1EVHQzUFJnN0FnMG5mTkVGcnprVTBhUkI1Rm1fNERXVHVwOA?oc=5",
+   "time": "2026-12-12T03:18:59Z",
+   "location": null,
+   "id": "94065fd67f0f5195"
   },
   {
    "title": "PM2.5 กทม. เช้านี้เกินมาตรฐานระดับสีส้ม แนะสวมหน้ากากป้องกัน-เลี่ยงกิจกรรมกลางแจ้ง",
@@ -207,95 +634,6 @@
    "time": "2026-12-12T02:34:53Z",
    "location": null,
    "id": "247ffa0a655724ef",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
-  },
-  {
-   "title": "เช้านี้ค่าฝุ่นPM2.5เกินมาตรฐาน 30 พื้นที่ แนะสวมหน้ากากอนามัยขณะอยู่กลางแจ้ง",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "เดลินิวส์",
-   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96bjU4VkFCWWcyTGdQMnFSOWFJMnUxa0o3eWc5dlRZUEJjdGprc2VRNDB1eGlKd0hDZno0c0RYdHpBd0FuT0RJQ3VQT2lyT2VBWUlZ?oc=5",
-   "time": "2026-12-12T01:40:00Z",
-   "location": null,
-   "id": "17bca320c10481d8"
-  },
-  {
-   "title": "กรุงเทพอากาศไม่ดี ค่าฝุ่น PM 2.5 วันนี้ เยอะอยู่ 'ปทุมวัน-ยานนาวา'",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "bangkokbiznews",
-   "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SeVY2TTZNVkZZbzR5bUZXREhYSzRtZDg1RXUzaUxTVE0tMHdWQ0hqUEs2enBFcUU4ZElIRmpobE56UVZiTjg2bHloRGxkN2NmZ012Tlg4aFVXaVNWQ1phV2YyVnpzUQ?oc=5",
-   "time": "2026-12-12T01:37:00Z",
-   "location": null,
-   "id": "5775fc6af44670a7",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
-  },
-  {
-   "title": "กทม.ฝุ่นพุ่ง ค่าเฉลี่ย PM2.5 แตะ 41.4 เกินมาตรฐาน 12 เขตสีส้ม “ปทุมวัน” สูงสุด 56.4",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "ไทยแทบลอยด์",
-   "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RamdjdklFMjNUNy14Nk5JLUduVEc1ZFloMzNMOVk0OVdrYlRGelNjWWExYl9jM3RHdHRqSWpna1lyMURvVUdROWJ4bWF6VjNJ?oc=5",
-   "time": "2026-12-12T01:32:34Z",
-   "location": null,
-   "id": "ad1f1c08b4403cad",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
-  },
-  {
-   "title": "กทม. จมฝุ่น PM2.5 เปิด 12 เขตพุ่งเกินเกณฑ์สูงสุด “ปทุมวัน” น่าห่วงอันดับ 1",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "TNN Thailand",
-   "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DR0Z4MHhwVGx3YW1pRXdZMTkwREZEbFdOOGItQnNHcGVTNm5wUHZNRXl2QnIyR2otVjFVc2dhU3Q1RzRLX0x3TUFzV0xGTkFMUkpPSg?oc=5",
-   "time": "2026-12-12T01:26:32Z",
-   "location": null,
-   "id": "19c6cd77a407b36e",
    "area": {
     "code": "TH10",
     "level": "province",
@@ -329,20 +667,6 @@
    "id": "840f35608ad13729"
   },
   {
-   "title": "ฝุ่น PM2.5 12-18 ธันวาคม กรมอนามัยเตือนสีส้มต่อเนื่อง เช้า 11 ธ.ค. เกินมาตรฐาน 22 จังหวัด",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "readthecloud.co",
-   "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUDI5SmVIQm5qdjR0YnlQRDFPblNDWHNUUUtRc0tncTkxbGU1YWo1alY5Vmh2NkFOLWo0MDEwU1hBdXRwRkl2RFFyZUYxMmM5TEJKcUhzYkZoeVlMeXFDWm84U0U4ZXM0Q3F6cFRqWVpWWkpIYktRQlBrbVNnY1lnRXBxekoxc1g1WWNEcm5RdWxPN3o1ZzNETUsyeXJFSHhwVHhLUzNPOG0wMGFwV2w1QTNsYjBGdW0ycnFyZnRINXBLMzljTmJHVlBDOVlnQ1FlNEZR?oc=5",
-   "time": "2026-12-12T00:58:17Z",
-   "location": null,
-   "id": "973f2bf31fc10eb8"
-  },
-  {
    "title": "ค่าฝุ่น PM 2.5 กทม.เช้านี้ เกินมาตรฐานอยู่ในระดับสีส้ม 30 พื้นที่",
    "summary": "",
    "category": "news",
@@ -366,6 +690,20 @@
      13.955
     ]
    }
+  },
+  {
+   "title": "สภาพอากาศวันนี้ ภาคใต้ตอนล่างฝนตกหนักบางแห่ง ภาคเหนืออุณหภูมิลดลง อากาศเย็นถึงหนาว",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Thai PBS",
+   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CU2NBT0hZZTFEdlBFSE5adDYxcGx2eGZlRXd3Tlc1dk9vcXNHTFhrVHp6X09lcUVEd0QzY29abDBFTE5zb1ZKa3VTS2pEeTlsZ1ZPZHZXRmM?oc=5",
+   "time": "2026-12-12T00:28:30Z",
+   "location": null,
+   "id": "008f2f34f8040020"
   },
   {
    "title": "คำเตือนเกี่ยวกับความเสี่ยงจากน้ำท่วมฉับพลัน ดินถล่ม และดินทรุดตัวในจังหวัดดักลักภายใน 6 ชั่วโมงข้างหน้า วันที่ 12 ธันวาคม 2569",
@@ -400,20 +738,6 @@
     "precision": "epicentre"
    },
    "id": "6e8ae5babff9fdf6"
-  },
-  {
-   "title": "คพ.และปภ.ร่วมแถลงการณ์ติดตามสถานการณ์ฝุ่น PM2.5",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "high",
-   "urgent": false,
-   "official": true,
-   "source": "Head Topics",
-   "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xUEpfVExiVzZrYnBMWXZJTzhWNVlVVTMzRDlHQTdNSEwxVDNNR2tvdElMc1BoOFd1OTZhZG9xc0RMUzZCZ2JzMkdnUjJPdXQ0OTJDMWp0LUNfX3NiT1JZMFo5YWR6X3RjbDRUNWFB?oc=5",
-   "time": "2026-12-11T14:53:00Z",
-   "location": null,
-   "id": "630cfadefd9eb90f"
   },
   {
    "title": "ระทึกกลางโรงเรียน ฝนกระหน่ำ ลมกระโชกแรง ซัดโรงจอดรถพังถล่ม ทับรถเสียหาย 4 คัน โชคดีไม่มีบาดเจ็บ",
@@ -615,6 +939,31 @@
    "id": "699ec16772070989"
   },
   {
+   "title": "เตือนมี.ค.–เม.ย. 70 กทม.แตะ 43 องศาฯ ไทยมาถึงจุดนี้ได้อย่างไร? อากาศร้อน น้ำปนเปื้อน ฝุ่นพิษคุกคามชีวิต",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "TNN Thailand",
+   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EYUduRmNlUF96X1lSVmx2OWl5aGZhSTFEa2VVR0pESEJMYm5wRF9hbThxV2pJQ2xjbDJYb2FJZTZGMzVDLWt3Q0lWazVBYVZGc1lJ?oc=5",
+   "time": "2026-12-11T08:00:00Z",
+   "location": null,
+   "id": "47f7c5839a31930f",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
    "title": "อุตุฯ เตือนฉบับ 5 'อากาศแปรปรวน' มรสุมแรง ภาคใต้ฝนถล่มหนัก 12-15 ธ.ค. นี้",
    "summary": "",
    "category": "news",
@@ -655,20 +1004,6 @@
    "id": "2e718bb7c1e34134"
   },
   {
-   "title": "UPDATE :​ กรมอนามัยเตือนฝุ่น PM2.5 สูง 11–18 ธ.ค. เช้านี้เกินมาตรฐานกว่า 22 จังหวัด แนะ 5 แนวทางป้องกันตนเอง-ย้ำกลุ่มเสี่ยงดูแลใกล้ชิด\n\nวันนี้ (11 ธันวาคม) นพ.ธิติ แสวงธรรม อธิบดีกรมอนามัย กระทรวงสาธารณสุข เตือนประชาชนเฝ้าระวังสถานการณ์ฝุ่นละอองขนาดเล็ก PM2.5 ในช่วงวันที่ 11–18 ธันวาคม 2569 ซึ่งมีแนวโน้มเพิ่มสูงขึ้นในหลายพื้นที่เนื่องจากสภาพอากาศไม่เอื้อต่อการระบายฝุ่น\n\nข้อมูลจากกรมควบคุมมลพิษ ณ วันที่ 11 ธันวาคม 2569 เวลา 07.00 น. พบค่าฝุ่น PM2.5 ทั่วประเทศอยู่ระหว่าง 7.1–81.9 ไมโครกรัมต่อลูกบาศก์เมตร เกินมาตรฐานกว่า 22 จังหวัด ได้แก่ นนทบุรี นครปฐม สมุทรสาคร สมุทรปราการ พิษณุโลก พิจิตร ชัยนาท สิงห์บุรี ลพบุรี สระบุรี อ่างทอง สุพรรณบุรี กาญจนบุรี ราชบุรี สมุทรสงคราม ชลบุรี ระยอง นครพนม ขอนแก่น กาฬสินธุ์ มหาสารคาม และร้อยเอ็ด รวมถึงกรุงเทพมหานคร โดยพบค่าสูงสุดที่ ต.ในเมือง อ.เมือง จ.พิษณุโลก\n\nทั้งนี้ คาดการณ์ว่าช่วงวันที่ 12–18 ธันวาคม 2569 ค่าฝุ่นยังคงมีแนวโน้มเกินมาตรฐานอยู่ในระดับเริ่มมีผลกระทบต่อสุขภาพ (สีส้ม) โดยเฉพาะในพื้นที่ ภาคกลาง ภาคตะวันตก กรุงเทพมหานครและปริมณฑล และภาคตะวัน",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMipgZBVV95cUxQS0xiOXhaVzBEVmR1dFVoUGxhaEI1eUNBTW1rY1JaVnZaUVlQbVNBQmx0czR4cWNCUnFuVGdRSG0tbzJ6Rml5TWZ3SlFIWE5XMGJOZVJSeHVaa3FHZWhQRkM1b0RrWFN0dlhaM05ucGxNUW5MMFRySWd0WnN2Z3BaUDdBckU5V19qaW1jcXduZ2ZoeXZsUWZzNEVQSjliR2xxbjFNMkI4SVVlamxnMTRFRFBtdUVaekJpcDI5Q0U1QVV6UnQtbW92cWJZZF9OS1Z5RHh5UFg4Z2pfVE1DS19SOGpKVkdYNm9UTEJHa0JyTTVLcGRjUERybTBlYXE0ZEVqbDRnTkllNTJteThQaVB0TmFoSlNZNXltcVp4UG1pNU12SS1EWG80c0FNTGk0WHBpeDQ3cXpGZlhqSWdISXY4M2hGNENBSWxlZ25SbTV1STFzQ2RmSm9FRkZ2czZkZlJMd1Z0UVp5RjBSRGg0MlJGUWVqTHFvOW5TbGJqdjhWazBvT2s4RUZSLXIyUGtWSUo1MHRCWmFRSTI3bTRSdVh0S1AzeWtKUlNSSVZnSXlFb3FNc2dzc2dZRzUweDF1SktUaTd1ZFczNlRXRk8wUHB2bHY5Yk91VkJqRHRQR3B6S3ZhalRDWjJTYjNBaURBbTA4S01wVE16RmlwXy1JMGZFYVhBRjZxSEZzUlJ2bmdPdEZOdWhvSlpXUnFadkJhZzBSbTZiQW9kX0dfWFM5UnRxQXp1bFRzSWJWZk5rcXU4MmRPTXFWZGJvMG5RcE43UlpJeU1POVlfQVRUTGNrNmIzZ0FZM1RhcW1OU1NKZmFFVUZDQ1NRaEFTWE05NzJkVlRURUFNVHVQMzB0V0NLVk9yQ19qcTF2ZWZKTVppU0xvZy0zbUJWVVYyNzhTZ3dGbUFXSUZhMWpLY1RhZ1pRMkZHNk8ySkVZRmppZ1h3UHAxQk1tcXcwdFYxSVkyQVdmMDFPXzJCQlJTdkFtTUl2YkRCdDRkeVRNUFhzcVBWMnZRS3RWb0lOczBqYmNmQTU3d3Bzc29QS0tJY05Xdkt2anRkcFpLT2wwdw?oc=5",
-   "time": "2026-12-11T07:05:27Z",
-   "location": null,
-   "id": "02706dde3d334a3f"
-  },
-  {
    "title": "มัลดีฟส์เตรียมรับมือพายุไซโคลนลูกแรก ในรอบ 148 ปี",
    "summary": "",
    "category": "news",
@@ -681,20 +1016,6 @@
    "time": "2026-12-11T07:03:01Z",
    "location": null,
    "id": "cfd74e7ebd056f7a"
-  },
-  {
-   "title": "คำเตือนเกี่ยวกับความเสี่ยงต่ออุทกภัยฉับพลันและดินถล่มในจังหวัดฮาติ๋งและกวางตรี",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNjc0WXhZSU9uazFMVnV4Q3l2ZDduUy1qRTV1MW5qd2FHbHZTVUJ4ckI3V2lLc0JBUjFuY2F3MkdwM3ZrRlZNenVoZGVQSEpnY012bXliVk9QbVk3NzVFWW5UQ1pZQ1lPTzVNaEdRV2FjaG13dTh0R0F6TS15dDRJbzlCZUgydC12YTJsaHU3c2o3ZGE1aFE?oc=5",
-   "time": "2026-12-11T06:46:36Z",
-   "location": null,
-   "id": "6d883dd66cf4a53a"
   },
   {
    "title": "รัดเกล้า ผิดหวัง‘อนุทิน-ทรงศักดิ์’ไม่ตอบปมบริหารวิกฤตน้ำท่วม-สารพิษ ซัด‘เอกภพ’",
@@ -788,34 +1109,6 @@
    "id": "8354313523b70b76"
   },
   {
-   "title": "ซูเปอร์เอลนีโญ-สารพิษในแม่น้ำ-ขยะนำเข้า เปิดโจทย์ใหญ่สิ่งแวดล้อม ‘โลก-ไทย’ 2026-2027\n\nตลอดปี 2026 คนไทยกำลังตกอยู่ใน ‘วงล้อมวิกฤต’ ด้านสิ่งแวดล้อม ตั้งแต่การปนเปื้อนของสารพิษในแม่น้ำข้ามพรมแดน ปัญหาขยะอุตสาหกรรมนำเข้า น้ำท่วมเมืองใหญ่ ไปจนถึงความเสื่อมโทรมของระบบนิเวศทางทะเล ขณะที่ความเสี่ยงจากปรากฏการณ์ซูเปอร์เอลนีโญในปีหน้าอาจซ้ำเติมสถานการณ์ภัยแล้ง ไฟป่า และฝุ่นพิษให้รุนแรงยิ่งขึ้น\n\nแต่เมื่อมองภาพใหญ่ในระดับโลก การแก้ไขปัญหาสิ่งแวดล้อมก็ยิ่งมีความซับซ้อนมากขึ้นเรื่อยๆ จากบริบททางภูมิรัฐศาสตร์ ความขัดแย้งทางการเมือง และผลประโยชน์ทางเศรษฐกิจที่แตกต่างกันของแต่ละประเทศ ซึ่งกลายเป็นข้อจำกัดสำคัญในการขับเคลื่อนความร่วมมือระหว่างประเทศ\n\nซ้ำร้าย วิกฤตเหล่านี้อาจไม่ได้สิ้นสุดลงภายในปี 2027 แต่กินเวลานานหลายทศวรรษในการฟื้นฟูและแก้ไข ขณะที่ประชาชนต้อง ‘เอาตัวรอด’ ในสภาพแวดล้อมอันเสื่อมโทรมและความเสี่ยงจากมลพิษ\n\nเพื่อประมวลสิ่งที่เกิดขึ้นและมองภาพอนาคตดังกล่าว THE STANDARD พูดคุยกับ ศ.ดร.ศิวัช พงษ์เพียจันทร์ ผู้อำนวยการศูนย์วิจัยและพัฒนาการป้องกันและจัดการภัยพิบัติ สถาบันบัณฑิตพัฒนบริหารศาสตร์",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "wildfire",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMiugdBVV95cUxOcWduelhGRWtNSUIzczVxUkg4b2g0aERNMVg2YUFmb2NKR0VDd1F5WXZhSHl2d1dPajNyOGNpN3ZKblhMMERrLU5FWUh5NHVtVVIwSWdhSWpNczRMUFl1YmVObmFXaFhoZnM4ZzBlQmtUQkgwamJFZVItanFsQ1pNZkJNU2w5elBvM1pEMFVkc2FqM3FZWDZGX3MwWDZ6WlRJZzVpU1o4Zk9HdGlpb1lmR3hadXNOLXQ3cEZqWjZLSWc2YXNGR2pJVE01TjdzODluMzRBWjhJOVZGYVpCRHVOWE9FbGcwOW4yb1NKRWJ4Ym84Qm0zSUtuZkRrcFZ1S3QxYmlKQ08wOXJRQTFRcTVrQjJ4ZkQybGVFSkd0ajFxVE8wX3d1SEs1MDhjVWVRWUhmZ1k3RUxPVWl5eFNWTDF5Z2c4RHpFNENkSE1IX0wyRFpzS3p2TndEV0ZvOHpZWURURVVENkJNSkQ5SU9kWWtlM0xxbWZKOGg5ZEJtcUpiZk9UUjJ3M1RhbFEtSWNIOERPUS1xaTQyQlppNTR2YTl5Tkg4WmZPbWlNVGFvLThpTmZ1NUVGU21KQlhYODRlLTUzNi12LWVaMktrWXNrb2M1SXdjbTdXcWY4LTZZSW9fRF9mWGVPaXdwTGVpbjhSYTJLSUc4QzVEMHpvdWtsOHU3T0RCR2cySVVncklWY3BwMFZLLXYweGN0cmljOVJCbXJaWFhsS0JoVnMxNS00YTBqMEJSZlRBVHJ3XzZZYWx1LUZsakc2WHpFdkxBMkdFY1ZoOHdtZ3RrSFBuSlpZZTlmalNONTlENDJxRElHVnF3UDRkTFlCcGx2SEgxUjZSV09BUkQwUDdqUkJpWjBWVmVVYWNiWjRZcVprY2dmN24zZTdsUFRFaWdXS252NWVHZ0c4bDFxN2tuR29qSWxtTkZXZGJfY0prRTA5NXRqVHc5YXdTZXNxaWlCQkJWbmdBSS1nYTh3MU5zSjg1cVB5STZtOExLU05ZaXpKWkFOUWlEUVc1WkoyS3R4VFJaNXVKVE5hS1FFaDdxLXNGMERjX000aWdvUmNpVTZVdUpYUzNnWE9NSWFWdmRYc3otYXVPWDhjX3pwZ0xrV0gzelN2U2p3Ny1pdDBQZzZSU0F2RFF4NlloeWoyNkhsRnFVaWJsM0luY3dpWHFwcEdxUlJ1d21PZFpWOHhIczNqQ3dRWUtvTGZJaUNCX1hiWFlXV2pCbVp3TjU0V2hTNlBkMXo2MUVPd3VLNkI4UW5uc2c?oc=5",
-   "time": "2026-12-11T05:08:15Z",
-   "location": null,
-   "id": "7f5621c6df229284"
-  },
-  {
-   "title": "แผ่นดินไหวเขย่าสุมาตรา 3.8 ริกเตอร์ ลึก 10 กม. ไม่ไกลจากไทย",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "สยามนิวส์",
-   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95RmxLZFprWDRmTHJJNzNZRzkwYlNiOVVMWXhkaE1YeVdzR012SkFKWW5MQ1RMSjkySFB6dXUya21aUXRGcnJCRGQ3bDNFbXZ0dlRV?oc=5",
-   "time": "2026-12-11T04:51:29Z",
-   "location": null,
-   "id": "754089d4ace8ea14"
-  },
-  {
    "title": "แผ่นดินไหวขนาด 4.6 ลึกเพียง 10 กม. เขย่าเวเนซุเอลา ขนาดเล็กแต่ตื้น รับรู้ได้ถึงแรงสั่นสะเทือนอย่างรุนแรง",
    "summary": "",
    "category": "news",
@@ -844,32 +1137,21 @@
    "id": "95416b322e0fd173"
   },
   {
-   "title": "ค่าฝุ่น PM 2.5 กทม.เกินมาตรฐานอยู่ในระดับสีส้ม 51 พื้นที่",
+   "title": "ประกาศฉบับ 8 เตือนพิกัดอากาศแปรปรวน ฝนตกหนักวันนี้ 28 จังหวัด",
    "summary": "",
    "category": "news",
-   "hazard_type": "pm25",
+   "hazard_type": "storm",
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "Thai PBS",
-   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53aHBGMUpCeTg2bXFTWlVHLVRoVHBfRW5aZmlqNGxHNXNnVDZ2SGVjZkVxQXFfdjFlUzZCaWQ1WDBLeURTTmt1QjNRQmd5UkJUNVFVRVA3aUQ?oc=5",
-   "time": "2026-12-11T00:58:46Z",
+   "source": "Tnews - ทีนิวส์",
+   "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04clpDc1Vicm5HQkNMV29ieHhNRVdmY1lRc1RyRDdydng3WWFJamlPSUdJb19xTGNVSjVwMDVCUXZob0FibDZGYjFiNFRIeW5GcW4yREVWSjVLNDJQd1E?oc=5",
+   "time": "2026-12-11T00:59:00Z",
    "location": null,
-   "id": "21560222c0457432",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
+   "id": "21cb46362f41a42c"
   },
   {
-   "title": "ฝนตกหนักทำให้เกิดดินถล่มบนทางหลวงหมายเลข 1D ฝังรถบรรทุกไว้ใต้โคลนและหิน | ข่าว 60 วินาที เช้าวันที่ 12 พฤศจิกายน 2026",
+   "title": "มณฑลอานเจียงแก้ไขปัญหาอุปสรรคสำหรับโครงการที่หยุดชะงัก 4 โครงการ และยุติการขุดเจาะเหมืองทราย 2 แห่งที่มีความเสี่ยงต่อการเกิดดินถล่ม",
    "summary": "",
    "category": "news",
    "hazard_type": "landslide",
@@ -877,351 +1159,10 @@
    "urgent": false,
    "official": false,
    "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRFZfel9XOXBqbV9OU0YxYU03dnFIaE5iTGNucUVyMEhGdUhCRzNfbXF0a0JrMDRzRHhtaHlBcXcwOGtVN3BxTWQxY1VHZnBpUHFMNGd6VTZDQ0hVQzBHNGtySzdXc1BhRmpYMzdlQ3dkdDhTaFdubGFkX2NNN3V0WFN5MDBnT2FzYXhiZWZuQnFFT0pqSUxLeVBYN2hLNFB0YU9aOVFtc2JnRmc1MkJSbUdpODQtOFpZTENFcA?oc=5",
-   "time": "2026-12-10T19:24:14Z",
+   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYlQtX3oxa1NqRkxHS0x3ckRBUUFDTmxxTDl0dTFjTV8zc3M0SHVMV0dmam9hcVk0cjZzVVFoX1lIR0FUMWVQQUpMUkRrZ3g0djAwVDE3M29GNS04eUpnT1IwRTVmMEY2dk13MVh2WWk4N3lRWl9kZTBTZVhUMi1LZV9oT09kcmFlMzM3LVNZSE9INGdaUG03Y2lCMlZ4Um51STcyLWtNa2NaeFRRaGQ0dw?oc=5",
+   "time": "2026-12-10T20:47:29Z",
    "location": null,
-   "id": "db5ccad5f9ec6258"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 3.8 ตอนเหนือของหมู่เกาะสุมาตรา ประเทศอินโดนีเซีย (Northern Sumatra, Indonesia)",
-   "summary": "ทางทิศตะวันตกเฉียงใต้ของ อ.เมือง จ.สตูล ประมาณ 354 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17561",
-   "time": "2026-12-10T17:41:38Z",
-   "magnitude": 3.8,
-   "location": {
-    "name": "ตอนเหนือของหมู่เกาะสุมาตรา ประเทศอินโดนีเซีย (Northern Sumatra, Indonesia)",
-    "lat": 4.568,
-    "lng": 97.673,
-    "precision": "epicentre"
-   },
-   "id": "63c23c31fb7732c6"
-  },
-  {
-   "title": "กรมการก่อสร้างมีความเห็นอย่างไรเกี่ยวกับการเปลี่ยนพื้นที่ป่าธรรมชาติ 0.26 เฮกตาร์สำหรับโครงการฟื้นฟูและแก้ไขปัญหาดินถล่มที่มิโมซาพาส?",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQREVuOG9fd0ltNzJWTnlKUlhDQW9DeHpqMHl3aldmYXl2YnFTLXVmQUwzanMxOFNJZmZ0SlZvRGZqb1Q2dno1U0NUT0RwQmhac3FMSEhHQ0ZvekllZDBNaU1lY3ZWWUQxcjZvWkdGM0M1cjAtNU1sbWdPVlQ1UllzNE1hTFJITFBLNXQ0VU9GS3FWYmttcXlqcjBqd1NkaWRYY3VjZHJ5RmxDQXc2X2JJYU5SdjM?oc=5",
-   "time": "2026-12-10T17:14:25Z",
-   "location": null,
-   "id": "6a01080d780b7530"
-  },
-  {
-   "title": "จังหวัดเกียลายตกลงที่จะโอนพื้นที่ป่าสงวนกว่า 1 เฮกตาร์ เพื่อแก้ไขปัญหาดินถล่มบนภูเขาโมท",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUERVTTJFWGxkUDZoX19CRVNlS2I0ZzBvRElDMWE3ZlNkc2thb3B6OFRwbXo1VGUzcnNaTG44elBLRzBPS05lcUdxZ1pZVmI3SW83TXprSmxDZ1JfNlV3TlZXSVJTZ2hnYzdVbmlvUHF1TmFYaERsSnpwNnBtX2M2NTlITVJqM240RDJaLVZqejUwRVhZbzNlTDBTZlpudw?oc=5",
-   "time": "2026-12-10T16:53:02Z",
-   "location": null,
-   "id": "e0b6346c8f7221d0"
-  },
-  {
-   "title": "จังหวัดเกียลายกำลังเปลี่ยนพื้นที่ป่า 1 เฮกตาร์เพื่อแก้ไขปัญหาดินถล่มบนภูเขาโมท",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzFoMGpIaXUwc2JkN1JOSTVTcDVoc1ZxWjkzMjdDaEFMZ2xEZ2d5UXlxb091RWtGckpkUXFWQjdoM0dGblNhdW5BWXh3a29YaHUtS3hPRDE1Y1NTN1dPLWtvMUxZZTV6VDF2bmtmWnN6aWtpdEhuQ2xqWkdDb2FuNFBhRU9ibkdSZE5N?oc=5",
-   "time": "2026-12-10T16:27:29Z",
-   "location": null,
-   "id": "36295c5f627f4a34"
-  },
-  {
-   "title": "เกิดดินถล่มทับถมบนทางด่วนจี๋ถัน-วันฟอง ทำให้การจราจรติดขัด",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaHNRNnRWVDFKcE1kOF91WkdlY2hYSmxMc1dwd05Ja0JLamF4czc5b0xqOVkzajEzeDR4VmlmN2FZTG9seFZibTFoLWYzUV9vRGN4RTVNYXNTRXd1UFRLLTd5MW5HSFBHZ0FyZElSdHNJekdBazVZLVlSSkI1Yjk5cHRKNjlMSkhzQkV6QVhEUW1lUDBLVk9Da1ZOTlQ2UQ?oc=5",
-   "time": "2026-12-10T16:21:04Z",
-   "location": null,
-   "id": "f4c28ae2a6281475"
-  },
-  {
-   "title": "เกิดดินถล่ม ผู้คนเริ่มเบื่อหน่ายกับการรอความช่วยเหลือ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzRTZ4bnJfX3QzYzUzRGd3WFJVQkZPWmpGLWlBOGNIZGNsV29Dc2cyUjluSF9FRnEwODA2U3JJVVNyQ1NZLUM1djFUZjB6VEQtMV9DMnlRclpZa0RMWkdTc2NfQ2Q3eHNJcEJ3U2d2d3ZrSHJqbnJ6eVRR?oc=5",
-   "time": "2026-12-10T14:26:40Z",
-   "location": null,
-   "id": "22584a622758d94a"
-  },
-  {
-   "title": "ฝนตกหนักทำให้เกิดดินถล่ม ฝังกลบถนนหลายสายในจังหวัดลาวไค",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYU5SbEpEQ1dNMGFiTnd4WmNmaEM2bzh4bkxkdFZNZnI2WU1ralpSc0JlMjJOQzh0LXN3TEVYd29STFg4UmJTNFRSTjM5d2hHWXRER3BBc2dUTTJDZ1dpakdsWk9aX09nYmxiSGJOTWJ1eTZ0ZHh6WDVIbGc5U2djMHZmN0J4Z3M?oc=5",
-   "time": "2026-12-10T14:20:39Z",
-   "location": null,
-   "id": "c6eccbc3c8d3e50d"
-  },
-  {
-   "title": "พื้นที่ป่ากว่า 1 เฮกตาร์ถูกปรับเปลี่ยนเพื่อแก้ไขปัญหาดินถล่มบนภูเขาโมท ในเมืองกวีญอน",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3NaWlpkTlFCb0I5TjhqdGE5TDdCSDUwc19yZTZtUDF0eGZfTUp2c3RoM2N0LTk0TXJ2UkIzeHhFV3JFTDNUcFRmLUhhT25Gclg1WjdSaHlaazhRcVJEZ1dvVWQxeHV3R0RMYnFkRHVVdFZtd2dPQUpoTG9GWHdyQmQyTmRoY21IUWVRVGd3?oc=5",
-   "time": "2026-12-10T13:03:44Z",
-   "location": null,
-   "id": "5bff44f5cdb243de"
-  },
-  {
-   "title": "นักธุรกิจร้อง รพ.ดังระดับโลก ทำหูดับ หลังเข้ารักษาหูได้ยินไม่ชัด ช็อกซ้ำเวชระเบียนถูกแก้ไข",
-   "summary": "นักธุรกิจร้อง รพ.ชื่อดังระดับโลก ทำหูดับ หลังเข้ารักษาอาการได้ยินไม่ชัด เผยอาการหลังผ่าตัดเสร็จ ช็อกซ้ำเวชระเบียนถูกแก้ไข วันที่ 10 ธ.ค.69 นายวัชรพงษ์ (ขอสงวนนามสกุล) อายุ 60 ปี นักธุรกิจเจ้าของบริษัทรับเหมาก่อสร้าง เข้าร้องขอความเป็นธรรมกับสื่อมวลชน ว่า ตนได้เดินทางไปโรงพยาบาลเอกชนไทยชื่อดังระดับโลกแห่งหนึ่ง เพื่อปรึกษาอาการหูซ้ายฟังไม่ชัดกับแพทย์ผู้เชี่ยวชาญด้านโสต ศอ นาสิกวิทยา ซึ่งเป็นแพทย์ระด",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "ข่าวสด",
-   "source_url": "https://www.khaosod.co.th/special-stories/news_10499357",
-   "time": "2026-12-10T11:14:22Z",
-   "location": null,
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   },
-   "incident_id": "fr_rss_a382c2d18bff4a9c0009",
-   "id": "a382c2d18bff4a9c"
-  },
-  {
-   "title": "“รมช.เจเศรษฐ์” แจงสภาฯ ยันรัฐบาลเตรียมพร้อมรับมือน้ำท่วมเต็มที่ ปัดละเว้นหน้าที่-โต้ปมเอี่ยวคดีฮั้ว สว. อุทัยธานี. - พรรคภูมิใจไทย : พูดแล้วทำ",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "ภูมิใจ ไทย",
-   "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yYVNrVl81RTNfLVNfZDZuVUFLNkw3bzFCWnp4YjhMek5jSzdvb3B1TkJhUzE2ZW82dVZGQnVFSk9hUHhQZkhLVTg3QQ?oc=5",
-   "time": "2026-12-10T10:48:30Z",
-   "location": null,
-   "area": {
-    "code": "TH61",
-    "level": "province",
-    "name": "จ.อุทัยธานี",
-    "bbox": [
-     98.984,
-     14.943,
-     100.102,
-     15.798
-    ]
-   },
-   "incident_id": "fr_news_a4d3e451d9c9dffa00a2",
-   "id": "a4d3e451d9c9dffa"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 1.8 ประเทศลาว (Laos)",
-   "summary": "ทางทิศตะวันตกเฉียงเหนือของ บ้านน้ำช้าง ต.ขุนน่าน อ.เฉลิมพระเกียรติ จ.น่าน ประมาณ 55 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17560",
-   "time": "2026-12-10T10:41:04Z",
-   "magnitude": 1.8,
-   "location": {
-    "name": "ประเทศลาว (Laos)",
-    "lat": 20.018,
-    "lng": 101.07,
-    "precision": "epicentre"
-   },
-   "id": "7b87d92d4271a583"
-  },
-  {
-   "title": "น้ำท่วมไม่พอ ยังต้องจ่ายค่าน้ำเพิ่ม! ชาวบ้านสระแก้วโอด ค่าน้ำพุ่ง 5,000 บาท ช่วงน้ำท่วมใหญ่ อุทธรณ์ไปไม่เป็นผล",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "สยามนิวส์",
-   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5najBleEx6M2stRDFxeFNpWXprMG5jMF9SdW5HVVl2bjRwN3hBSFpqMS04RUJQanJJbDZZUDVTT2FaSzBaU0wwUjJEcEoyNWpXNGpEWU1Ocw?oc=5",
-   "time": "2026-12-10T10:36:21Z",
-   "location": null,
-   "area": {
-    "code": "TH27",
-    "level": "province",
-    "name": "จ.สระแก้ว",
-    "bbox": [
-     101.882,
-     13.237,
-     102.942,
-     14.196
-    ]
-   },
-   "incident_id": "fr_news_de8439ece652d48a716b",
-   "id": "de8439ece652d48a"
-  },
-  {
-   "title": "อุตุฯ ออกประกาศฉบับ 7 เตือนฝนตกทั่วไทย เช็กพื้นที่เสี่ยงน้ำท่วมฉับพลัน",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "flood",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "pptvhd36",
-   "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVpKakZOYWhCNVp6MGF5WnhvV1VUYTI4ZDFFVnFteHBhay1sUXhtMGg3Y2IxSTROWkhmRDQxMjk2OTV4dzU4R19xdDhweUFLcmxaWjhETEYxOUV6MS1sc0xpODllNGo0amdRY3QzekdHRnBkVTZkSklWLXlFM0ZHNlI0S0ZtVlVxemc?oc=5",
-   "time": "2026-12-10T10:15:00Z",
-   "location": null,
-   "id": "ef5c0e694ce31d8e"
-  },
-  {
-   "title": "UPDATE: พิรงรองย้ำ กสทช. ‘ไม่เกียร์ว่าง’ แม้มีอุปสรรคก็เดินหน้าทำงาน เห็นชอบกรอบ 30 ล้าน พัฒนาระบบเตือนภัยผ่านทีวีดิจิทัล\n\nวันนี้ (10 ธันวาคม 2569) ศ.ดร. พิรงรอง รามสูต กรรมการ กสทช. เปิดเผยว่า ที่ประชุม กสทช. นัดพิเศษ ครั้งที่ 9/2569 เมื่อวันที่ 9 ธันวาคมที่ผ่านมา เห็นชอบวาระที่เกี่ยวข้องกับกิจการโทรทัศน์ 11 วาระ หนึ่งในนั้นคือการสนับสนุนงบประมาณรวมไม่เกิน 30 ล้านบาท เพื่อพัฒนาระบบแจ้งเตือนภัยพิบัติหรือเหตุฉุกเฉินผ่านโครงข่ายทีวีดิจิทัล เบื้องต้นคาดว่าจะส่งสัญญาณเตือนภัยผ่าน 14 ช่องรายการ เข้าถึงผู้ชมประมาณ 9.8 ล้านครัวเรือนทั่วประเทศ\n\nพิรงรองกล่าวถึงเสียงวิจารณ์เรื่องความติดขัดในการทำงานของ กสทช. ว่า กรรมการที่เข้าประชุมยังคงเร่งพิจารณาวาระที่ค้างอยู่ และได้เพิ่มวันประชุมเป็นสัปดาห์ละ 2 วัน พร้อมย้ำว่า “แม้มีอุปสรรคก็ไม่เกียร์ว่างค่ะ”\n\n🔴 เพิ่มช่องทางเตือนภัยผ่านหน้าจอทีวี ตั้งเป้าเชื่อมระบบ ปภ. ภายใน 180 วัน\n\nพิรงรองระบุว่า กสทช. สำนักงาน กสทช. และผู้ให้บริการโครงข่ายทีวีดิจิทัลร่วมกันผลักดันระบบแจ้งเตือนภัยพิบัติหรือเหตุฉุกเฉิน (Emergency Warning System หรือ EWS) มาเป็นเวลา 2-3 ปี เ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "other",
-   "severity": "high",
-   "urgent": false,
-   "official": true,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMipgdBVV95cUxPYTl0OUJNNG9neXJfWlpRVnNBWUNFYTBZX1EyeTFYYkdRY3pPS0lUNk91OUhHRk5kSkJQcVNObTVKNTRsTW5HdkFpQTZ3OWJEOWZ2eHBjakNpSGJzbWhFN1VJcnlMYVh4S2NjVmVTXzgtTVkteV9FR0RBME1lZmlWYUQxUl9VUHJxQlZiaUE0czlXT3p5V2x0dTVUR3BOb3hNdExRQWdlbkRKeXhLZDVxdXZDbGtTOGtYRjF3YXRWdWhEeU1ldHdVZVBXTG1ndGJZU2dfdml3ZFloM1kzWm5QZzFsMm56a1BhcWZnLUlONmRvZTE1OFRrUG93blN0MmZsMWpIRE1iVFh3bW9MS0ZVVFBKM210Tl9meDRzVTR6cGdXbk9zTzZGeVRfX3BzSnBGQ3JwaXdPZ0FXbUV0ZUxYTFRrYy1FLTcxVmtVSUxDVmx4bk5aamhVNnFYeklSaHA1SWh6eTU5YndwN0tsSjROZGNKcUNDOGFnZFYyXzFWSXZlQTBNTW1BdXJRcDI4NWhSc0ZQX2JlZ21nTlBZQk5sdXIwWHlPYlNNSnpyUzZFZHZQTnFoeENfakh1N3lsNUNTcTF4U3IxUHYwRjQ1U1c3Z0FXZWkySkdrRjdTRWtTTVRUTkhNR0JqMDc4Tk5BM1E3WjFjTjdFN1hqbTJvT1B5TEpOWkdDV2VMQVNXbDFQWjRMT0lrWFJiN1VhVGd6eWdrbm1sa2E1bzJGblQtTjVBbmtXWTZOYmFfNHYxMHZlNXdqbEY0My1tZlg1d1huWEQ5VThEZnZ4cXRQSzRvNHpWUjJ2TlNPd2tEdE9veGE3SlBBUlNaOHBCeldOZW5TSHU3dDRnSlRzNWlPUExkVXY3VHdDc3dlZFZyZVQwQUt2Y3UxLVd4bXJINmExbUNzQ3pqSzdlU2M1MUdETjBVclRzaHYwa2hPRkpuUlJIRVh1UHZIMjZBSzZGTnFGejYzQmp5eWF1OGFSWUhxNXdCVGJIM3UyYkF4b3l5SS0xOXZsOWJsY1ZuWjdFdkthRnR6RDJrYkJFd3JpT3pBTm1aaWc4YkRQYkpLNTdqeWZtalZhV3dIeDBGcEJ3RWxIWEtva1hQSFVIbEFZOFdkSkgxNlN0cGZYSzcwVDNDcG85amRCb0xmSmJUMHNNVm9CUThjd1RtTDlOaG5VM1pMT1p1VTVLT3dmc0E1SHNSdWZONmpKQ0xUOThXdDlDbW5rei1Fb29PTmhNU3RR?oc=5",
-   "time": "2026-12-10T09:30:00Z",
-   "location": null,
-   "id": "fd8252b4528db02b"
-  },
-  {
-   "title": "กทม.ฝนตกห่าใหญ่ตั้งแต่เช้ามืด น้ำท่วมขังหลายจุด",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "อมรินทร์ทีวี ช่อง 34",
-   "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWEVJU2kxaGFFNTN3b0FhcFpMaHJBSFNIMnhmS1psMVVMdjZtLWFzVnhubldBRlVkdEtQcnduWTNnd1ZNSllYU01KYWRsZy1QMUJ1U0hrNzlzWFJWcXhIVUJqbGhqekNkR2ZSemJ4YklnQ3JjUXc2bDB6T0ExZ1h4WllfVHphdmlGOC10SVV6MlUxeDNGb1RIZUk2b1AyRThoWjZSUkdVb1dPU1ZvZHA4U3dPZmllck9oam43WFNXWUd0amdVOF9xb1BOZ1Azak9CS3hNUkJDUExWZk44ZVFTMjRhaWZOWHVJb043a0NTSjFOM0xDMWNVUmlQbHdFOV9DUHhDRUprMWRwWlI0bTJyaXhpalQyUQ?oc=5",
-   "time": "2026-12-10T09:29:00Z",
-   "location": null,
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   },
-   "incident_id": "fr_news_7f0f1923a37096e84515",
-   "id": "7f0f1923a37096e8"
-  },
-  {
-   "title": "\"นายก อบจ.สงขลา\" ชูแผนใหญ่แก้น้ำท่วมหาดใหญ่ครบวงจร",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "www.topnews.co.th",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qX2oxeW01TG1Da2FxOFVVREltM1MyU3Q2SGgwT2VJU0dSMW1hSVlSZjBkaFAwQnA0dUNPTE5pcUJISmQ4MUpGMkRBam5OejlCZjRma01B?oc=5",
-   "time": "2026-12-10T08:11:37Z",
-   "location": null,
-   "area": {
-    "code": "TH90",
-    "level": "province",
-    "name": "จ.สงขลา",
-    "bbox": [
-     100.057,
-     6.296,
-     101.104,
-     7.936
-    ]
-   },
-   "incident_id": "fr_news_3150851fe66ae6f5a8b3",
-   "id": "3150851fe66ae6f5"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 3.2 ประเทศเมียนมา (Myanmar)",
-   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.แม่สะเรียง จ.แม่ฮ่องสอน ประมาณ 177 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17559",
-   "time": "2026-12-10T05:21:06Z",
-   "magnitude": 3.2,
-   "location": {
-    "name": "ประเทศเมียนมา (Myanmar)",
-    "lat": 18.325,
-    "lng": 96.261,
-    "precision": "epicentre"
-   },
-   "id": "c813f123c66e9e3c"
-  },
-  {
-   "title": "'ฤดูหนาวไม่หนาว' ปี 2570 ไทยเสี่ยงภัยซ้อน ร้อนจัด-น้ำท่วม ในน้ำมีปลาในนามีพิษ\n.\n“ฤดูหนาวไม่หนาว” สัญญาณเตือนวิกฤติปี 2570 ไทยเสี่ยงร้อนจัด 42–43 องศาฯ เผชิญภัยแล้ง-น้ำท่วมซ้ำเติมมลพิษสะสม จากสารหนูปนเปื้อนแหล่งน้ำสู่สารเคมีตกค้างในห่วงโซ่อาหาร เร่งปฏิรูปโครงสร้างสิ่งแวดล้อมก่อนธรรมชาติและความมั่นคงอาหารถึงจุดวิกฤติ\n.\nประเทศไทยกำลังเผชิญวิกฤติสภาพภูมิอากาศและสิ่งแวดล้อมที่ซ้อนทับกัน ตั้งแต่ปรากฏการณ์ “ฤดูหนาวที่ไม่หนาว” ซึ่งอาจทำให้อุณหภูมิกรุงเทพฯ พุ่งถึง 42–43 องศาเซลเซียสในช่วงมีนาคม–เมษายน 2570 ไปจนถึงมลพิษสะสมในระบบนิเวศ ทั้งสารหนูเกินมาตรฐานในแม่น้ำกก แม่น้ำสาย และแม่น้ำรวก สารเคมีเกษตรตกค้าง ฝุ่น PM2.5 ตลอดจนขยะพลาสติกและน้ำเสียที่คุกคามทะเล\n.\nปัญหาเหล่านี้กำลังบั่นทอนทรัพยากรธรรมชาติ แหล่งน้ำ และความมั่นคงทางอาหาร จากประเทศที่เคยอุดมสมบูรณ์ด้วยภาพจำ “ในน้ำมีปลา ในนามีข้าว” วันนี้อาจกำลังเผชิญความจริงใหม่ “ในน้ำมีปลา ในนามีพิษ” โดย \"รศ.ดร.เสรี ศุภราทิตย์\" ผู้เชี่ยวชาญ IPCC และผู้อำนวยการศูนย์ภูมิอากาศและภัยพิบัติ มหาวิทยาลัยรังสิต ชี้ว่า นี่ไม่ใช่เพียงปัญหาสภาพอากาศ แต่เป็นวิกฤติ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMivAdBVV95cUxNMFBpYXBGdG8xRm9zS0VRdzcwLTJoTnZLcXZnWTJ5MFg1LVlndnVXV2J5SDctZWRvRTZ3U0FZdmxZRWhVZEJXWUlNRlQ3SEVrdE90eHFIWFNtNkt2eFhpYThWa0t4UFB3MmtPeWtuVWFqQVB4V0hVVFhaVjFVc0xpOFdCbzhNMEREOG5Ya05ORTJQak4yTWFad082Y012OVYycUhBZ0VmTUE1Z2pPLVpzOFpZRnBVTFB0SFM1RDlUV3NUVFFlVDcxMGYwNS1NcW5HcHNDeVpDQkY4Ym1ua2tKTmdMcWdCbDRTYUNGWC1vU3ZPMDlFZU9BY2ktWWFCNHdTTnFBcWxyNXpaeFNsTkE5SEVDWmxlcmpIM1hYMVZzYUF5YUdGUU1aSTZjOFF1bHdoX0pxXzM0eHhPSjFmc3ZoVWdwMmk3VFZVbXhTVWdKZ1k3cUNNR1JVSm1XQnBKZjFTNmdUWUdCdFlvWGdQbnlhMTBZdzhMR1o4MWRxS1cwcGZsVWZMT2dLdjVJRm9wZ2h4ZkotRnlPZ3MzTGtSQlU4eGZ3OVFEZkRHbkpHLXRackJVb21wU0piNTJ0Tzd6blp0ZGdCaWJjbHJqX2FUUkthaHl3V1dnV2kzOW5iSmhiZndOenAza2NMY3lYZ2U3UmlCVndBQzVyQXhVRXhvMUJJUDByUkxjV1RnTW5xZUFVR3Rabm5Nd1NSOUZ2TWg0aHBfMC1hOW51a0lVTFY3dnREMllSdjZRemxlaHdNMXVtTVA5X2VKbDROOElVQVFrQjhKajJ0c2ZmSG52bG93QmphMUlMQV8xTDdqdjlTb3pvd05lbS1mTm1zc3ZkMHdiRldNMWFpek5xNW5EeksyQ2xOUVNSU3U4blRydnMtU1JmdW9pdmJjemIwZ09HU2MzbnpQWERpYU54aXpLY0pHWmVvd2tpd1pCVUdnVml3V2NsNElrZkRfaERUUGE4bXpzQWR5Q2pNUHYxb3ZlSTk1UFh5MXUtVWxJcUJCVmtWSzRnbWZMakJyR3VoNldGWElwUFhpYTRtcWRMUHlOVWI0VzVlVWQwT2VyUmM4bU83V3laWnVwWm1IdWc4c1I5LVpOWXFOZlkybGtFbGtQNncxcUx5d0VIVmt4czlvbU1kWm43N0xOc3Z2al84enVleHN4V2RNRXV0LUlqTlQ2SU5DRGc4MXltZEQwRWwxd1pwNnNWc0RuUk5MLWdWZ1B4VkRSLVk4LXZURWM3Z0pNN01URFBFR3lYM25OZWtjdTJ2aw?oc=5",
-   "time": "2026-12-10T05:01:11Z",
-   "location": null,
-   "id": "a3519ddf17af46c9",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
+   "id": "612d565c7c83a9ff"
   }
  ]
 }
