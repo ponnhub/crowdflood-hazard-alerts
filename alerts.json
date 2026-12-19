@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-19T18:50:07Z",
+ "updated_at": "2026-12-19T21:49:44Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -16,19 +16,33 @@
   "other"
  ],
  "counts": {
-  "flood": 15,
-  "flash_flood": 2,
-  "storm": 8,
+  "flood": 17,
+  "flash_flood": 3,
+  "storm": 9,
   "landslide": 14,
-  "earthquake": 22,
+  "earthquake": 23,
   "wildfire": 1,
   "drought": 7,
-  "pm25": 15,
+  "pm25": 14,
   "heat": 0,
-  "tsunami": 4,
+  "tsunami": 5,
   "other": 0
  },
  "items": [
+  {
+   "title": "ญี่ปุ่นเตือนภัย “เมกะเควก” ช่วง 1 สัปดาห์หลังแผ่นดินไหว 7.4 นอกเกาะฮอกไกโด | Khaosod",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "earthquake",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yNkREZ0Vab0tTMllVd2FZU05qZUlfMVRZajlDSzRobmlvR0w4enBUMGRkb1V3RmJKZ0VNMTJsaGpYQWdhc3NoRUVmWHRmTm5Ed0QtRi13?oc=5",
+   "time": "2026-12-19T20:14:20Z",
+   "location": null,
+   "id": "8a22e556419ab57e"
+  },
   {
    "title": "อุตุฯเตือนภัยฉบับ 5ภาคเหนือ-อีสาน-ใต้ ระวังฝนตกหนักและคลื่นลมแรง17-21มิ.ย.นี้",
    "summary": "",
@@ -86,20 +100,6 @@
    "id": "01661fbe9ec04b98"
   },
   {
-   "title": "ญี่ปุ่นเตือนภัย “เมกะเควก” ช่วง 1 สัปดาห์หลังแผ่นดินไหว 7.4 นอกเกาะฮอกไกโด | Khaosod",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "high",
-   "urgent": true,
-   "official": true,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yNkREZ0Vab0tTMllVd2FZU05qZUlfMVRZajlDSzRobmlvR0w4enBUMGRkb1V3RmJKZ0VNMTJsaGpYQWdhc3NoRUVmWHRmTm5Ed0QtRi13?oc=5",
-   "time": "2026-12-19T08:39:43Z",
-   "location": null,
-   "id": "8a22e556419ab57e"
-  },
-  {
    "title": "ญี่ปุ่นเตือนภัย “เมกะเควก” ช่วง 1 สัปดาห์หลังแผ่นดินไหว 7.4 นอกเกาะฮอกไกโด",
    "summary": "",
    "category": "news",
@@ -126,6 +126,20 @@
    "time": "2026-12-19T06:30:00Z",
    "location": null,
    "id": "c0b433c2891df2d5"
+  },
+  {
+   "title": "แผ่นดินไหวญี่ปุ่น 7.2 แมกนิจูด เขย่านอกชายฝั่งฮอกไกโด ไร้เตือนภัยสึนามิ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "สยามรัฐ",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfX05YQkJQaEZDb05aYzJMdWJEVElxcXpMdkowRW8tandoZFo2eVFKd2FIN3l0OUJyMFpOdC03cEphQ3p1QUc2b2I3aTliNWdhb2g3b25R?oc=5",
+   "time": "2026-12-19T00:52:05Z",
+   "location": null,
+   "id": "63f6e82b777a21d7"
   },
   {
    "title": "แผ่นดินไหวขนาด 7.2 นอกชายฝั่งทางเหนือของญี่ปุ่น ไม่มีประกาศเตือนสึนามิ",
@@ -196,6 +210,46 @@
    "time": "2026-12-18T06:38:00Z",
    "location": null,
    "id": "c530af374a7d4533"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 2.8 ประเทศเมียนมา (Myanmar)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.แม่สาย จ.เชียงราย ประมาณ 61 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17599",
+   "time": "2026-12-19T21:14:37Z",
+   "magnitude": 2.8,
+   "location": {
+    "name": "ประเทศเมียนมา (Myanmar)",
+    "lat": 20.99,
+    "lng": 99.849,
+    "precision": "epicentre"
+   },
+   "id": "67670c5ed41a66ae"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 2.7 ประเทศเมียนมา (Myanmar)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.แม่สอด จ.ตาก ประมาณ 63 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17598",
+   "time": "2026-12-19T20:49:09Z",
+   "magnitude": 2.7,
+   "location": {
+    "name": "ประเทศเมียนมา (Myanmar)",
+    "lat": 17.151,
+    "lng": 98.195,
+    "precision": "epicentre"
+   },
+   "id": "f27734036e9c57c9"
   },
   {
    "title": "แผ่นดินไหว ขนาด 2.3 ประเทศเมียนมา (Myanmar)",
@@ -272,6 +326,32 @@
    "id": "8101955e4a586330"
   },
   {
+   "title": "รวมเบอร์ช่วยเหลือผู้ประสบภัยน้ำท่วมหาดใหญ่ รูปที่ 12",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "kapook.com",
+   "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoUURyYnd0R1p2NmFsc3FfQk1lenJOc2pjcHhKRmdvd0ZZdlFwcEVCR1g5UU5jejB2dTJNY2Zvbnc1ZjdFdnNraUdHeTFxTVo1eDc2N25JM1dpTndiemc?oc=5",
+   "time": "2026-12-19T14:46:30Z",
+   "location": null,
+   "area": {
+    "code": "TH90",
+    "level": "province",
+    "name": "จ.สงขลา",
+    "bbox": [
+     100.057,
+     6.296,
+     101.104,
+     7.936
+    ]
+   },
+   "incident_id": "fr_news_a02cb69ff36b79603dfc",
+   "id": "a02cb69ff36b7960"
+  },
+  {
    "title": "สลด คนงานก่อสร้างสถานีสูบน้ำฯ ถูกดินถล่มทับร่าง เสียชีวิต 2 ศพเจ็บ 1",
    "summary": "",
    "category": "news",
@@ -304,6 +384,32 @@
     "precision": "epicentre"
    },
    "id": "562e23cf7efaed62"
+  },
+  {
+   "title": "รวมช่องทางบริจาคน้ำท่วมหาดใหญ่ ผ่านหน่วยงานรัฐและองค์กรที่เชื่อถือได้ รูปที่ 6",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "kapook.com",
+   "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nQVhnOVVjdlF4eVptSHFJel91Y1QtUXBTZGU3bUlpRkdyZXFmZ0cxV3dxNkZvRFVzZWJLNEsyMlhKYW4xa3hZV2RhSElXelZtRGJJZS1aZE1ub1JXOGc?oc=5",
+   "time": "2026-12-19T12:51:35Z",
+   "location": null,
+   "area": {
+    "code": "TH90",
+    "level": "province",
+    "name": "จ.สงขลา",
+    "bbox": [
+     100.057,
+     6.296,
+     101.104,
+     7.936
+    ]
+   },
+   "incident_id": "fr_news_4c8d7105755cde2a2d3a",
+   "id": "4c8d7105755cde2a"
   },
   {
    "title": "แผ่นดินไหว ขนาด 3.0 ประเทศเมียนมา (Myanmar)",
@@ -354,20 +460,6 @@
    "id": "f23cf8f3aa36fdce"
   },
   {
-   "title": "คำเตือนเกี่ยวกับความเสี่ยงที่จะเกิดแผ่นดินไหวครั้งใหญ่ในทะเลนอกชายฝั่งทางเหนือของญี่ปุ่น",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmZNdmFiN0pWMXN6VzBjVGFzQnFhWThEYkladWx2aHlZM0RYZjBGR3R1Uzk4SXhNNVNOcEhTMlplT3hsemdOY1RrRGZIU2pQUzVDdElGSHhrRGdSaExEM2Uta0l1aXR0ZFd1YzBaZGUtUnR2eTBOX2RKNERyN0lyRkoydjFXSzhpVjNB?oc=5",
-   "time": "2026-12-19T11:02:53Z",
-   "location": null,
-   "id": "674b3b3afe076e7d"
-  },
-  {
    "title": "เปิดภาพความเสียหาย เหตุดินโคลนถล่มบนเทือกเขาแอนดีส ฝังกลบบ้านเรือนปชช. 80 หลัง ดับแล้ว 21 ศพ",
    "summary": "",
    "category": "news",
@@ -380,6 +472,26 @@
    "time": "2026-12-19T10:52:38Z",
    "location": null,
    "id": "94df60b5002ad187"
+  },
+  {
+   "title": "วินาทีกู้ภัย ช่วยเหลือ #ผู้ป่วย หนี #น้ำป่าไหลหลาก ในตำบลแม่เหียะ จังหวัด #เชียงใหม่ #ข่าวออนไลน์7HD",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flash_flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "www.ch7.com",
+   "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa2NUSTJxeHFGQTJQMmtfLVVfelBHZ3c0bVl1cEtHTjhNVHF1cExKd25uVGhjRnRoVlRmQm9JXzRETlNMbGpTeXVQZWJRWHgydGtfMUdVTlluSm1IUndCaVZOYmU4T3Nxd3VncjZwblM0cm12bmhDckw0dDVncVJZUUdRTFV2dw?oc=5",
+   "time": "2026-12-19T10:44:53Z",
+   "location": {
+    "name": "ต.แม่เหียะ",
+    "lat": 18.7489204,
+    "lng": 98.9343881,
+    "precision": "subdistrict"
+   },
+   "incident_id": "fr_news_d742f0b24e8521170268",
+   "id": "d742f0b24e852117"
   },
   {
    "title": "ต้อม ณหทัย น้ำท่วมบ้านอยุธยา สูงระดับอก สุดช้ำ.. บ้านเรือหรูหลักล้าน ล่มไปต่อหน้า รูปที่ 9",
@@ -576,6 +688,20 @@
    "id": "e094f2a68bb7ef70"
   },
   {
+   "title": "ญี่ปุ่นเตือนถึงความเสี่ยงที่จะเกิดแผ่นดินไหวครั้งใหญ่ภายในสัปดาห์หน้า",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWJCaEt3T29KZWRyQ0RZSk9Vd0NuV2VoT3RJcXFLQzUxVENvV2pjdUtuZ2twb2Q2RE1CR1Itb3F0Y2N2OEZNLWVvRmdOVW5fYmV2UFJ4Ym1GSHVfMXQwSmJLbGQtelpNWERwSXdzeFIwbDl6MjhZbEtaNVd2TlgwV09xdlc3RzFpbGRSMXF2NlcwVFk?oc=5",
+   "time": "2026-12-19T05:04:04Z",
+   "location": null,
+   "id": "6563b1e20fd2fb07"
+  },
+  {
    "title": "\"กรมโยธาฯ\" ลงพื้นที่เชียงราย เร่งเครื่อง 2 โครงการใหญ่ แก้น้ำท่วมแม่จัน-ปั้นแลนด์มาร์กริมน้ำกก",
    "summary": "",
    "category": "flooding",
@@ -614,6 +740,20 @@
    "time": "2026-12-19T04:40:41Z",
    "location": null,
    "id": "e0729c7c122f1788"
+  },
+  {
+   "title": "รวมภาพความเสียหาย แผ่นดินไหว สปป.ลาว ยัน ภาพตึกร้าว เป็นภาพเก่า เหตุดินถล่ม รูปที่ 12",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "kapook.com",
+   "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CUzhXazlqVFdqX3lZeE9CWGlTcnREMGVqcmp4TDJpcnNiR2pENWFOOGdWTDZ1MTg4TjAzaHlqV3JJZVIyZkVPQ284aEtSM1RIMmh4dG1fc3pXQkRG?oc=5",
+   "time": "2026-12-19T04:14:40Z",
+   "location": null,
+   "id": "8306df698a7b50b4"
   },
   {
    "title": "แผ่นดินไหว ขนาด 4.8 ใกล้ชายฝั่งตะวันตกทางตอนใต้ของประเทศเมียนมา (Near South Coast of Myanmar)",
@@ -902,6 +1042,20 @@
    "id": "6693825f5836be1f"
   },
   {
+   "title": "สภาพอากาศวันนี้ หลายพื้นที่มีฝนตก หลังจากนั้นอากาศหนาวมาแน่อุณหภูมิลดมีลมแรง",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Thai PBS",
+   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWVEVfQnc5NHFCUHBwWjhFbkI0Z1FiOUFSSDVpTFloZTZlYjBwQk1pMG9kd2Y0SUl3b01obC0tdzEwSlFrYkFHTWNtSGQxaENQYjNUcDVBTlo?oc=5",
+   "time": "2026-12-19T01:18:08Z",
+   "location": null,
+   "id": "ae9eaa01ac06550b"
+  },
+  {
    "title": "คนบันเทิงผนึกกำลังลุยช่วยน้ำท่วมหาดใหญ่ ส่งกำลัง-กำลังทรัพย์สู้ไปด้วยกัน รูปที่ 14",
    "summary": "",
    "category": "flooding",
@@ -966,26 +1120,6 @@
    },
    "incident_id": "fr_news_073d4acdba2dc889d70b",
    "id": "073d4acdba2dc889"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 3.2 ประเทศเวียดนาม (Vietnam)",
-   "summary": "ทางทิศตะวันออกเฉียงใต้ของ อ. โขงเจียม จ.อุบลราชธานี ประมาณ 254 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17589",
-   "time": "2026-12-18T21:22:00Z",
-   "magnitude": 3.2,
-   "location": {
-    "name": "ประเทศเวียดนาม (Vietnam)",
-    "lat": 14.916,
-    "lng": 107.829,
-    "precision": "epicentre"
-   },
-   "id": "25b8be17cbac8ed9"
   },
   {
    "title": "#ฝนตก น้ำท่วมขัง ทำทางหลวงชนบท มส. 3004 #แม่ฮ่องสอน #ข่าวออนไลน์7HD",
@@ -1368,31 +1502,6 @@
    "id": "914450de6691902c"
   },
   {
-   "title": "กทม.อ่วม! ฝุ่น PM 2.5 เกินมาตรฐาน 21 เขต มีผลต่อสุขภาพ นักวิชาการชี้ไทยอยู่ช่วง “ฤดูซอมบี้”",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "ช่อง3",
-   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kcVVoMXJtck16Q1V3bXUtYTRRNWpQNldtRVpnQkZoX0FpOUNacmRDS3ZNU0pDdGlrNy0tMUN0V1d5Tl9nUDhXSnBld3YwNU1aV0ZURU9zcUZQQQ?oc=5",
-   "time": "2026-12-18T05:54:17Z",
-   "location": null,
-   "id": "8e3bdaa397f3050b",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
-  },
-  {
    "title": "FAO เตือน ภัยแล้งปี 70 ถล่มเกษตรไทย ฝนทิ้งช่วง ต้นทุนพุ่ง รายได้หด",
    "summary": "",
    "category": "news",
@@ -1551,20 +1660,6 @@
    "time": "2026-12-18T02:05:29Z",
    "location": null,
    "id": "b242ae999f0d749b"
-  },
-  {
-   "title": "วิธีเช็กรอยร้าวจากแผ่นดินไหว แบบไหนอันตราย แจ้งใครได้บ้าง รูปที่ 11",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "kapook.com",
-   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qaWVsNUFubjl2b25tSWFPcGl6b2I1Rk9nQ2hIbUU1UVpYTTJVZEpyVmN1QmdnNTlLZEo1cDdpS2U4MVRwdHZ5cjBjTWZtc2pXLVJVZ0loT1l2UQ?oc=5",
-   "time": "2026-12-17T20:27:23Z",
-   "location": null,
-   "id": "c3a9dab723b4cf96"
   }
  ]
 }
