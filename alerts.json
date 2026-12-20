@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-19T21:49:44Z",
+ "updated_at": "2026-12-20T00:22:05Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -16,19 +16,33 @@
   "other"
  ],
  "counts": {
-  "flood": 17,
+  "flood": 18,
   "flash_flood": 3,
-  "storm": 9,
+  "storm": 8,
   "landslide": 14,
-  "earthquake": 23,
+  "earthquake": 22,
   "wildfire": 1,
   "drought": 7,
-  "pm25": 14,
+  "pm25": 15,
   "heat": 0,
   "tsunami": 5,
   "other": 0
  },
  "items": [
+  {
+   "title": "มีการออกประกาศเตือนภัยน้ำท่วมฉับพลัน ดินถล่ม และดินทรุดตัว สำหรับเมืองเว้ บริเวณฟู่ล็อค จันมาย-ลังโค ในวันที่ 20 ธันวาคม 2569",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaVVHT0tITkt0SlN5dklNWFJsdlBMZG9Gc3N4SzB1ZTBVQzR0cVlzdTAtbTZZZTZQQ2JORUpZaF9YZUNNeTJnQ3ByM2JzRnFCQ3JoaWx5Wi1LUUpKekptdFRIanlQcWIwYmc4NUtOY0x2XzRCTjF3WTNjVU9nQkxJOWstcWlUQkVmZzRrdGN6VzhDR1NsYmdjdUlsNEU3Y080Z1JJYnRVcVZ6amREdktvUUNUN1J2VzlN?oc=5",
+   "time": "2026-12-19T22:12:55Z",
+   "location": null,
+   "id": "a366782317ec06fb"
+  },
   {
    "title": "ญี่ปุ่นเตือนภัย “เมกะเควก” ช่วง 1 สัปดาห์หลังแผ่นดินไหว 7.4 นอกเกาะฮอกไกโด | Khaosod",
    "summary": "",
@@ -56,34 +70,6 @@
    "time": "2026-12-19T11:01:38Z",
    "location": null,
    "id": "8b8aab71d41b9764"
-  },
-  {
-   "title": "📢 ประกาศกรมอุตุนิยมวิทยา ฉ.7 | 19 ธ.ค. 2569 เวลา 17.00 น.\nอากาศหนาวเย็นบริเวณประเทศไทยตอนบน และคลื่นลมแรงบริเวณอ่าวไทย\n❄️ 20–24 ธ.ค. เตรียมรับลมหนาวระลอกใหม่! มวลอากาศเย็นกำลังแรงจากจีนจะแผ่ลงมาปกคลุมไทยตอนบน ช่วงแรกบางพื้นที่อาจมีฝน ก่อนอากาศจะเย็นลงและมีลมแรง\n🌡️ ภาคอีสาน อุณหภูมิลดลง 4–6°C\n🌡️ ภาคเหนือ ภาคกลาง ภาคตะวันออก รวมถึงกรุงเทพฯ และปริมณฑล ลดลง 2–5°C\n\n⚠️ ดูแลสุขภาพจากอากาศที่เปลี่ยนแปลงรวดเร็ว ระวังไฟไหม้ในช่วงอากาศแห้งและลมแรง\n\n🌊 อ่าวไทยคลื่นสูง 2–3 เมตร บริเวณฝนฟ้าคะนองสูงกว่า 3 เมตร เรือเล็กควรงดออกจากฝั่ง และประชาชนชายฝั่งอ่าวไทยระวังคลื่นซัดเข้าฝั่ง\n\n👇 เช็กรายชื่อจังหวัดที่คาดว่าจะมีอากาศหนาว 20–24 ธ.ค. ในคอมเมนต์\n\n#กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "storm",
-   "severity": "high",
-   "urgent": true,
-   "official": true,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMi4AZBVV95cUxQXzBaY0lUVnVTTXdsTGVCTnNDRjdaWmpZXzFjV0hranFwQjFWeFJmU1JSR25fakpGNnVVYzFtZEw5UHV1MFpjMFBmbzNsMWU2dHlMY3IwQTFYOGFWcVRPT01mQXp1bWdkdEFHc1dTTk1PbEowRmlxWEhsZEQ4UDU5emJaRVFLWFptNE5CUk1KVGdPNTZKc0RDd1g4T3dwbUE5MmVhTDUtajdUWkpxRlJhWURpb0tPcktxTGhoLVk4RGhkdmd0UmtGbGRpSDVmOXpiTW12NkV1ZW5tNXo3RzBpbDBRXzM5ZXhjTnJlOEs5Mzk5VUNLYkQ2VEVWcGlnTERXR1ZwLWEzc05YT1FuOWxfTDFqdE5vblFlNkhQOWJFNUxKdE1aUE93S3UwaEoxMDByVjM2dF96Rzc2SDNqRDZCbGVKY05saGtrYlNBSjhSbkNLdE9EQUhkUjNLODkyc3dhSUhrZW94d19sd1VaMHBiaWhuUUI5MkNkdFp1QXlGYk40OXUweXpOOWstTkdjME8zYkpWSm5zUF9CdUJHSVVaaHVWamN2YXE0WDMyX2NRVTd2OGtBbVpxYUF6UGhWOXdHTW5sZzJrWFY0YzhVUzFPTmtwenh0czRUU2xpTnNvWHU0YzZZTHI4SGQ2WTNna0UwM0xTbmxSTkNmZ1hQcmJJSWtEZmROckhaQlNqX3NnZ0NfTFJXVktzeWlXeXVsbHFleTFKVzJ1Q0gyNHl5VWdtcWtFNXptc3BTQVkxMXhDWk5CYnNUMkh0THlQcE5QU1lUY2w5VkI5V0NRSW5zRS03T0t1dzJuUkd2Vzh1dUwwb28wM28zRkg2VE13R2x5MW04VlhNQWQzVlZWTGcwTHBkQUI5UXNUUFYwb3pvQUNpZVdhdkRfTXdxdVZOU3VRQlA5cHg2Tm9Hb3JvWUV1LWg4MDJ0aUVpYXF1M21kUUo4SV9aZGU0eWRnd1pCTHdIRHpkNVIzajFObDhiZm45cDNIRVEwLXZINDV0YndUcWcxR3VkYTB4LUtFdFRnTUpBMEZJSmZyUThDWEFVS2VybmV0UjhKcVRhbncxcjVfdHNsajQ5OTRMWHprdjVzanBUazBtRDFDN2l2dmxwQWJybHlQTGQ2N1RtMk4yNmlvbk1lYnQ?oc=5",
-   "time": "2026-12-19T10:35:18Z",
-   "location": null,
-   "id": "0a047d77a2049a15"
-  },
-  {
-   "title": "ญี่ปุ่นออกประกาศเตือนประชาชนใน 7 จังหวัด เสี่ยงแผ่นดินไหวใหญ่ซ้ำ!! | The Bangkok Insight",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "high",
-   "urgent": true,
-   "official": true,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KUHlSR3NNaW93YjE3cVBlZWVzRnhIUS1fWWJWV3FRMU9qNEUyTHVHYUxsUDhBOS1jSS1uNjJyQ2szWkw0a01EWWZaWW1RR1BUOGlBRGFB?oc=5",
-   "time": "2026-12-19T10:11:30Z",
-   "location": null,
-   "id": "cc51fc689912f0f2"
   },
   {
    "title": "เตือนภัย! ระวัง SMS ปลอม อ้างแจกของขวัญปีใหม่ หลอกกดลิงก์ดูดข้อมูลก่อนหลอกโอนเงิน | The Bangkok Insight",
@@ -198,6 +184,20 @@
    "id": "3a078a01b821a1fa"
   },
   {
+   "title": "การแจ้งเตือนคุณภาพอากาศในบอสเนียและเฮอร์เซโกวีนา",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "IQAir",
+   "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWRG1ZcTdObjUzMHpqdUp3LUhJaFJ3VWhNWjJHYUJKNHJHeXgyX2F3cXZzUlFudXczU3llbEVHbko5OEdGVWpsVDlRajNaUjFIWWNCTm9tY2VwMHN0cnpiVFFrMTBpT09XQzdvLXo5MG1Qd1hJdnJvZkFXV2VJYUU?oc=5",
+   "time": "2026-12-18T10:01:19Z",
+   "location": null,
+   "id": "937619e090be48fd"
+  },
+  {
    "title": "FAO เตือนภัยแล้งปี 70 กระทบฤดูเพาะปลูก-ผลผลิตเกษตรไทย",
    "summary": "",
    "category": "news",
@@ -210,6 +210,20 @@
    "time": "2026-12-18T06:38:00Z",
    "location": null,
    "id": "c530af374a7d4533"
+  },
+  {
+   "title": "ญี่ปุ่นเตือนถึงความเสี่ยงที่จะเกิดแผ่นดินไหวครั้งใหญ่ หลังเกิดแผ่นดินไหวขนาด 7.4 ริกเตอร์",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0k2enFRcm1QNTRpOUdjUS1pZUZPajBZNWhQWkNWOFJqRVpwOFpjTlZqekVNTEhPVEFHXzAtbFZKaGMxVVBuY0RPLS1saVd6QlBoMENXbUVST0p0Y3NWTFBWTF9NZVU1T01qa1hxMGp1UjRneTlGM1hXTDNyZkMwZHNmYzluYkxqWE11UEEyMkpSWmJm?oc=5",
+   "time": "2026-12-20T00:16:02Z",
+   "location": null,
+   "id": "75f696452b973c6b"
   },
   {
    "title": "แผ่นดินไหว ขนาด 2.8 ประเทศเมียนมา (Myanmar)",
@@ -284,6 +298,32 @@
    "time": "2026-12-19T16:53:02Z",
    "location": null,
    "id": "287d6891b34cef8d"
+  },
+  {
+   "title": "ต้อม ณหทัย น้ำท่วมบ้านอยุธยา สูงระดับอก สุดช้ำ.. บ้านเรือหรูหลักล้าน ล่มไปต่อหน้า รูปที่ 8",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "high",
+   "urgent": false,
+   "official": false,
+   "source": "kapook.com",
+   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6aWd5dVJ5MnF5TFMtUDYySDdrVVJTY053b05lWTVmQVkyeU53NjBTZDZLZE9MaEU1Y3hPWnBvYmFsOTd3ZkY2X3VjWjdBT2NUcTV6QkgyWi1UUQ?oc=5",
+   "time": "2026-12-19T16:31:58Z",
+   "location": null,
+   "area": {
+    "code": "TH14",
+    "level": "province",
+    "name": "จ.พระนครศรีอยุธยา",
+    "bbox": [
+     100.213,
+     14.112,
+     100.823,
+     14.672
+    ]
+   },
+   "incident_id": "fr_news_17aac135472569bb55d0",
+   "id": "17aac135472569bb"
   },
   {
    "title": "แผ่นดินไหว ขนาด 2.7 ใกล้ชายฝั่งทางตอนใต้ของประเทศเมียนมา (Near South Coast of Myanmar)",
@@ -460,6 +500,20 @@
    "id": "f23cf8f3aa36fdce"
   },
   {
+   "title": "วิธีเช็กรอยร้าวจากแผ่นดินไหว แบบไหนอันตราย แจ้งใครได้บ้าง รูปที่ 8",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "kapook.com",
+   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oR0phakoyb1RJS2pNRTFadWhXZ2p0RVpDQmJEYVNwNGd0ZG9mWXZKcDlpSkJCTC1URFNJbFN1d2Z0ckVJY3A1bEpfaWZGbzliSE1yWC0wQkJzdw?oc=5",
+   "time": "2026-12-19T10:56:43Z",
+   "location": null,
+   "id": "b6ecef2693b6aaae"
+  },
+  {
    "title": "เปิดภาพความเสียหาย เหตุดินโคลนถล่มบนเทือกเขาแอนดีส ฝังกลบบ้านเรือนปชช. 80 หลัง ดับแล้ว 21 ศพ",
    "summary": "",
    "category": "news",
@@ -532,20 +586,6 @@
    "time": "2026-12-19T09:16:02Z",
    "location": null,
    "id": "5800377d12bec4a5"
-  },
-  {
-   "title": "ก่อสร้างถนนและสะพานลอยชั่วคราวเพื่อแก้ไขปัญหาดินถล่มบนทางหลวงหมายเลข 28",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNllVOXlzRnRSZlhoNmVEd25lRUVfUWppcEdhc0ZfLVNUekJMamR1LUVHeGIxSERmWG10S25WN0xMSXVLRVc5WUg4c2JKd1NyQmM1TkMtLXNVWktBUmQ1ZG81NFFSVkxpTUdxU3ZSUG1nbEtxNDgwM25vQ3k0dlJzY25wSXAxQQ?oc=5",
-   "time": "2026-12-19T09:14:49Z",
-   "location": null,
-   "id": "347c5e7b84648e85"
   },
   {
    "title": "ด่วน! ดินถล่มแนววางท่อประตูน้ำ เบื้องต้นเสียชีวิตแล้ว 2 ราย เจ็บสาหัส 1",
@@ -686,20 +726,6 @@
    "time": "2026-12-19T05:41:00Z",
    "location": null,
    "id": "e094f2a68bb7ef70"
-  },
-  {
-   "title": "ญี่ปุ่นเตือนถึงความเสี่ยงที่จะเกิดแผ่นดินไหวครั้งใหญ่ภายในสัปดาห์หน้า",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWJCaEt3T29KZWRyQ0RZSk9Vd0NuV2VoT3RJcXFLQzUxVENvV2pjdUtuZ2twb2Q2RE1CR1Itb3F0Y2N2OEZNLWVvRmdOVW5fYmV2UFJ4Ym1GSHVfMXQwSmJLbGQtelpNWERwSXdzeFIwbDl6MjhZbEtaNVd2TlgwV09xdlc3RzFpbGRSMXF2NlcwVFk?oc=5",
-   "time": "2026-12-19T05:04:04Z",
-   "location": null,
-   "id": "6563b1e20fd2fb07"
   },
   {
    "title": "\"กรมโยธาฯ\" ลงพื้นที่เชียงราย เร่งเครื่อง 2 โครงการใหญ่ แก้น้ำท่วมแม่จัน-ปั้นแลนด์มาร์กริมน้ำกก",
@@ -1028,20 +1054,6 @@
    }
   },
   {
-   "title": "😷 นายกฯ สั่งผู้ว่าฯ ทั่วประเทศคุมเผารับฤดูฝุ่น PM2.5 ให้ ปภ. พิจารณาตั้งกองบัญชาการ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "high",
-   "urgent": false,
-   "official": true,
-   "source": "ขอนแก่นลิงก์ Khon Kaen Link",
-   "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Vd0VfSHBKN2VGdVBSTDhlOFRlQmNvZ2Z0SFQtTF9vMDVaZW1nUnZaWVNxNVRZMUFDNkVGQ1g5MGdSeW9mZmlsRTFZMWpyZU83VWpYdg?oc=5",
-   "time": "2026-12-19T01:35:13Z",
-   "location": null,
-   "id": "6693825f5836be1f"
-  },
-  {
    "title": "สภาพอากาศวันนี้ หลายพื้นที่มีฝนตก หลังจากนั้นอากาศหนาวมาแน่อุณหภูมิลดมีลมแรง",
    "summary": "",
    "category": "news",
@@ -1160,20 +1172,6 @@
    "time": "2026-12-18T18:56:15Z",
    "location": null,
    "id": "9f155de53c9765e8"
-  },
-  {
-   "title": "แผ่นดินไหว 7.2 นอกชายฝั่งฮอกไกโด ญี่ปุ่น สั่นสะเทือนทั่วภาคเหนือ ยังไม่พบความเสียหาย",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Thairath.co.th",
-   "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ISkRvUUQ5V29pcVZPemt0ZjZXTkZWeEZqMmhuS3ZpWVlmOUhDbE5iZzlTNEM2TnN0eUo0eTlJTEFoR2VHWUVwM0RmTTVFLXl3SGFxOWI0WFFoTlU?oc=5",
-   "time": "2026-12-18T17:36:25Z",
-   "location": null,
-   "id": "1af99dfe7d6a0520"
   },
   {
    "title": "กรมโยธาธิการและผังเมือง ลงพื้นที่จังหวัดเชียงราย ติดตาม 2 โครงการสำคัญ เพิ่มประสิทธิภาพการป้องกันน้ำท่วมชุมชนแม่จัน ควบคู่การพัฒนาพื้นที่ริมแม่น้ำกก ยกระดับคุณภาพชีวิตประชาชน",
@@ -1500,6 +1498,31 @@
    },
    "incident_id": "fr_news_914450de6691902c24b0",
    "id": "914450de6691902c"
+  },
+  {
+   "title": "กทม.อ่วม! ฝุ่น PM 2.5 เกินมาตรฐาน 21 เขต มีผลต่อสุขภาพ นักวิชาการชี้ไทยอยู่ช่วง “ฤดูซอมบี้”",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "ช่อง3",
+   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kcVVoMXJtck16Q1V3bXUtYTRRNWpQNldtRVpnQkZoX0FpOUNacmRDS3ZNU0pDdGlrNy0tMUN0V1d5Tl9nUDhXSnBld3YwNU1aV0ZURU9zcUZQQQ?oc=5",
+   "time": "2026-12-18T05:54:17Z",
+   "location": null,
+   "id": "8e3bdaa397f3050b",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
   },
   {
    "title": "FAO เตือน ภัยแล้งปี 70 ถล่มเกษตรไทย ฝนทิ้งช่วง ต้นทุนพุ่ง รายได้หด",
