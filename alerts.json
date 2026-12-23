@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-23T15:13:03Z",
+ "updated_at": "2026-12-23T20:43:16Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -20,15 +20,40 @@
   "flash_flood": 2,
   "storm": 5,
   "landslide": 10,
-  "earthquake": 16,
+  "earthquake": 14,
   "wildfire": 3,
-  "drought": 8,
+  "drought": 9,
   "pm25": 9,
   "heat": 2,
   "tsunami": 0,
   "other": 1
  },
  "items": [
+  {
+   "title": "แจ้งเตือนด่วน! ปภ. ส่ง Cell Broadcast เตือนพื้นที่ อ.สุคิริน–อ.แว้ง จ.นราธิวาส ฝนตกต่อเนื่อง ระวังน้ำท่วมฉับพลัน น้ำป่าไหลหลาก ดินโคลนถล่ม น้ำล้นตลิ่ง และน้ำท่วมขัง",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "flash_flood",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "NBT CONNEXT",
+   "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55c1dONHpZVzBzTm5SU0d2Nll2SnZBRF9zNGtWano0SmxpaldTMHk2MHpZRlUzOEtPZXV1UEFaS1Nwd2t6ZXF6YW5Rbk5lYU1rRlpMSEI3S0lCVVdzVGNLR1J0Y2k4Ri1WcHo1NHE0WQ?oc=5",
+   "time": "2026-12-23T08:42:51Z",
+   "location": null,
+   "id": "7cf010c40a225719",
+   "area": {
+    "code": "TH9609",
+    "level": "amphoe",
+    "name": "อ.สุคิริน จ.นราธิวาส",
+    "bbox": [
+     101.618,
+     5.733,
+     101.828,
+     6.088
+    ]
+   }
+  },
   {
    "title": "นอ.สุคิรินแจ้งเตือนเฝ้าระวังน้ำท่วมฉับพลัน น้ำป่าไหลหลาก และดินโคลนถล่ม หลังมีฝนตกสะสมและยังคงตกต่อเนื่อง ขอประชาชนเตรียมพร้อมรับมือสถานการณ์",
    "summary": "",
@@ -39,7 +64,7 @@
    "official": true,
    "source": "NBT CONNEXT",
    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hQW50UE5fX2VfZVEzZFVEazlGcjZJZVJxQXhJODZvYjlwUG8tdTI4QzZNRjR1V0RZbUZvMlpabTl5SFh4WXFQXzg1cjBnN3Nab1Bia2RMQW1mZThuYlNZangwNDdVUjBWQ25mLTdDMA?oc=5",
-   "time": "2026-12-23T08:42:49Z",
+   "time": "2026-12-23T08:42:50Z",
    "location": null,
    "id": "65155e6cbea812e0"
   },
@@ -106,6 +131,100 @@
    "time": "2026-12-22T09:20:22Z",
    "location": null,
    "id": "e9dc4c355ce6cc8d"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 2.4 ต.ไทรโยค อ.ไทรโยค จ.กาญจนบุรี (Tambon Sai Yok, Amphoe SaiYok, Kanchanaburi)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.ไทรโยค จ.กาญจนบุรี ประมาณ 50 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17616",
+   "time": "2026-12-23T20:30:29Z",
+   "magnitude": 2.4,
+   "location": {
+    "name": "ต.ไทรโยค อ.ไทรโยค จ.กาญจนบุรี (Tambon Sai Yok, Amphoe SaiYok, Kanchanaburi)",
+    "lat": 14.48,
+    "lng": 98.878,
+    "precision": "epicentre"
+   },
+   "id": "71affdbf9c03f112"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 3.2 พรมแดนประเทศเมียนมา - ประเทศจีน (Myanmar - China Border Region)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.แม่สาย จ.เชียงราย ประมาณ 234 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17615",
+   "time": "2026-12-23T18:00:47Z",
+   "magnitude": 3.2,
+   "location": {
+    "name": "พรมแดนประเทศเมียนมา - ประเทศจีน (Myanmar - China Border Region)",
+    "lat": 22.545,
+    "lng": 99.822,
+    "precision": "epicentre"
+   },
+   "id": "2951bddcc787c87b"
+  },
+  {
+   "title": "โศกนาฏกรรมกลางดึก! ดินถล่มทับรถหลายคันในเปรู | Workpoint News Daily | 23 ธ.ค.69",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Workpoint TV",
+   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oN0FRM3B4eldUZElmR2wyNUlUdUk4THFQcXlLRnBZSVJPUWxPN1NjSTBxU3ZIQXh3REppMkk1Y3RnajdFMllMazBqY3NGd19YTjhaZGNOUQ?oc=5",
+   "time": "2026-12-23T17:30:34Z",
+   "location": null,
+   "id": "44fefd291fbcb961"
+  },
+  {
+   "title": "ดีพร้อมจัดใหญ่ “อุตสาหกรรมแฟร์” เชียงใหม่ รวมกว่า 100 ร้าน SMEs สู้วิกฤตน้ำท่วม",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "สยามรัฐ",
+   "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HUGhDRTBGc2tSTlhoN1NsQm1hWUJwY3Vwd2JXTlM1dEFEdmtWTmxVVkxDcjhieFpJNWZZb0E5LVhHZ1IxWl9SSER3?oc=5",
+   "time": "2026-12-23T15:38:11Z",
+   "location": null,
+   "area": {
+    "code": "TH50",
+    "level": "province",
+    "name": "จ.เชียงใหม่",
+    "bbox": [
+     98.01,
+     17.244,
+     99.571,
+     20.147
+    ]
+   },
+   "incident_id": "fr_news_0e8645e66b0752d67884",
+   "id": "0e8645e66b0752d6"
+  },
+  {
+   "title": "โบลิเวีย: น้ำท่วมและดินถล่มคร่าชีวิต 6 คน คนงานเหมือง 35 คนติดอยู่",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRC1IRGRRbkY1WE1Ua0ZXUkp6QndFa1VqMWZKa2N1TV9JZDhCeE9wdC1lMER5ME9rRG0yTFMzbDZVUkdMbS1jbllRekE0YjJXcDAwVlhMcTFNSllOUF90ZUtVM0x3SG8wWnZyTnEtdzg0MWZXbTZfUmIxNVFBdDhZekQ3cllLZ2xoZEk2cTByRTAzaEtlblBVOTJ0QWlVeTJpanc?oc=5",
+   "time": "2026-12-23T15:32:21Z",
+   "location": null,
+   "id": "c6f4aa4bbb6f1545"
   },
   {
    "title": "ปภ. เฝ้าระวังเข้ม หมอกควัน-PM 2.5 พร้อมลุยภารกิจป้องกันไฟป่า 9 จังหวัดภาคเหนือ",
@@ -266,20 +385,6 @@
    }
   },
   {
-   "title": "[วิดีโอ] ข่าวต่างประเทศ 23/12: สหรัฐฯ โจมตีเรือสินค้า; ดินถล่มในเปรูคร่าชีวิต 23 ราย; เมสซีโชว์ฟอร์มยอดเยี่ยมในค่ำคืนรำลึกถึงเตเวซ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMHZ5SWhjblJFZV9HRm5ET2gwV0l6NUp6Q3dXTDZHc0VPQzZuLW1vX2hrMUZpX3pLN3p1ZFlmTFhldm1YZ2hwUjZhMDR4Sng4ei1lcWVvV3J2VHoxaE83cmpZNzVBNXFxdnVmMzJxVGtvYmhIZy1FNHdyT0JFUm4zREtlb0kwajFvbFVxVUJJcWZzVFRZMVBqVEZod0tWeWZ2c1JrbFhFcG9NVHZCYmNVaV9zQUE5RE1UeHVwdjdRbE9pVTNZM1BFeERVdnVRektaZUdqRzlyQm1rdlJLNFNweThNUW53c1lw?oc=5",
-   "time": "2026-12-23T10:18:17Z",
-   "location": null,
-   "id": "5a7ef2a134daab1e"
-  },
-  {
    "title": "ยศชนัน ถือธงนำเพื่อไทยเปิดโหมด ‘เกียร์ 5’ ลุยงาน 24 ชม. เดินหน้ากู้ศรัทธา",
    "summary": "",
    "category": "flooding",
@@ -399,32 +504,6 @@
    "id": "f5c2d10598f1faf5"
   },
   {
-   "title": "แจ้งเตือนด่วน! ปภ. ส่ง Cell Broadcast เตือนพื้นที่ อ.สุคิริน–อ.แว้ง จ.นราธิวาส ฝนตกต่อเนื่อง ระวังน้ำท่วมฉับพลัน น้ำป่าไหลหลาก ดินโคลนถล่ม น้ำล้นตลิ่ง และน้ำท่วมขัง",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flash_flood",
-   "severity": "low",
-   "urgent": false,
-   "official": true,
-   "source": "NBT CONNEXT",
-   "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55c1dONHpZVzBzTm5SU0d2Nll2SnZBRF9zNGtWano0SmxpaldTMHk2MHpZRlUzOEtPZXV1UEFaS1Nwd2t6ZXF6YW5Rbk5lYU1rRlpMSEI3S0lCVVdzVGNLR1J0Y2k4Ri1WcHo1NHE0WQ?oc=5",
-   "time": "2026-12-23T08:42:50Z",
-   "location": null,
-   "area": {
-    "code": "TH9609",
-    "level": "amphoe",
-    "name": "อ.สุคิริน จ.นราธิวาส",
-    "bbox": [
-     101.618,
-     5.733,
-     101.828,
-     6.088
-    ]
-   },
-   "incident_id": "fr_news_7cf010c40a225719e6dc",
-   "id": "7cf010c40a225719"
-  },
-  {
    "title": "แว้งน้ำท่วมฉับพลัน 2 ตำบล กระทบ 19 ครัวเรือน รวม 92 คน ล่าสุดสถานการณ์คลี่คลาย แต่ยังต้องติดตามสถานการณ์ในพื้นที่อย่างใกล้ชิด",
    "summary": "",
    "category": "news",
@@ -474,11 +553,11 @@
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "TNN Thailand",
-   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWQndYblNiT1NZN0FCSmx5MFMxT3JudmdYR0VBaUF1VVFoQm1WNThaeGloLVZQbE9WcmZCdERSdHBkSjdSckxQMmtibDBGQzZHRk5F?oc=5",
-   "time": "2026-12-23T06:28:21Z",
+   "source": "TrueID",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zN01Kc0wyNWYtNUtUMVcyeHR4VGR6WlpLME9CUUxoRzd2Q3RfV2NkSHYyc3hUd0hSN3paaldvaFNWTVI3SHVSQVNTUXNGdjhQdWhQbV9R?oc=5",
+   "time": "2026-12-23T06:28:00Z",
    "location": null,
-   "id": "337f7b86d0faf365"
+   "id": "29335be2ab2423b7"
   },
   {
    "title": "ผู้ว่าฯ นราธิวาส ลงนามประกาศเขตภัยพิบัติน้ำท่วม 6 อำเภอ 45 หมู่บ้าน",
@@ -514,7 +593,7 @@
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "Matichon Online",
+   "source": "มติชนออนไลน์",
    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ubzEzTWl1TGUtbkhXMW9jTXIyT1I4SUsyUnVCcklNWlN4Vm1GcVQyc0UxckZDcDVUM0lxam1MbnJrblJZU3FsZV9zY09nSTNyNVVNU0JrRWdjSUU?oc=5",
    "time": "2026-12-23T05:43:33Z",
    "location": null,
@@ -1224,6 +1303,20 @@
    "id": "d990caf8ae5a6d63"
   },
   {
+   "title": "รับมือ “เอลนีโญ” เปิดแผนเชิงรุก สู้ภัยแล้งลากยาว-รับมือฝนภาคใต้",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "drought",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "TNN Thailand",
+   "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OamJkUWVjY0N6U0dhMnVfbGlHdlVuZ2lPZkplVTFHR3FQcnh5Qnc1czBlVld2VlJmTk5HQTBubWhTZHpwQUZVXy0xcFRCTGxsM0Y0cXR3MzJNQzVF?oc=5",
+   "time": "2026-12-22T02:47:20Z",
+   "location": null,
+   "id": "f8aace0775ec25a8"
+  },
+  {
    "title": "ระทึกซ้ำที่เดิม ไฟไหม้ ร้านรถเช่าป่าตอง จุดเดียวกับที่มีผู้เสียชีวิต 11 ราย",
    "summary": "",
    "category": "receding",
@@ -1242,40 +1335,6 @@
    },
    "incident_id": "fr_rss_f86bdf5130f0d691238d",
    "id": "f86bdf5130f0d691"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 1.9 ประเทศเมียนมา (Myanmar)",
-   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.ปางมะผ้า จ.แม่ฮ่องสอน ประมาณ 65 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17606",
-   "time": "2026-12-22T01:57:32Z",
-   "magnitude": 1.9,
-   "location": {
-    "name": "ประเทศเมียนมา (Myanmar)",
-    "lat": 20.031,
-    "lng": 97.941,
-    "precision": "epicentre"
-   },
-   "id": "89dadad41462f209"
-  },
-  {
-   "title": "ป้องกันน้ำท่วมและดินถล่ม อินโดนีเซียส่งเครื่องบินดัดแปลงสภาพอากาศ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "IDNFinancials",
-   "source_url": "https://news.google.com/rss/articles/CBMi2AZBVV95cUxNempHTmZfWGlRZC1QemZNbHRLbm8wSElqQXFRdm5MeEVNZGlVekpRYUdXVjlSQWFCQlE2VDg2Nmo1RHpralJKVjRuOXNKWkM4V05OTTBIRnZCaXJBNnhuS3pERHlsVl9rQ0FrSk5zUnZXYUlXTzBpNDhta2pZV1htbGl5bFFwZDk2SXZzWnlEVGZBdUpxUW5iZWpVSTR0WW1CRDY1eDAxMWdUbDgwa21famN5VjNDV0ZSNTV1d1UzN25UMU9kbktNQlc3ckJlR2FlOW1pQktnaHBDaUhZakQ2Qnh4U3VNUnlaQkE3Q1BUQUppYnhSN2dfUU1fMURZc0didG9RZVFtMWJoTjdqMTBLM0V3SUZra1RiWjhDdG4tZUJUTlgwSkRkYTZ5MFpOdmV6cGpQaWRhaVZNMzkyLTJ0Z2xZWXp4WkxGWTFFOHhpR1Exc3A3cDdLY1liSGszOXNCQUtaeGxfdmlGUVNHWmxJMXdhVi1NcXUyV2ZiSUZ0UTJBTnlZX1RqT24yV3hpSXFTQVpPbmhiMXlUWUJOSXFQR2NENDFrNXAxckJyb2ZnQ2d5Vy1fdFlOX0tKaUlCYlN1YnhiM2hrTEJQck5RR2gxMEhUR0V3NmhWd2RlWm9iQWJTMERNQlgybUE5MFdiNW4yZHI0N0RhM1NrdkxIQ1Q1blVKdjY1aTNWUlhWeDdvUXphT0NhakNCYzhNQVpnbGUzRXJFNlZ1U3BrazJpVTRYRUtLWE9nZ1ZEWUc5ZkVUX3JoY3U4d29GMHlxV2d2UjVobURXVU44WHY5TGlKcGlZY2xERWR1a0ZSSDhfWU5XMENYRTdsNGpHTEM2bG4xZEFRYThTaWRVeENsWXhDRGNxTTU3aVE3XzR5dDFuRFRYeTZHSXNpbGRKbFFNTHZzLWNFOUg3bDZKak5aVUZMYzA2Q3J0YUhCbWZTd3BtZWszeHZkeEVTS0FTR1V3LXVKZG44TklKeTFhemJmRTc4a2dVaDdPaXZWc2dRbEcyWGhjUDZRZGdXZVNka211Sm4taE1EZnpWeGJmV0pCT2pSTlFQYzNRQmZ1WkFiVGtYM295SnIxaXBLUGk2X2g5M0g2M0hoQ0FGeFM0X1l1bkFvWGNqU0dqOUdWOFpr?oc=5",
-   "time": "2026-12-22T01:20:00Z",
-   "location": null,
-   "id": "a1da5e9bda7c9d9d"
   },
   {
    "title": "หลายรัฐออสเตรเลียร้อนจัด เตือนเสี่ยงไฟป่าระดับหายนะ",
@@ -1332,80 +1391,6 @@
    "time": "2026-12-21T23:00:00Z",
    "location": null,
    "id": "32f972c187d0abd2"
-  },
-  {
-   "title": "เหตุแผ่นดินไหว ขนาด 4.1 ภายในพื้นที่ของประเทศเมียนมา | สวพ.FM91",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YeFlyYzl6cUt5TFMxSS1uQThtMlRwQlpfMmZJZzNmNnFvdWRLNE0wQWxaSjVmUHpNY1RzRXg5UmZPd0xsZ0sybUVLcE9UV0k0X3VPdFF3?oc=5",
-   "time": "2026-12-21T16:21:18Z",
-   "location": null,
-   "id": "86f91e9f56ecaf23"
-  },
-  {
-   "title": "เปิดยอดเงินที่แจ็คสัน หวัง บริจาคให้กัน จอมพลัง ช่วยสู้ภัยแผ่นดินไหว เห็นแล้วกราบจากใจ รูปที่ 8",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "kapook.com",
-   "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jaG5teXgwY0hfUTEtVzJFc3B4cmlaOTItVWl6WkMxNngxLUYyX1pkRGhxQkgzRmNKejN0aHF6dmF2Q1JTS2otZXplS2VkSHR0N1pXdG1aaUhBc3M?oc=5",
-   "time": "2026-12-21T15:50:16Z",
-   "location": null,
-   "id": "f1d351a737c9bab8"
-  },
-  {
-   "title": "หนุ่ม กรรชัย ขอพูดตรง ๆ แจงเหตุไม่ลงพื้นที่ช่วยน้ำท่วม จ.เชียงราย ฟังแล้วเข้าใจเลย รูปที่ 11",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "kapook.com",
-   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56TFFXb3duMnI1TDVVVlNKMmZReG5jMDVDczJWUGtmV2xTVFpOaFM0WnRRc1NOVDZOZHlBLTRpWUk2VEUzVjUwX2IxUzdFTDRBLXdYdDRzR28xUQ?oc=5",
-   "time": "2026-12-21T15:19:57Z",
-   "location": null,
-   "area": {
-    "code": "TH57",
-    "level": "province",
-    "name": "จ.เชียงราย",
-    "bbox": [
-     99.259,
-     19,
-     100.578,
-     20.465
-    ]
-   },
-   "incident_id": "fr_news_6fe6b45bbc0beea39be7",
-   "id": "6fe6b45bbc0beea3"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 4.1 ประเทศเมียนมา (Myanmar)",
-   "summary": "ทางทิศตะวันตกเฉียงใต้ของ อ.สบเมย จ.แม่ฮ่องสอน ประมาณ 405 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17605",
-   "time": "2026-12-21T15:19:01Z",
-   "magnitude": 4.1,
-   "location": {
-    "name": "ประเทศเมียนมา (Myanmar)",
-    "lat": 17.051,
-    "lng": 94.237,
-    "precision": "epicentre"
-   },
-   "id": "9cbc7c71128adff1"
   }
  ]
 }
