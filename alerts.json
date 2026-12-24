@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-23T20:43:16Z",
+ "updated_at": "2026-12-24T00:53:24Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -18,12 +18,12 @@
  "counts": {
   "flood": 17,
   "flash_flood": 2,
-  "storm": 5,
-  "landslide": 10,
-  "earthquake": 14,
+  "storm": 3,
+  "landslide": 11,
+  "earthquake": 15,
   "wildfire": 3,
-  "drought": 9,
-  "pm25": 9,
+  "drought": 8,
+  "pm25": 10,
   "heat": 2,
   "tsunami": 0,
   "other": 1
@@ -133,8 +133,86 @@
    "id": "e9dc4c355ce6cc8d"
   },
   {
+   "title": "สภาพอกาศวันนี้ กรมอุตุฯ เผย ร้อนขึ้น 2 องศา ภาคใต้ฝนตกหนัก ฝุ่นPM2.5 ค่อนข้างมาก",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "high",
+   "urgent": false,
+   "official": true,
+   "source": "มติชนออนไลน์",
+   "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EbjFwTWRpQWQzMkNNN09hQXlVNEhtX2FPekRCUWpsQ0YybjBXajlYN05zQTlFclhLZUhuNFRiOU1yTDE5U2ZvYy1aaHd6Vl9QRGhTenZGMExGOVE0REN3bzA5NC15c2tyNGc?oc=5",
+   "time": "2026-12-24T00:14:38Z",
+   "location": null,
+   "id": "0ce23b6a1d9ebf04"
+  },
+  {
+   "title": "กทม.หลายเขตฝุ่น PM2.5 เกินมาตรฐาน เริ่มกระทบสุขภาพ หนองแขมสูงสุด 46.9 มคก./ลบ.ม.",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Thai PBS",
+   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aaGZvcTd3bm81Yk11bWVCV2lGUGlDcVJzS3V6N2xiYzljMHVwVzZmc2JBVV85dGh4QjJUcjd3VWd1enFKSVl5U0JlTGdDa1JWalJ2R1RxbEY?oc=5",
+   "time": "2026-12-23T23:20:00Z",
+   "location": null,
+   "id": "faa1ca64c7128415",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
+   "title": "ภัยพิบัติที่เกิดขึ้นในปี 2569 สัญญาณเตือนภาวะโลกร้อนที่ทวีความรุนแรงขึ้น",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "drought",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Urban Creature",
+   "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fVnpZOVFHblhtUUJ3ZzZNbzlDWDhYTFRNZGlSTnlqSFVqLThobUlIaWhsMFI1dHpYRWw5NUhObmVTR1NkQXR3UDN5YTIwWjJqaGc?oc=5",
+   "time": "2026-12-23T23:00:00Z",
+   "location": null,
+   "id": "fc7c19a7363f3f33"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 2.4 ภายในพื้นที่อำเภอไทรโยค จังหวัดกาญจนบุรี | สวพ.FM91",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZWndmajRRWUdTYWVqMlg2RDFtTVRibFdhX0hNYmdtREktd004N3BrdkI5VU1qYXkzV1RDSFRkTTBkREZqSHFhdi0wd09Idmw3TlZxQWFn?oc=5",
+   "time": "2026-12-23T21:31:51Z",
+   "location": null,
+   "id": "6e13d4c4be031b97",
+   "area": {
+    "code": "TH7102",
+    "level": "amphoe",
+    "name": "อ.ไทรโยค จ.กาญจนบุรี",
+    "bbox": [
+     98.534,
+     13.918,
+     99.322,
+     14.559
+    ]
+   }
+  },
+  {
    "title": "แผ่นดินไหว ขนาด 2.4 ต.ไทรโยค อ.ไทรโยค จ.กาญจนบุรี (Tambon Sai Yok, Amphoe SaiYok, Kanchanaburi)",
-   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.ไทรโยค จ.กาญจนบุรี ประมาณ 50 กม.",
+   "summary": "",
    "category": "official",
    "hazard_type": "earthquake",
    "severity": "medium",
@@ -211,20 +289,6 @@
    },
    "incident_id": "fr_news_0e8645e66b0752d67884",
    "id": "0e8645e66b0752d6"
-  },
-  {
-   "title": "โบลิเวีย: น้ำท่วมและดินถล่มคร่าชีวิต 6 คน คนงานเหมือง 35 คนติดอยู่",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRC1IRGRRbkY1WE1Ua0ZXUkp6QndFa1VqMWZKa2N1TV9JZDhCeE9wdC1lMER5ME9rRG0yTFMzbDZVUkdMbS1jbllRekE0YjJXcDAwVlhMcTFNSllOUF90ZUtVM0x3SG8wWnZyTnEtdzg0MWZXbTZfUmIxNVFBdDhZekQ3cllLZ2xoZEk2cTByRTAzaEtlblBVOTJ0QWlVeTJpanc?oc=5",
-   "time": "2026-12-23T15:32:21Z",
-   "location": null,
-   "id": "c6f4aa4bbb6f1545"
   },
   {
    "title": "ปภ. เฝ้าระวังเข้ม หมอกควัน-PM 2.5 พร้อมลุยภารกิจป้องกันไฟป่า 9 จังหวัดภาคเหนือ",
@@ -326,20 +390,6 @@
    }
   },
   {
-   "title": "เตรียมรับลมหนาวระลอกใหม่ 26-28 ธ.ค. อากาศเย็น ลมแรง อุณหภูมิลดฮวบ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "storm",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "The Bangkok Insight",
-   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsWmZWUzBsRkZCRExTYVg5RVJOSjZaMS1jY1JxSFAxU3R1SGItQmNJbmM3dk8zdUxvXzNJQWFZeWV6elB3R05aT2hnX2VzWlJJMTdWRW1sXzFwZkdaSGJ3aHg4eXlXV3VtZnBvZk9YWTl0LWNsVFVjeHFIWG8?oc=5",
-   "time": "2026-12-23T11:08:18Z",
-   "location": null,
-   "id": "2bf8ed0539b8e85b"
-  },
-  {
    "title": "แผ่นดินไหว ขนาด 1.8 ประเทศลาว (Laos)",
    "summary": "ทางทิศตะวันตกเฉียงเหนือของ บ้านน้ำช้าง ต.ขุนน่าน อ.เฉลิมพระเกียรติ จ.น่าน ประมาณ 42 กม.",
    "category": "official",
@@ -360,29 +410,32 @@
    "id": "16802ed4f7e75ded"
   },
   {
-   "title": "กทม. ปรับเกณฑ์เข้ม พบฝุ่น PM2.5 สีแดง 5 เขต ประกาศเขตมลพิษต่ำ 48 ชม.",
+   "title": "เหตุการณ์ดินถล่มครั้งร้ายแรงคร่าชีวิตผู้คนอย่างน้อย 31 รายในเปรู ซึ่งเชื่อมโยงกับปรากฏการณ์เอลนีโญ",
    "summary": "",
    "category": "news",
-   "hazard_type": "pm25",
+   "hazard_type": "landslide",
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "bangkokbiznews",
-   "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmY043dS1oZF9qOV9JSjMzYjNpak1ZVG05RENKb3ltc0FrMDZCU2FaZXFHYVRvcUVodDR2Y2lucWQxZWdjX1Q1cXdKZENlckNlN2pkX1ZNbm9jMk9OeGdKQ2dOS0ZiZw?oc=5",
-   "time": "2026-12-23T10:47:00Z",
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0s3Y2NxVUR3T0F1WWwxVUJZR253aG9oVFVyZlNPNlhfX0FkZUR3bWtpLWRtRk1GOThYR3VIRmxBbjR2TDhRMDZuU2hHS2dURURuQnpQNllMa0tuT29zV3I4Vjl2bExwR2g0VUtXVDFKYmRxbDNaNmJzcDVWdE4wYnhVaElualJPVVlncDJRZUdmbmRhSTRBRm0yS3dqS1IzN3BzV2hyNW5hdw?oc=5",
+   "time": "2026-12-23T10:34:15Z",
    "location": null,
-   "id": "0988bda3b57b310b",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
+   "id": "f842f38e62cd67f7"
+  },
+  {
+   "title": "[วิดีโอ] ข่าวต่างประเทศ 23/12: สหรัฐฯ โจมตีเรือสินค้า; ดินถล่มในเปรูคร่าชีวิต 23 ราย; เมสซีโชว์ฟอร์มยอดเยี่ยมในค่ำคืนรำลึกถึงเตเวซ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMHZ5SWhjblJFZV9HRm5ET2gwV0l6NUp6Q3dXTDZHc0VPQzZuLW1vX2hrMUZpX3pLN3p1ZFlmTFhldm1YZ2hwUjZhMDR4Sng4ei1lcWVvV3J2VHoxaE83cmpZNzVBNXFxdnVmMzJxVGtvYmhIZy1FNHdyT0JFUm4zREtlb0kwajFvbFVxVUJJcWZzVFRZMVBqVEZod0tWeWZ2c1JrbFhFcG9NVHZCYmNVaV9zQUE5RE1UeHVwdjdRbE9pVTNZM1BFeERVdnVRektaZUdqRzlyQm1rdlJLNFNweThNUW53c1lw?oc=5",
+   "time": "2026-12-23T10:18:17Z",
+   "location": null,
+   "id": "5a7ef2a134daab1e"
   },
   {
    "title": "ยศชนัน ถือธงนำเพื่อไทยเปิดโหมด ‘เกียร์ 5’ ลุยงาน 24 ชม. เดินหน้ากู้ศรัทธา",
@@ -513,7 +566,7 @@
    "official": false,
    "source": "NBT CONNEXT",
    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wTUw2cG8yN1N1c0pxb19RRXF6bnZNMmg5RWZJSG1Nc3IyR1NONkJUNjFhSm42bmFDUzBTc0d2NjBGVGpBNzc5Y2gzWU9BY1puMjRncWRhcWoyVVBQYjM1cGtGWkhfNmJKU3VZNXRETQ?oc=5",
-   "time": "2026-12-23T08:42:50Z",
+   "time": "2026-12-23T08:42:51Z",
    "location": null,
    "id": "c2731f38964dd5f8"
   },
@@ -1349,48 +1402,6 @@
    "time": "2026-12-22T01:00:00Z",
    "location": null,
    "id": "c07f44e699b8d7cf"
-  },
-  {
-   "title": "สภาพอากาศวันนี้ 22 ธ.ค. ทั่วไทยอากาศเย็นถึงหนาว อุณหภูมิลดลง ลมแรง",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "storm",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "The Bangkok Insight",
-   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iRWNuY3Nrd28waUN4RDk0a09VRFkxdE1mQURzdFZnQUhqZjh1YlYzSlN0U2N4blBXMlBKVHpNUWZOd1E4TnV5Qk9fRHNJMzJFaVNjVzU5Vmh4TDZ1Zk5Hd1E2ZXBzcVVVeFJJRGktZHZJWWtDMG5KYnVHVXg?oc=5",
-   "time": "2026-12-22T00:31:52Z",
-   "location": null,
-   "id": "33705a7152fe5eda"
-  },
-  {
-   "title": "ภัยแล้งฉุดรายได้ 5.8 หมื่นล้าน \"ศุภจี” หนุน “ข้าวประณีต” สร้างมูลค่าเพิ่ม | Thairath Money",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtaklhWWw0UVVRaE1Ja3BYTkZxV1BxVVJ5UGItVTlXWGJEOU12RFo0Q0xEcVpPTWRqdWRSaWtaN3BvTldaOEN4bERBd2RHWnhoeTl1WDhR?oc=5",
-   "time": "2026-12-21T23:38:57Z",
-   "location": null,
-   "id": "bf39b8f301bd0032"
-  },
-  {
-   "title": "ภัยแล้งฉุดรายได้ 5.8 หมื่นล้าน \"ศุภจี” หนุน “ข้าวประณีต” สร้างมูลค่าเพิ่ม",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Thairath",
-   "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKM1JJei11VWQ4RnhXUHM3MzJLOWtPQnc3MlA5T19oTWNRYU15aTR6R3dJd242UVlJS3dnYktJdER3R0RqdlFNdDhXZ3pfSTZsWDdETTFNTG1IdnN4WF84WnRYUEZTczlzRmJwNWJ6cURGSHM?oc=5",
-   "time": "2026-12-21T23:00:00Z",
-   "location": null,
-   "id": "32f972c187d0abd2"
   }
  ]
 }
