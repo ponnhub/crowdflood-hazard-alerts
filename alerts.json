@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-25T20:01:45Z",
+ "updated_at": "2026-12-25T23:57:37Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -16,19 +16,33 @@
   "other"
  ],
  "counts": {
-  "flood": 11,
-  "flash_flood": 1,
-  "storm": 8,
+  "flood": 10,
+  "flash_flood": 0,
+  "storm": 9,
   "landslide": 12,
-  "earthquake": 9,
+  "earthquake": 7,
   "wildfire": 1,
-  "drought": 8,
-  "pm25": 11,
-  "heat": 2,
-  "tsunami": 0,
+  "drought": 9,
+  "pm25": 12,
+  "heat": 3,
+  "tsunami": 2,
   "other": 0
  },
  "items": [
+  {
+   "title": "ปภ. เตือนลมหนาวท้ายปี หลายจังหวัดเตรียมรับมือ \"อากาศเย็นลง-ลมแรง\" 27–30 ธ.ค.นี้",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "Thairath.co.th",
+   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oR0oyWmp4cTlkSE5seUpQWDZXaWJQZ3Y4LUcyTThQU2xvVlJMR2xNUFJWdi1YVUM5eWRYckxKOUJpbWktLTdBQk1fWi1pOElGRXNfQWJ3by0?oc=5",
+   "time": "2026-12-25T02:59:47Z",
+   "location": null,
+   "id": "0cfa8e6c48ea32ff"
+  },
   {
    "title": "เตือนภัย \"ซูเปอร์เอลนีโญ\" นักวิจัยสหรัฐฯ",
    "summary": "",
@@ -42,6 +56,20 @@
    "time": "2026-12-24T16:43:50Z",
    "location": null,
    "id": "4c2ac7e2700dc5cd"
+  },
+  {
+   "title": "บราซิลประกาศเตือนภัยคลื่นความร้อน ส่งท้ายปี",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "heat",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "www.ch7.com",
+   "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwMGtzSFJiT05uOFMxenBaX3Y1WWtrcGpCQnNNdE9la1lENjBhX0NydUtIMFFxSllVN2hEZnpQbnltUFB4SFp5NWxYZw?oc=5",
+   "time": "2026-12-24T11:57:38Z",
+   "location": null,
+   "id": "7613bfe967cf6ad8"
   },
   {
    "title": "“รีโอเดจาเนโร” เตือนภัยความร้อน “ระดับสูงสุด” หลังอุณหภูมิพุ่งสูงขึ้น",
@@ -70,6 +98,20 @@
    "time": "2026-12-24T01:14:44Z",
    "location": null,
    "id": "490a85cf3d7da1b9"
+  },
+  {
+   "title": "ครบรอบ 22 ปี สึนามิ 26 ธันวาคม 2547 ย้อนเช้าวันคลื่นยักษ์ถล่มอันดามัน",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Thaiger",
+   "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WdkpfbjAzNTlpbFphYnRDLU5yNXNmTUVNWWFmMXhRT2VncldHa2NWc0lWdzd4WWNJUTJpMGJncmY5QnpjQWhoT210MzdBSFlj?oc=5",
+   "time": "2026-12-25T23:00:00Z",
+   "location": null,
+   "id": "5cf0faf80532c338"
   },
   {
    "title": "เมืองหลวงคองโกเจอฝนถล่มหนัก 4 วัน ทำน้ำท่วม-ดินถล่ม คร่าชีวิตอย่างน้อย 115 ศพ สูญหายอีก 12 คน",
@@ -395,6 +437,20 @@
    "id": "648af49523402cec"
   },
   {
+   "title": "อบต.ไม้ขาว จัดพิธีรำลึก 22 ปี สึนามิ ร่วมอาลัยผู้ล่วงลับ ย้ำความพร้อมรับมือภัยพิบัติชายฝั่ง",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Matichon Online",
+   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Y3Z2VUNRZXlvUlkybV9DNm1PanJwTm82SDRiTmQ1cUl2X3JMUjZGTHRTNy1vTTZUejBLOC1VZDB0Unl2YkowaDJkTl91VmgzUmpRNGdXV0Mxdw?oc=5",
+   "time": "2026-12-25T06:48:02Z",
+   "location": null,
+   "id": "e2ba6cad7eb3f02f"
+  },
+  {
    "title": "เลี่ยงด่วน! น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุด 50 ซม. การจราจรติดขัดหนักทั้งขาเข้า-ขาออก",
    "summary": "",
    "category": "flooding",
@@ -589,6 +645,20 @@
    }
   },
   {
+   "title": "ป่าอะมาโซนเผชิญภัยแล้งรุนแรงเนื่องจากปรากฏการณ์เอลนีโญถึงจุดสูงสุด",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "drought",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQXBYc3BLWER2emdkZHNHb1Mxd1RJanZlUnRNajlTY29zaDlQYW9naFpUME9iNnBWc0s4TmhuQ1NTNEtoWk5MZmMxdHd6N1hSQ0dTRmpsT0lWUGFPbmtWeThFTWJPTE14N2g4NXd6V3QyZHhhZ2RHQnFYVkxqanFtR1RzbFgzQVRDckVleHhEWQ?oc=5",
+   "time": "2026-12-25T02:42:15Z",
+   "location": null,
+   "id": "a10072394fe0f1bc"
+  },
+  {
    "title": "แผ่นดินไหวขนาด 4.3 เขย่าญี่ปุ่น ช่วงเช้าวันคริสต์มาส",
    "summary": "",
    "category": "news",
@@ -732,6 +802,20 @@
      13.955
     ]
    }
+  },
+  {
+   "title": "นายอำเภอนาน้อยลงพื้นที่ให้กำลังใจสร้างฝายลำน้ำหิน เตรียมน้ำสู้แล้งปี 70 พร้อมย้ำมาตรการงดเผาลดฝุ่น PM 2.5",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "www.topnews.co.th",
+   "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02RjNlZFZQM05oekx1UlFTbTZXdU9ZczVmNFpoY0ZMLVBKd1R1TTFuek9XV3B1dG4xc295MzRERmVhc0Nnc0d6Tzk1LTZrMk0?oc=5",
+   "time": "2026-12-24T19:34:29Z",
+   "location": null,
+   "id": "e0383e16f9328b68"
   },
   {
    "title": "น่าน – สพด.น่านลุยสันติสุข! สำรวจพื้นที่เสี่ยงภัยแล้ง ดันสูบน้ำโซลาร์เซลล์ช่วยเกษตรกร",
@@ -1046,91 +1130,6 @@
    "time": "2026-12-24T01:13:00Z",
    "location": null,
    "id": "36c2e63b1a5769ce"
-  },
-  {
-   "title": "สมุทรสงคราม จัดคลินิกเกษตรเคลื่อนที่ฯ ลงพื้นที่อัมพวา ช่วยเกษตรกรแก้ปัญหา-ฟื้นฟูพืชหลังน้ำท่วม",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "เดลินิวส์",
-   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pVU5KZ3Iwc21pWTFJRTNDRG92R3F3cGNhRFV6cm4tcEZFN3FQbEFUX3dvekVCeWtyaF9HbmstbmZPc1N4ZnpxbnhVRU5CRmRTVTdF?oc=5",
-   "time": "2026-12-23T23:26:00Z",
-   "location": null,
-   "area": {
-    "code": "TH75",
-    "level": "province",
-    "name": "จ.สมุทรสงคราม",
-    "bbox": [
-     99.852,
-     13.245,
-     100.079,
-     13.516
-    ]
-   },
-   "incident_id": "fr_news_6f0605187d72daa720a1",
-   "id": "6f0605187d72daa7"
-  },
-  {
-   "title": "ภัยพิบัติที่เกิดขึ้นในปี 2569 สัญญาณเตือนภาวะโลกร้อนที่ทวีความรุนแรงขึ้น",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "flash_flood",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Urban Creature",
-   "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fVnpZOVFHblhtUUJ3ZzZNbzlDWDhYTFRNZGlSTnlqSFVqLThobUlIaWhsMFI1dHpYRWw5NUhObmVTR1NkQXR3UDN5YTIwWjJqaGc?oc=5",
-   "time": "2026-12-23T23:00:00Z",
-   "location": null,
-   "id": "fc7c19a7363f3f33"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 2.4 ภายในพื้นที่อำเภอไทรโยค จังหวัดกาญจนบุรี | สวพ.FM91",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZWndmajRRWUdTYWVqMlg2RDFtTVRibFdhX0hNYmdtREktd004N3BrdkI5VU1qYXkzV1RDSFRkTTBkREZqSHFhdi0wd09Idmw3TlZxQWFn?oc=5",
-   "time": "2026-12-23T21:31:51Z",
-   "location": null,
-   "id": "6e13d4c4be031b97",
-   "area": {
-    "code": "TH7102",
-    "level": "amphoe",
-    "name": "อ.ไทรโยค จ.กาญจนบุรี",
-    "bbox": [
-     98.534,
-     13.918,
-     99.322,
-     14.559
-    ]
-   }
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 2.4 ต.ไทรโยค อ.ไทรโยค จ.กาญจนบุรี (Tambon Sai Yok, Amphoe SaiYok, Kanchanaburi)",
-   "summary": "",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17616",
-   "time": "2026-12-23T20:30:29Z",
-   "magnitude": 2.4,
-   "location": {
-    "name": "ต.ไทรโยค อ.ไทรโยค จ.กาญจนบุรี (Tambon Sai Yok, Amphoe SaiYok, Kanchanaburi)",
-    "lat": 14.48,
-    "lng": 98.878,
-    "precision": "epicentre"
-   },
-   "id": "71affdbf9c03f112"
   }
  ]
 }
