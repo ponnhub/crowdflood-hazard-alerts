@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-24T20:16:39Z",
+ "updated_at": "2026-12-25T00:30:03Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -16,15 +16,15 @@
   "other"
  ],
  "counts": {
-  "flood": 13,
+  "flood": 12,
   "flash_flood": 3,
-  "storm": 6,
+  "storm": 7,
   "landslide": 11,
   "earthquake": 11,
   "wildfire": 2,
-  "drought": 4,
-  "pm25": 1,
-  "heat": 3,
+  "drought": 5,
+  "pm25": 13,
+  "heat": 4,
   "tsunami": 0,
   "other": 1
  },
@@ -42,6 +42,20 @@
    "time": "2026-12-24T16:43:50Z",
    "location": null,
    "id": "4c2ac7e2700dc5cd"
+  },
+  {
+   "title": "บราซิลประกาศเตือนภัยคลื่นความร้อน ส่งท้ายปี",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "heat",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "www.ch7.com",
+   "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwMGtzSFJiT05uOFMxenBaX3Y1WWtrcGpCQnNNdE9la1lENjBhX0NydUtIMFFxSllVN2hEZnpQbnltUFB4SFp5NWxYZw?oc=5",
+   "time": "2026-12-24T11:57:38Z",
+   "location": null,
+   "id": "7613bfe967cf6ad8"
   },
   {
    "title": "“รีโอเดจาเนโร” เตือนภัยความร้อน “ระดับสูงสุด” หลังอุณหภูมิพุ่งสูงขึ้น",
@@ -210,6 +224,20 @@
    "id": "e2c8fbaa67b9f6d6"
   },
   {
+   "title": "ฝุ่น PM2.5 วันนี้ (24 ธ.ค. 69) เกินมาตรฐาน 14 จังหวัด กทม. วิกฤตสีแดง",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "bangkokbiznews",
+   "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95UHRuTXU3Y21jR3FLYVRaZWRRWHpmVUhOamtIdWVfVURDbnpUeFRFLXNZTDlORzYzRmhjR21lWGxGUGpENnlsNEVjZ214UGdIc2dqbHRxSGFZRlozelQ2RW5DUzh6Zw?oc=5",
+   "time": "2026-12-24T14:31:00Z",
+   "location": null,
+   "id": "2ce707b811b9749f"
+  },
+  {
    "title": "ดินถล่มเปรูฝังถนนมรณะ ยอดดับ สูญหายพุ่ง",
    "summary": "",
    "category": "news",
@@ -346,6 +374,20 @@
    "id": "535ce2413c762780"
   },
   {
+   "title": "พายุหิมะและพายุทอร์นาโดทำให้การเดินทางในช่วงคริสต์มาสในสหรัฐอเมริกาเป็นอัมพาต",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUtnckNaVnFjRDlwV1o2QnVUNVhlenNhM1ZSY3M3ank0bmRQanZpU0pDZTYzQVJVSGU3YXo4S2RhcnhuR0xHLS1EWDM5QmRZRWJkYlNIUFRPN3l5TnpDNzdfZnlfYXlTMFJGUndvU1pkU1pPd3NZLVNqekV2b0xjNFk2YmVLcVFtdkYzRHNjbkJOVC1BX1VzVlU3cw?oc=5",
+   "time": "2026-12-24T08:50:41Z",
+   "location": null,
+   "id": "1c9e6510ec768156"
+  },
+  {
    "title": "ยอดตายพุ่งไม่หยุด! ดินถล่มเปรูดับแล้ว 54 ราย กู้ภัยเร่งค้นหาอีก 60 ชีวิต",
    "summary": "",
    "category": "news",
@@ -360,6 +402,34 @@
    "id": "9aea0caf26764264"
   },
   {
+   "title": "กรมอุตุนิยมวิทยา. . ❄️ หนาวส่งท้ายปี! 🌬️ มวลอากาศเย็นระลอกใหม่แผ่ปกคลุม เหนือ–อีสานอุณหภูมิลดลง มีลมแรง 26–30 ธ.ค. 69\n\n#กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "high",
+   "urgent": false,
+   "official": true,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMi1wdBVV95cUxPb2dBa1prcnJKUXNJb0lfcGtmTHF6V2pWdWRjYVBlODBmMml4QklKVk82RVhFZVI5TlB5VnF2amc1d3Bmby04Sk1ZUnVGeGlEMFh6Um14RDZvMDFtSDh2YlNVYm12Q2dnMk12RFRVbkRMVWp4Rnc2SXlzX0VZaWVUZnM0RjlqYUlkMDFnN3BLd09ncS1Tb0dvR2lsMTYwWlhOZHdZa1lrMHpXck1UdjNvNlNwdlk3TXJqMXF5b25mdW1QWXd5bkd4dEJtMlpBQWZUei1MWjNlTzJoMjROUS1CVFdjdFRFWTNZSGlXdmVCbHJtcFRNODhXSExhN2Rod0xZNTEzdkhRLUFSYmwyeWpMaHVRclJJUDNkUG5iVGR0OVd0YXo3WHotcl90bXBQMU5DSFpvUU9OaFczSTgxMS1NOXY3WGpMeTdoVmJhNVFqbUFLRlRHYlFQeXFDZ2F1R2o1RERhR0xGYjRNSEJQT2NfOEdkZzhKS2M2S2JDalM4aFVTdS1oS2ZRU3dXbjh2RHRxbElIU1hWbWhrN1cxal9JUUtmeFlvTm1KdFRXNTVFOEFKUFliajUwRGcwb0pBY0dwM0JpYkZKQ0s1Vk43bHQySGxweGxDLXI3VXJmTDg1bVhlLXlKd09lck1HWjNzbU93Q3dHaS1MUFFrbXJYQnZkMTdDSmZkS1pkaWs3b0hxX205Y2ZLVV83SkdocjJSRF80MU5sSGNoTFotazVDVllCdmlYSUF2MWFXaEk5cTRnb1BqRU52TnZwc0xFc3RuZmtRQndqczhaOHA5V0hDSnBVVl92Q1dHalR1SWQ0N1NJY2RpMDFQdWFXejRqZ1ZDd3dCMDVkS3hibGNFWktMa2U5Z0VuWXpHWXI2UDkxMjNUcmhHU1N4VFlpSGFkRUhPaUFCV0pSYk5KaElEdU94S3ludmpmcC1IbzBNWVIzNkFTeXBES3RyWE9NeVBlMTBxRlN5bTdnNXpreXI1aTEyck9PU3MtaEJVNlJrYVFObVVFR24zNEtEQ1hqdjBlSlFpTTJ1cjJ1ZTZvTmM4a1pyamN3WUVCR1NsMmhMN1hOMVdzdGJCV2RndmZvUjVEYWlzZGZtMzN5c1A4OTJ1eXRBbGhjVmFhQTVpTEk1ZEhYd0xRbFhnQmlSZXRIY2wwb3MyZm9mM2pxTURvdmMyQ3BHSW0zaGVMRnRFZTl4akZWT1lwRzNBdjE3bzc0VldyaUdRTlNKallQeHlmM3dfVWFxbW5IZDlxakMyOC1sbkprT19tX2E2WndBMVZrNzNFQ2REQ3BvU1lTaWNpbw?oc=5",
+   "time": "2026-12-24T07:08:38Z",
+   "location": null,
+   "id": "977e75b538cf17ca"
+  },
+  {
+   "title": "เร่งพัฒนาแผนป้องกันภัยแล้งและการอนุรักษ์น้ำโดยด่วน",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "drought",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZldCNzVEbUNfQ25UTVJhUWZMT0s2RUdDNXdfZDBkcV9QejFYTWk5alZaZ0xfd2UxVVRLQ3ZOWXF0VUwtTEpRQ1Y2WnE3WXNyNHAxWTNPRFpJVkdHc2p2VVlndHM5UzY2MlNObjVMbmFyU05NNkEwSjRnSkpPQzFqYXl5QWNVdUlHTEFXbUNGT1lrRkEwTVVCSg?oc=5",
+   "time": "2026-12-24T06:44:08Z",
+   "location": null,
+   "id": "5c55b472a56c7743"
+  },
+  {
    "title": "ดินถล่มเปรูยอดตายพุ่ง 54 ศพ หายอีก 60 คน ประชาชนกว่า 1 หมื่นคนถูกตัดขาด",
    "summary": "",
    "category": "news",
@@ -372,6 +442,34 @@
    "time": "2026-12-24T05:58:55Z",
    "location": null,
    "id": "b1a93420d88e54df"
+  },
+  {
+   "title": "ค่าฝุ่นวันนี้ PM 2.5 พุ่งเกินมาตรฐาน กระทบต่อสุขภาพ มีแนวโน้มเพิ่มขึ้น\n\nhttps://www.fm91bkk.com/newsarticle/84177\n\n#ค่าฝุ่น #ค่าฝุ่นวันนี้ #ฝุ่นละออง #ฝุ่นpm25 #ข่าวสวพFM91",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMivAdBVV95cUxOZEFwMWxoQW9ZcW1ueWs2TUw2NllvMFNPZUJ1TDZYbm9vVnBlSlN1czc4RHZOSnRRS29lV2p1ampvTDlBd3J4OHdaN3ZrQXVoU1ZCYmw1VXBVWVVhOHhqYTBYZWh3SjJ0aTllMnc5QWtYU3M4UjNsQWhDUE9mcHhzX2F0a1lablVDblpEdjdYb2VuT1dROG5uY2NDUjJkQ2RVVVRkZXFfZzN0NW1lTmVUWFdENU15TXJhbTd4dW1rV3NFekJuWHZtUHFrUjByUVJXLS1iNkxjVkJIMlYtYTVyZ2oxc0hNeGhXa0cxcTFsYV84dXBsUlY2WkpOUmNCN0F2VUtfNkdDclpaLWE3VFlqTG9YNnNXTURjMGFOeUh2cGVheG5jT3pxRDdHWHA5eFIwNVlkTWlCcWIyRmVYT00xcnI2SHJQT3BzMmpWZmhWdjhDWTluSUp5dkhZRnlHMlMtUUdsUFMzTXJoSmpTYmRFV2loalVOTGFlOVUyMXlESHpnUXlPWnhuVjgxcWNUQTZsUDR6MnZwT1dvbEF1cjRSMnBRUF9wX25Oa0J3a3pQVUVhQjZfUFhJazE4VXFSbW04SUN1VkMwT00tcTUzUFdQQ3R4OU5ndDZzYXYyX0lETnhMRkNqR2RyVjJQSUNWOGE3bzduV1N3bkROVzk1eVhhSGlxVGJaTVN2TzRrc0lwVmtfTVRUU0NNdkJ2VGlHTWdRQlZiQWhWdVdRODJlclR5amhVVTl0V2FpZXhuVEFCQ2xZbHp3UjRXQUFSaXZMQlZpNzJkV2tUdzVWemgwMmhwa0hFLTgwS2dQb0tkREFhVGpYQWs5M3Q3S250dWFidXVwMl9sZlhZMHQ3LVB6dHJpeGpKLTFDTy0zX0dkeXdmWUxtcGVBbTlSRkh0MUpZSWdLTnVUTEZMSW80STFFUHZVbjRBcDEzLW5mdlRJTlV6UVpuRGNLSF9yZnhwUmpFYnZENFMwRXoxRkpzV3M5MWlGSVktOXp5Y2hTRjkzQ0QtRGE3Z2xjN1FCQm1HN0c2elA4cmxicHRVd3JJM3Z3S2J4QjgyZW9NUzBuODZ0YkhZUkI1MEp4OGNxX1dCQ2RzaFp5MU8wVXBoN1BBeDFUN1FCQm1ZTnBqUzVTT2dpcXUzbEVvVElrS0wtdU9wWDRreGxYY0VtQl9TWmMtQlF1UTFCUjhxY3JqMXdvSFRhV0dIS3Q5ZktxVElNTERHcWhuM3FETWN5VWJFdG9jWFJPOUJyZzRDdXE0dTBEUWMtMw?oc=5",
+   "time": "2026-12-24T05:37:48Z",
+   "location": null,
+   "id": "aa7d10c8db6d39e8"
+  },
+  {
+   "title": "ค่าฝุ่นวันนี้ PM 2.5 พุ่งเกินมาตรฐาน กระทบต่อสุขภาพ มีแนวโน้มเพิ่มขึ้น",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "สวพ.FM91",
+   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aV29PckRZaGVTN3FvT2dncDVaYldGVGd6bl9xSjU1NGZIMVNpMDhRdkNDcVFLSGJCMUJJRDEteWtIbGtRM09UazNoZ2hTeTduVkpr?oc=5",
+   "time": "2026-12-24T05:34:26Z",
+   "location": null,
+   "id": "38f1756951a8a75c"
   },
   {
    "title": "\"เปรู\" อ่วม! ดินถล่มซ้ำไม่ถึงสัปดาห์ ตายมากกว่า 50 คน",
@@ -444,6 +542,84 @@
    "id": "36de2d9f976e88d9"
   },
   {
+   "title": "PM2.5 เกินค่ามาตรฐาน 14 จังหวัด ‘เมืองกรุง-ปริมณฑล’ อ่วมฝุ่นพิษ 34 พื้นที่",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "เดลินิวส์",
+   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ueDFETDI1SS11aktpSWd1ZlF4UTBIakI5cTB4NGRBenA4TDZaNFVlSGlGeVIxZTJWQWFlcG5uWU10NDBhQ1RBd3lmZXZ2YWpPc2hz?oc=5",
+   "time": "2026-12-24T03:21:00Z",
+   "location": null,
+   "id": "c1d0ee39456fdc99"
+  },
+  {
+   "title": "กทม.จมฝุ่น PM 2.5 สีส้ม 26 พื้นที่ หนองแขมหนักสุด 47.5 มคก. จับตา 25 ธ.ค.ฝุ่นหนารับคริสต์มาส",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "สำนักข่าวอินโฟเควสท์",
+   "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15bXdPcHV5VjVJSFJCb19sR2F1eFRDZjhiQ2p0QXlrWDkzZlV3YjJrREluZmUwSVVnWXlxVGpSbEhZYlZpMWF0akpKOVp5dHFN?oc=5",
+   "time": "2026-12-24T02:50:00Z",
+   "location": null,
+   "id": "25f58769574dcecd",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
+   "title": "เช็กด่วน! 12 เขต กทม.ฝุ่น PM2.5 พุ่งเกินมาตรฐาน หนองแขมหนักสุด 46.9",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "อมรินทร์ทีวี ช่อง 34",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qU095YXJOdV8zSE9jdVF0UWpRUmlXcFdPd3RBY1NCVTcwVkxFSUdYVl9DMEVBbUJVbjNkSUJmdFlMWXlfZG8tZWwyOG5KeDJDLVROZFhR?oc=5",
+   "time": "2026-12-24T02:29:00Z",
+   "location": null,
+   "id": "0ad803795b552500",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
+   "title": "ค่าฝุ่นวันนี้ คนกรุงอ่วมหนัก PM 2.5 พุ่งเกินมาตรฐาน 23 เขต เริ่มกระทบต่อสุขภาพ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Thairath",
+   "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1US0k2TWJLU0RJWE4xSUx6SkhfVVFEcmhJeWlnQU5sajZfWFVXNGN3RU1wdEx6ZHFYeGRjSEpQNGR3RklrX0hwekJvb1RzZDYyN203NFl5ckNiYy1wOHRQbnZMaw?oc=5",
+   "time": "2026-12-24T01:35:00Z",
+   "location": null,
+   "id": "be5bb90c1d01b91d"
+  },
+  {
    "title": "ระทึกกลางดึก! แผ่นดินไหวพรมแดนเมียนมา-จีน ขนาด 3.2 เวลาตี 1 กองเฝ้าระวังฯ เร่งเช็กพิกัดใกล้ไทย",
    "summary": "",
    "category": "news",
@@ -478,6 +654,31 @@
    "id": "b79a5ee7ee4325dd"
   },
   {
+   "title": "เช้านี้ (24 ธ.ค.69) ฝุ่นละออง PM2.5 กทม.ค่าเกินมาตรฐาน 26 พื้นที่",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "สวพ.FM91",
+   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40VGlfU3N6Y05LdU9UcjdDeHcyLWJlY0lOblVHd2NpMkRIUVA4RkMtN3RKdFNmUjFtU2lzMlkzTEFOM2tkeVVzSGtRMkZMdDV6b0FV?oc=5",
+   "time": "2026-12-24T01:18:35Z",
+   "location": null,
+   "id": "e9917cdac202a7fd",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
    "title": "เปรูเผชิญเอลนีโญรุนแรงเป็นประวัติการณ์ ดินถล่มคร่าแล้ว 54 ชีวิต",
    "summary": "",
    "category": "news",
@@ -492,18 +693,18 @@
    "id": "36c2e63b1a5769ce"
   },
   {
-   "title": "สภาพอากาศวันนี้ กรมอุตุฯ รับมือลมหนาวระลอกใหม่ ลมแรง ฝนตก | Khaosod",
+   "title": "คนกรุงอ่วม! ค่าฝุ่น PM2.5 เช้านี้พุ่งเกินมาตรฐาน \"หนองแขม\" อ่วมสุด 46.9 มคก. เช็กเลย 12 เขตค่าฝุ่นสูงสุด",
    "summary": "",
    "category": "news",
-   "hazard_type": "storm",
-   "severity": "high",
+   "hazard_type": "pm25",
+   "severity": "medium",
    "urgent": false,
-   "official": true,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5VVQ0Yk9ZQVR5NFEzYkJEU1Bic0diS2xmbWJsSzg2UzBfYkpHRDh6cEdIbkY1T090T3ctOWxDWFNOdEFUZ2kyWFY5endablJ6RWZNU29R?oc=5",
-   "time": "2026-12-24T00:12:04Z",
+   "official": false,
+   "source": "สยามรัฐ",
+   "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWZkFNeGJlZDM4M1NzTG1aRDZhcHIxUnU3d01UX0tkcndMMnBxZ3RNTE9FU1Z6NDJnTEREdmlhVl9vYUdPMXRFaDZNaDY?oc=5",
+   "time": "2026-12-24T01:11:50Z",
    "location": null,
-   "id": "a7998e501c7dadfa"
+   "id": "252d65fd01b46125"
   },
   {
    "title": "สมุทรสงคราม จัดคลินิกเกษตรเคลื่อนที่ฯ ลงพื้นที่อัมพวา ช่วยเกษตรกรแก้ปัญหา-ฟื้นฟูพืชหลังน้ำท่วม",
@@ -530,6 +731,31 @@
    },
    "incident_id": "fr_news_6f0605187d72daa720a1",
    "id": "6f0605187d72daa7"
+  },
+  {
+   "title": "กทม.หลายเขตฝุ่น PM2.5 เกินมาตรฐาน เริ่มกระทบสุขภาพ หนองแขมสูงสุด 46.9 มคก./ลบ.ม.",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Thai PBS",
+   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aaGZvcTd3bm81Yk11bWVCV2lGUGlDcVJzS3V6N2xiYzljMHVwVzZmc2JBVV85dGh4QjJUcjd3VWd1enFKSVl5U0JlTGdDa1JWalJ2R1RxbEY?oc=5",
+   "time": "2026-12-23T23:20:00Z",
+   "location": null,
+   "id": "faa1ca64c7128415",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
   },
   {
    "title": "ภัยพิบัติที่เกิดขึ้นในปี 2569 สัญญาณเตือนภาวะโลกร้อนที่ทวีความรุนแรงขึ้น",
@@ -644,7 +870,7 @@
    "severity": "high",
    "urgent": false,
    "official": true,
-   "source": "Thairath",
+   "source": "Thairath.co.th",
    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tTE1wNGtYU0VjUnNLSWlGcW5wOXU4R2Mzby01NXJvM3RWOW1tUmxtZ3RuQ2g2WjR5Rmk5VmkwWUZnbllTY1d6NTRQYXRsVVUzanM4MjRIUVc?oc=5",
    "time": "2026-12-23T13:42:49Z",
    "location": null,
@@ -709,6 +935,31 @@
    },
    "incident_id": "fr_news_41bd40875e3720f42dfa",
    "id": "41bd40875e3720f4"
+  },
+  {
+   "title": "ฝุ่น PM2.5 วันนี้ กทม เกินมาตรฐาน 10 จุด เตือนเฝ้าระวังยาวถึงสิ้นปี",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "bangkokbiznews",
+   "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIbjdGSk1xdXhXZWFtRFpkRlRVSTd1MWJaMlZudUQxeDBPeGwzWGNHRVdGNUhucFpmWTZCUXVkUzViWVgyUndGYi1NZmhwZHJWMlptTjVEZklKNWVyZkl6NTJ3ZTVRQQ?oc=5",
+   "time": "2026-12-23T11:40:00Z",
+   "location": null,
+   "id": "b0c8562f52e06acd",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
   },
   {
    "title": "โพสต์ทั้งหมด | ยศชนัน ถือธงนำเพื่อไทย ใส่ 'เกียร์ 5' ลุยงาน 24 ชม.กู้ศรัทธา เผยทำงานกู้น้ำท่วมน่าน ประทับใจที่สุด",
@@ -848,20 +1099,6 @@
    }
   },
   {
-   "title": "แว้งน้ำท่วมฉับพลัน 2 ตำบล กระทบ 19 ครัวเรือน รวม 92 คน ล่าสุดสถานการณ์คลี่คลาย แต่ยังต้องติดตามสถานการณ์ในพื้นที่อย่างใกล้ชิด",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "flood",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "NBT CONNEXT",
-   "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wTUw2cG8yN1N1c0pxb19RRXF6bnZNMmg5RWZJSG1Nc3IyR1NONkJUNjFhSm42bmFDUzBTc0d2NjBGVGpBNzc5Y2gzWU9BY1puMjRncWRhcWoyVVBQYjM1cGtGWkhfNmJKU3VZNXRETQ?oc=5",
-   "time": "2026-12-23T08:42:51Z",
-   "location": null,
-   "id": "c2731f38964dd5f8"
-  },
-  {
    "title": "โลกสะเทือน! UN ผวา ‘เอลนีโญ’ พีค ม.ค. 70 แรงสุดรอบ 77 ปี แล้งระอุ-ฝนถล่ม-น้ำท่วม",
    "summary": "",
    "category": "news",
@@ -928,6 +1165,31 @@
    "time": "2026-12-23T05:43:33Z",
    "location": null,
    "id": "7fef9a10c9a6491c"
+  },
+  {
+   "title": "ฝุ่น PM2.5 กทม. เกินมาตรฐาน 2 เขต “ปทุมวัน” สูงสุด จับตาฝุ่นสะสมส่งท้ายปี",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "ผู้จัดการออนไลน์",
+   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83MmxpWTNsVFdvUE1FU092QlRvV3d3OHh2MWdFbTZSUWdlTlc5eWZnbTJpZVhUQ3ZVRWtpeC0zcWUyelJEZFJIVWpJNm1TMDNUV0taenpOWVpvQQ?oc=5",
+   "time": "2026-12-23T04:17:00Z",
+   "location": null,
+   "id": "514b50d42c8888d5",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
   },
   {
    "title": "UPDATE : UN เตือน ‘เอลนีโญ’ แรงสุดเดือนมกราคม ลากยาวกระทบสภาพอากาศโลกอีกอย่างน้อย 3 เดือน\n\nองค์การอุตุนิยมวิทยาโลก (WMO) หน่วยงานด้านสภาพอากาศและภูมิอากาศแห่งสหประชาชาติ (UN) ออกรายงานอัปเดตสภาพภูมิอากาศประจำเดือน พร้อมคำเตือนสำคัญว่า ปรากฏการณ์ ‘เอลนีโญ’ (El Niño) รอบปัจจุบันจะทวีความรุนแรงสูงสุดในเดือนมกราคมนี้ และจะยังคงอยู่ในระดับ ‘รุนแรงมาก’ ต่อเนื่องไปอีกอย่างน้อย 3 เดือนข้างหน้า\n\nWMO ระบุว่า เอลนีโญครั้งนี้ถือเป็นครั้งที่รุนแรงที่สุดนับตั้งแต่เริ่มมีการบันทึกสถิติในปี 1950 ส่งผลให้ความเสี่ยงต่อภัยพิบัติทางธรรมชาติ ทั้งพายุ น้ำท่วม ภัยแล้ง และคลื่นความร้อน พุ่งสูงขึ้นในหลายภูมิภาคทั่วโลก\n\n“ปรากฏการณ์ที่รุนแรงเป็นพิเศษนี้กำลังเปลี่ยนรูปแบบปริมาณน้ำฝน ทำให้อุณหภูมิพุ่งสูงขึ้น และกระตุ้นให้เกิดสภาพอากาศสุดขั้วในหลายพื้นที่ทั่วโลก” WMO ระบุในแถลงการณ์ พร้อมชี้ว่า อิทธิพลของเอลนีโญจะยังคงอยู่แม้จะผ่านจุดสูงสุดไปแล้ว ซึ่งจะยืดเยื้อความเสี่ยงให้กับชุมชนที่กำลังเผชิญวิกฤตภัยแล้ง ขาดแคลนน้ำ อากาศร้อนจัด และน้ำท่วมหนัก รวมถึงสร้างแรงกดดันต่อสาธารณสุข ความมั่นคงทางอาหารและน้ำ เศรษฐกิจ ห่วงโ",
