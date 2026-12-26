@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-26T11:24:20Z",
+ "updated_at": "2026-12-26T16:55:55Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -16,16 +16,16 @@
   "other"
  ],
  "counts": {
-  "flood": 17,
+  "flood": 18,
   "flash_flood": 0,
   "storm": 11,
-  "landslide": 11,
-  "earthquake": 5,
+  "landslide": 0,
+  "earthquake": 7,
   "wildfire": 1,
   "drought": 8,
   "pm25": 11,
-  "heat": 3,
-  "tsunami": 12,
+  "heat": 1,
+  "tsunami": 15,
   "other": 0
  },
  "items": [
@@ -72,60 +72,106 @@
    "id": "d7687e4b86f0142a"
   },
   {
-   "title": "ปภ. เตือนลมหนาวท้ายปี หลายจังหวัดเตรียมรับมือ \"อากาศเย็นลง-ลมแรง\" 27–30 ธ.ค.นี้",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "storm",
-   "severity": "high",
-   "urgent": true,
+   "title": "แผ่นดินไหว ขนาด 3.9 หมู่เกาะอันดามัน ประเทศอินเดีย (Andaman Islands, India Region)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.เมืองชุมพร จ.ชุมพร  ประมาณ 429 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
    "official": true,
-   "source": "Thairath.co.th",
-   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oR0oyWmp4cTlkSE5seUpQWDZXaWJQZ3Y4LUcyTThQU2xvVlJMR2xNUFJWdi1YVUM5eWRYckxKOUJpbWktLTdBQk1fWi1pOElGRXNfQWJ3by0?oc=5",
-   "time": "2026-12-25T02:59:47Z",
-   "location": null,
-   "id": "0cfa8e6c48ea32ff"
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17623",
+   "time": "2026-12-26T16:41:13Z",
+   "magnitude": 3.9,
+   "location": {
+    "name": "หมู่เกาะอันดามัน ประเทศอินเดีย (Andaman Islands, India Region)",
+    "lat": 11.037,
+    "lng": 95.302,
+    "precision": "epicentre"
+   },
+   "id": "bb77fae6a43d9516"
   },
   {
-   "title": "เตือนภัย \"ซูเปอร์เอลนีโญ\" นักวิจัยสหรัฐฯ",
+   "title": "“แด๊กซ์ Rock Rider” เผยเคยโอน 1.5 แสน ช่วยน้ำท่วมเชียงรายผ่านมูลนิธิ “กัน จอมพลัง” แซวเจ็บ “อย่าบอกนะว่าผมก็ถือหุ้นตู้คีบตุ๊กตา | มาดามเม้าท์",
    "summary": "",
-   "category": "news",
-   "hazard_type": "heat",
-   "severity": "high",
-   "urgent": true,
-   "official": true,
-   "source": "Workpoint TV",
-   "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iZXVKQUtydm9hRV9iUDM4akFYZVpaZW5TUncwU0tYTE5RMmg2U2NNSm8zSGVjb0NSaW5KRWtoak9xNFkyWWVtbk9fcXNzZG8zZlFRZnowcEhDTVlhU0dhZ0Vn?oc=5",
-   "time": "2026-12-24T16:43:50Z",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tbWxQNGFLZGptR2VMWXcxSTZaQ0IxWXpHVzRJcExyN29hcV9NNzNrUmhwa2JGZ2k3a29uSGhfZEJIc3pQaXRYVmpwZzlTQlFzcV8wYUhn?oc=5",
+   "time": "2026-12-26T13:31:22Z",
    "location": null,
-   "id": "4c2ac7e2700dc5cd"
+   "area": {
+    "code": "TH57",
+    "level": "province",
+    "name": "จ.เชียงราย",
+    "bbox": [
+     99.259,
+     19,
+     100.578,
+     20.465
+    ]
+   },
+   "incident_id": "fr_news_df49bc088507b9b0644e",
+   "id": "df49bc088507b9b0"
   },
   {
-   "title": "บราซิลประกาศเตือนภัยคลื่นความร้อน ส่งท้ายปี",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "heat",
-   "severity": "high",
-   "urgent": true,
-   "official": true,
-   "source": "www.ch7.com",
-   "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwMGtzSFJiT05uOFMxenBaX3Y1WWtrcGpCQnNNdE9la1lENjBhX0NydUtIMFFxSllVN2hEZnpQbnltUFB4SFp5NWxYZw?oc=5",
-   "time": "2026-12-24T11:57:38Z",
-   "location": null,
-   "id": "7613bfe967cf6ad8"
-  },
-  {
-   "title": "ภูเก็ตรำลึก 22 ปีสึนามิหาดป่าตอง ย้ำไม่ลืมความสูญเสีย พร้อมรับมือภัยพิบัติ",
+   "title": "รำลึก 22 ปี คลื่นยักษ์สึนามิ ถล่มชายฝั่งอันดามัน คร่าชีวิตนับพัน",
    "summary": "",
    "category": "news",
    "hazard_type": "tsunami",
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "Matichon Online",
-   "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnU2twTzBhaXFEZWsyeTFJMkdjNUY4Um03dFVIeUZaZmlaTjZubnM4TU5ib21rQzRsWWViNHN3ZmNKMzgwYy1CNkdWaXB2LUV1aXNBNHpBY2E2YUpMdDFzbVJCWQ?oc=5",
-   "time": "2026-12-26T11:11:14Z",
+   "source": "The Bangkok Insight",
+   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fNUUtZ3NwM3VDMjF3U0duWVVpempMXzl0b0lkS2g0Ymh6aE5LS0EtdzV3MnN0M2hyU0JUUk8tTHd2c1c0SkJXOGgwTVV5YnFjRHZXc2VPSUJUUFd1NVVudERucXV0Q3o3dGdWZEtWZGJRcHR4alJoR1BuOEE?oc=5",
+   "time": "2026-12-26T13:17:32Z",
    "location": null,
-   "id": "6fd9d04fa3eacef7",
+   "id": "6b0217c6adfb262f"
+  },
+  {
+   "title": "ย้อนวิกฤตสึนามิ 22 ปี ไทยพร้อมแค่ไหนหากเกิดภัยพิบัติซ้ำ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "TrueID",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05YVo3STNxRldHWndrQWxnWlEzRmdCb2NMT0pBUzM4S0lOYnlNMmphNHZYU3VLdjg5clFyaWtuT1hPcVV2T2tsbWdxU2lBN1lnZFZPa0lB?oc=5",
+   "time": "2026-12-26T12:53:00Z",
+   "location": null,
+   "id": "35cded6b1cd854ee"
+  },
+  {
+   "title": "รำลึก 22 ปี สึนามิ 'อ.ธรณ์' เล่าความสูญเสียครั้งประวัติศาสตร์ และภาพที่ไม่มีวันลืม",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Thaipost.net",
+   "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zd2RYRzZ3ZmFnVHNaaUo2UnRfMEhsRXFQdm5sTlpWcXZoc3dkSlRJM0JqS0dIdzBueWd0M0phaUQzWU12VXh2UVJsaG9HNWQxQkkzMFBMdDAtdw?oc=5",
+   "time": "2026-12-26T12:38:08Z",
+   "location": null,
+   "id": "a9e1b5aee583e5de"
+  },
+  {
+   "title": "ภูเก็ต จัดพิธีรำลึก 22 ปี สึนามิ ประกอบพิธีทางศาสนา ยืนสงบนิ่งไว้อาลัยผู้สูญเสีย",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Thairath.co.th",
+   "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZHJEUDhCTGFtZ05pdHNvcnVBaVdscHVFazFjVTZFc3Q4eVZLZkZUQjJMcWx5cVJlVk9BYUlvOXRpQXZTSmZ4dzNqZlhoS3B2T21feWowOEtuRVBvd2JwUg?oc=5",
+   "time": "2026-12-26T12:25:59Z",
+   "location": null,
+   "id": "2a8ae45292d5a4c4",
    "area": {
     "code": "TH83",
     "level": "province",
@@ -137,6 +183,40 @@
      8.199
     ]
    }
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 2.8 มณฑลยูนนาน, ประเทศจีน (Yunnan, China)",
+   "summary": "ทางทิศตะวันออกเฉียงเหนือของ ต.ริมโขง อ.เชียงของ จ.เชียงราย ประมาณ 174 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17622",
+   "time": "2026-12-26T11:47:19Z",
+   "magnitude": 2.8,
+   "location": {
+    "name": "มณฑลยูนนาน, ประเทศจีน (Yunnan, China)",
+    "lat": 21.701,
+    "lng": 101.231,
+    "precision": "epicentre"
+   },
+   "id": "c4ef727b878e95be"
+  },
+  {
+   "title": "22 ปีแห่งความทรงจำ! รำลึก“สึนามิอันดามัน” 26 ธ.ค. 2547",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Workpoint TV",
+   "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwN0c3WDRiTjVaY045S0JpZEFSNC1jUnA4YTFUanVzOTFtcE9TRDV6R3BJdmNwSEMwRXRQcVhMd2VfNGVRdUZGc0RDaUc5R1VwTzZ3dGZuRGhXSDBtTmxDMF9EZw?oc=5",
+   "time": "2026-12-26T11:35:34Z",
+   "location": null,
+   "id": "bf9b1c06d5d3a711"
   },
   {
    "title": "“แด๊กซ์” โพสต์แซวแรง! เคยโอน 1.5 แสนช่วยน้ำท่วมเชียงราย ลั่นอย่าบอกนะถือหุ้นตู้คีบตุ๊กตา",
@@ -163,31 +243,6 @@
    },
    "incident_id": "fr_news_e40a15fc4697722d3e30",
    "id": "e40a15fc4697722d"
-  },
-  {
-   "title": "ภูเก็ตจัดรำลึกสึนามิครบรอบ 22 ปี ร่วมไว้อาลัยผู้สูญเสีย",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "tsunami",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "ผู้จัดการออนไลน์",
-   "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmdXU0cGh0NjdqX2F5M25ZcUwwMXZzVXp2bG1DRmROZFpZUDdVX2Jpcjdub2RtM2UyOExNdUVwaDY1Mzk3Szc1c2Z6WFd4RkpiM3NmRkFFZWswUWhm?oc=5",
-   "time": "2026-12-26T10:07:00Z",
-   "location": null,
-   "id": "3e29eefcfd9b7644",
-   "area": {
-    "code": "TH83",
-    "level": "province",
-    "name": "จ.ภูเก็ต",
-    "bbox": [
-     98.262,
-     7.767,
-     98.441,
-     8.199
-    ]
-   }
   },
   {
    "title": "ถนนพระราม 2 น้ำทะเลหนุนสูง พบน้ำท่วมขังไหล่ทาง รถเล็กยังสัญจรได้ตามปกติ",
@@ -224,20 +279,6 @@
    "id": "aa09a66099056a74"
   },
   {
-   "title": "เอลนีโญถล่มเอกวาดอร์! ดินสไลด์ดับ 17 ศพ น้ำท่วมหนักตัดขาดเมือง เร่งเปิดศูนย์พักพิง",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Workpoint TV",
-   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ONGpva1ZkVkxmX0VFSVVYR0k1NzJiNlpJZC01UWp0cTVxMFFtOGlTSE82cjkyTXZPZ0cweWp4Q3FvdmMxY2lJdjk3N0taWU9hNS13RWdCVQ?oc=5",
-   "time": "2026-12-26T09:13:44Z",
-   "location": null,
-   "id": "800128fa7d304039"
-  },
-  {
    "title": "ธ.ก.ส.ปล่อยกู้เกษตรกรเยียวยาน้ำท่วมสูงสุด 5 แสนบาท พักหนี้สูงสุด 12 เดือน",
    "summary": "ธ.ก.ส. เดินหน้าช่วยเหลือเกษตรกรลูกค้าผู้ประสบอุทกภัย ผ่านสินเชื่อเพื่อเยียวยา ดอกเบี้ย 0% สำหรับ 6 เดือนแรก และโครงการพักชำระหนี้สูงสุดไม่เกิน 12 เดือน นายฉัตรชัย ศิริไล ผู้จัดการธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.) เปิดเผยว่า จากสถานการณ์อุทกภัยฉับพลันในหลายพื้นที่ ซึ่งส่งผลกระทบต่อการดำเนินชีวิต การประกอบอาชีพ ที่อยู่อาศัย และทรัพย์สินของประชาชน ธ.ก.ส. จึงดำเนินการ 2 โครงการช่วยเหลือตาม",
    "category": "flooding",
@@ -262,6 +303,32 @@
    },
    "incident_id": "fr_rss_1972af883b21a3a1df6d",
    "id": "1972af883b21a3a1"
+  },
+  {
+   "title": "โพสต์ทั้งหมด | แฟนๆคอมเมนต์สนั่น! แด๊กซ์ โพสต์แซวตัวเอง หลังโอน 1.5 แสนช่วยน้ำท่วมเชียงราย กับ กัน จอมพลัง",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWswODhkLVhYM2Q0aWk1TE1KaGRXZWw1Tm05bndOTUZxbGVtQUdwNm16VXpzU0stdWVqRDg5VlI3TGFxNHcxRWo5aUFfWXBMdjVwc3VjYkZkX05DSGN1cHVRZ1g?oc=5",
+   "time": "2026-12-26T08:43:25Z",
+   "location": null,
+   "area": {
+    "code": "TH57",
+    "level": "province",
+    "name": "จ.เชียงราย",
+    "bbox": [
+     99.259,
+     19,
+     100.578,
+     20.465
+    ]
+   },
+   "incident_id": "fr_news_4ba6c91d3038c8c1d7fd",
+   "id": "4ba6c91d3038c8c1"
   },
   {
    "title": "เตรียมเสื้อหนาว! เตือน 68 จว. - กทม. รับมืออากาศหนาวเย็น ลมแรง อุณหภูมิลดฮวบ 8 องศาฯ",
@@ -304,18 +371,18 @@
    "id": "8cd78600f0e51755"
   },
   {
-   "title": "ดินถล่มเอกวาดอร์ที่เกิดจากฝนตกหนัก คร่าชีวิตผู้คน 17 ราย",
+   "title": "\"แอลเอ\" ปรับวิธีรับมือพายุหนัก เปลี่ยนน้ำฝนให้กลายเป็นแหล่งน้ำสำรองของเมือง",
    "summary": "",
    "category": "news",
-   "hazard_type": "landslide",
+   "hazard_type": "storm",
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "www.thaifrx.com",
-   "source_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQeHlwR3RCd2lQNnBIUngxNnpVaV9lVWRGd1lsZmp3NTVwdFVndjFFNmxfRVR6LWNaSjgxS2NVQlg5QmpBaXlWR1FLVjFHV2g2OEdKMEJadnBnd2gtNXpTZHJzdndFZ0ZCeGZvLXJQYlUwS21CQzRtY1pCQlN4eGI0RGRYTnpzZ2RYN1VMRmhnM0p4QUxsSHpGcG8yWTZGOWN6aXFUTUszM19yRGpmbEJlM1J1ZnpQVngyMlJWUXR5VUZXb1JMN1EwaDY0cUJNdkczNEkyejNzb0IxTnlSRzJzRWVLMUZKWk50T3ZNNlZ1ZmE4SHpYWTJvTFhpU3RxYl96UWFSUUlLamlqbkhUVWRWM0stTWljaG5GT3BCX0VSdVh2ZTZaMy14ODFvZERGUW1uSzRuTnh3ZXZVMTQ2aWlzUXhjaDJGUQ?oc=5",
-   "time": "2026-12-26T07:44:31Z",
+   "source": "ThaiPublica",
+   "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvc0F1eWVPSU5ULWsxWDJZUlpfa2hVWmZGa19TcTZSMW5RN3ZUY1FjWWxxX1JNd3VhdTNyMUJBazV4QThzZnc0SkhGeHhzcnZHV1RhdmJrSjcybmgyT013cHRkd2VpTHN4bGt6cmExcmRjaHhPYjBkT042dC0zMnc?oc=5",
+   "time": "2026-12-26T08:03:23Z",
    "location": null,
-   "id": "62d9f12ae90a250b"
+   "id": "a0f7c490781e8fd6"
   },
   {
    "title": "แผ่นดินไหว ขนาด 1.7 ประเทศลาว (Laos)",
@@ -385,7 +452,7 @@
    "urgent": false,
    "official": false,
    "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxPc3dDU0dKR2xXaUhEbHJSY3BVUXBpeHdvX2w4MjFuMkxxS1dodmdVWHZqYjVna0NvUGpBeUFQNDVWSWx1WlhZU29CUFVvaWVHQ3NQLVBkVW5pN0g3NWJfMVotbG1GR1J1QU5MOWN0ZVItdzYzSWF0Y0tyWGNCYlR5ZUU2dmhIZjFjVm5qbHFDaEhvVGJfS2NOQWpTblcxQVlTZzh1VEJHcjVrZW9hdk50TE5DYzY0cll0VS1scDY1UVNINUhWUEd4XzNod20waG9wTUVCWlFCdVZUZWdqMG9YNlRkRG8yeXoyY3pmZlQzQ1JZNVlNTlkwclRFWkhMQVpPN1Y3OHEwSDVrSTd0ZFBZdnVIdzlWMWlqOXFOV2M2cTE5YlgwMU1kSGdHMTA3TmQyd3pCenVFWjdkUzRqSHg1cnZhcnp6UENBT29rTGg2aW1jRDg4MzVib0Y2bmJJUlp0T3BJenRPS1lLVzhoanUzYS1WZE05WXZ3UUhhNUlMNUpVV1lVOU1xQmVpTklQZVBYUlBDV0dlSUNxc2NJSmQ5TG03NWUyZG5Kb3k2NUJiYjFFZkplNXJGQ2QwcXhLaTR0R3RXY2pueDZZRnlMc1NTcW1DQTE3WlV2RGhHUU5JRllMckZ3WkRGV2JaQ1VsUWVEV1prU2NhNDR0cjRHdlJMNEQwVXQ4U1hIbkRFTm9HY2I5WnhjdnNaX2tfdkpXU3hKdTF0ZHlDWVJBOG1sS0RSRWlTbjB5LUpoRFB5ZVo0WEZxQlRFWGRJdVJDVVFBNFZPS09oQzEtbUMyT2dVUnpBeEc1OHdKN2gweXlENXdwWXpkOGRpQW5qeXF5TFlteWs1T08zdXRKR2NtTjd1ODFSVDh6Wk92NHpKLWd6NkFKNjZjQmFkb1hPampOQXdYc2xzS3l2VHpYbmlnZXpxQ2NMeEI0emFXUWlKTTRfZFptSXNIclV3VG9uQjZJRXdtZWxma0RIOUNLNkd5eGRhcTFFaV9uSmxjWXBFRktRTDRlZXlpWkNNdEQ0Mk51RDBOQl9CMlNZSlkwVHB6cVVtOGVFcXpqS21rWlJxNkRWc0dhZHY5cmhfQTdCVVp0eklJV3Nka3ZQVlBtcXlsU2E0VXpScHdCTHdnTUZKRTN0V3RDa0NyNk1hVzFiVTE4TDhHQ0hSZ0p0dm1EakFsOGdxenBVeUlJS29uN3VpbzFYN1V5RjVUS0Q0eDdXcDRuN1BlYjNoZTNyY2t0c1IxVUNoVHludC11RmtacDV4ckNRTEFMcndWSWMxbk81V3I1RjY2dHdKLXBObkxmR1dkWkJjODdrV3JvV21pM3llVUZjZzBoQjEyVmpKMkNYdFFvUzRmY24zMG9NMW9jblRZR0ZfdG5pVWkzX0w?oc=5",
+   "source_url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxPQlVxVmVraW9OWlc0Zk9zd0k5OVlhNHNuLXNwWGNqY0N0ZC1sRml1aGdkU2lJaXgzVC1FT05Mc0c2cXdUWk9kZzh6Wjg4UW5qNnpXSDVGWndTNjhsZ1Q0WHVXYlpNWU5WR1hudU5fWTl0RnlZRzNSUVhUVHFQeUtVejFlTEZ3cTg5MUw5U04zdGxOQndnR2hFNWlVNTBncjgwck0zYjRBTkRibmhXMVBiVk9JQURIWEVjYV9kZVFDVU5rdm1FWjhST3FORFlISENVazZpRDM4cHdHSTNIOHZzS1A5TUhQb0FuZHlPNVFRYmFQaC15bWZkVnVLTHFKSjNrWmQ4ck5mbWxjdXM0bjlkQ1V5WkVmN1NFaGxQSkdvYjFsQ1JaUVNHRHFJcVV6ZGNUNkNMbi1HOS1MY1hHYXhRaGdCWVA0Vjg5OExyaHFReEx0cThWQ1NhRTVGNTc4aW9YcUtCQmVRN3ppSkJWbnlNWVp2SThaSHVRdTZpbXdGTEZvWUlYNUozYjdEMGZ2dGhWelpQMlg5Qk1ZMTE2dU9meElteXFvbENZUmYtcm5MMldLQnNVRzNXSl92REhxcjdjbVpEVzVNZXIxaV9FYlQ4REh3U25ZYlV4VUJ5OGNjNmU5SE40dGx3ajhBR1ZJeVY5LUlCRXV4dXNlcFJ6a1IxNnFnZGY1R21qRk1aTDVqVHNZclk0dENyamprQllqbEN1RGI4cGh0eXJNUnhEaG9NS1NSeVhKWVZNTmRjbzdZcFJRRWhadENWUk5mYW95UjgxbzA2dHlueHlkYjdPRnBQeDFyUkI0OFFWX0pwQjlyYV92b2JvZmlCaTRGWkdmUFN4N3RRSFY1TGk2ZDFzQkJldXNRcmNDcFMtSjM2cFBwRk1jcHRvV25tYjBOQl9ocm84MDl1NzNBdklHOWZwTVNGMzlqckY0cHNhYnU1T2pnYWRvckdWN2xsYnRjS3BRQ0dEbno2b0FWWTZxTS0xWGRUYk4wbVJnYjljdnM5OW9LUU84bWtMYUxITmkzZzR2bWdJV2pHOWRyOVVRem9FdkdpWFU3R015RjJleUxBd3diRWc2RWhBeDdjVTdQZGZPTWNuMnpMbk1OaHVULTlEb0ZJTGV1VUZxOEpCVUp5cDRidFdiZmt0Z1B1X2E5VFFLemFBMkJySzhIY000THdTMktpV2duajZSWDBZSDZ6OE9HamtNOTdJMHZBWE5SNm02d0MyQlcxdGE3anZzN2dwMThXOW0ydGVXSjNZQ0lNMktoU2xDRm5zUGg3T2MyMnhURHZ5MFhjbFJzUlVya0t5Q2dzQjVYVDh6VjBaV0c1c21VSjMxWURUcFJ0TFE0QXdVQXdsRWVyX2lDOUdONzVRUkF1LUYzM2Y?oc=5",
    "time": "2026-12-26T07:00:09Z",
    "location": {
     "name": "สะพานชลมารควิถี",
@@ -393,8 +460,8 @@
     "lng": 100.9679681,
     "precision": "place"
    },
-   "incident_id": "fr_news_2a1eb759f30382c71342",
-   "id": "2a1eb759f30382c7"
+   "incident_id": "fr_news_65f893bb56bf7f131a84",
+   "id": "65f893bb56bf7f13"
   },
   {
    "title": "ครบรอบ 22 ปี สึนามิถล่มชายฝั่งอันดามัน ย้อนเหตุการณ์ช็อกที่ยังอยู่ในใจ | มุมข่าว",
@@ -409,31 +476,6 @@
    "time": "2026-12-26T06:27:32Z",
    "location": null,
    "id": "4f6881f15b9ebb5c"
-  },
-  {
-   "title": "เทศบาลเมืองป่าตองจัดพิธีรำลึกสึนามิ ครบรอบ 22 ปี ร่วมไว้อาลัยผู้สูญเสีย ประกอบพิธีทางศาสนาและพิธีกรรมตามความเชื่อของ 5 ศาสนา . วันนี้ (26 ธันวาคม 2569) เวลา 09.00 น. ณ สวนสาธารณะโลมา หาดป่าตอง อำเภอกะทู้ จังหวัดภูเก็ต นายรอมดอน หะยีอาแว รองผู้ว่าราชการจังหวัดภูเก็ต เ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "tsunami",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82cmd4TUZJMG9UdnVIY1VzLXVGX1NKWk94Y0NCQy1FalhEdG81SW9tSUlmYVZkbFpEOUdPUzlMdDBBQWdBS3VyZHlkWGJydGpKMlJwbzFCZVd4UmRrNjJHOTgtdU1TTmJqTGs2UkJQVQ?oc=5",
-   "time": "2026-12-26T06:10:02Z",
-   "location": null,
-   "id": "5a29d92e0fdf3cf3",
-   "area": {
-    "code": "TH8302",
-    "level": "amphoe",
-    "name": "อ.กะทู้ จ.ภูเก็ต",
-    "bbox": [
-     98.263,
-     7.872,
-     98.365,
-     7.971
-    ]
-   }
   },
   {
    "title": "แด๊กซ์ ROCK RIDER เคยโอน 1.5 แสน ช่วยน้ำท่วมเชียงราย ลั่นอย่าบอกว่าได้ถือหุ้นตู้คีบตุ๊กตา",
@@ -494,11 +536,25 @@
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "TNN Thailand",
-   "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GbEpoWjNyTFM1eVNCYmVjRzc4Q1VCUFFJS2h4bHdQV1FHRnpHT3NxZzBBS1BiQ0Q5bmhLYXJZSGJ6LV9Xc19JQ0tzbGRnSjltU3c?oc=5",
+   "source": "TrueID",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nUTNHMWhGODNtNnA0MC1pY1Q2Tm9zLXVaQUpaWXlhcVk3NWRwM3ptQ0JUNURMSV9Kby1yODhSVi1LNl81c0lMX2Y3aV91LTdRSzhqSjZB?oc=5",
    "time": "2026-12-26T05:30:00Z",
    "location": null,
-   "id": "e62738f1074029c7"
+   "id": "03a665041de8b21f"
+  },
+  {
+   "title": "กรมอุตุนิยมวิทยา. . ❄️ ไทยตอนบน อุณหภูมิลดลง\n🌊 ใต้(ฝั่งอ่าวไทย) ระวังคลื่นลมแรง \n\n🌡️ 26-29 ธ.ค. ประเทศไทยตอนบน\nอากาศหนาวเย็นกับมีลมแรง\nอีสาน ลดลง 4-8°C\nเหนือ กลาง กทมฯและปริมณฑล\nและตะวันออก ลดลง 3-6°C\nใต้(ฝั่งอ่าวไทย) คลื่นสูง 2-4 เมตร\n📌 30 ธ.ค. - 1 ม.ค. อุณหภูมิจะเพิ่มขึ้น\n\n#กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "high",
+   "urgent": false,
+   "official": true,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMirAdBVV95cUxNYWdoZVVuanNnOXVDYjVDLUxNV0NfUzlSMjhYZ0lETFpwMWFPdkxIYTYxV3RmSFJrd0pUQWh6Xy15M3daTURHR1Q5NDlBOUxIdTJTNmxITGVVSEVUdmJLdS1MX2FJUUNySmxKSWotSHNmSjJwWEdEVGdRZXZmcEFwMmlpNzkxZW8yZ2l6TzhzRENKU1JWVFhSbkVTb1EzN2xxMUJWa0hKMnFMZXQ2ZnFla1lRdUJCOHh6OWxydWhTYk02Wk9MdV9fQ0p3R0cyQ2l0WDRRODY5VVRGUHN6bWdSMllDUV85Zm42bjFYWnRlR2dyVzVkbjNPUUloV2FkT25rSy02eWJEdDhWNk8wVFpuZk1uMy1JZi1XLUVuOU4yaFpzUndJVTdCc1dBLU5JelZ6Uk1RZ1VzUkN1NGVidmFfWGhpeFBBMkVwMVg2Q2FUYm5CZ3RJbGV4bmxScVpXMzE4ZE56NDZ3c3FRRkNCQi0ySVFwWG1sTEpqSm9KdDE1X1hJMGRESjUzbzIyMmlhcGpmR19ZXzRnbWFYeWxmWk9DMjFwVmNnY2NPV0kwLTR4elFOYzR3TEY1OV95MF9PX2RYMlhIVXozemlfS3RrSm9FWjhDeWNHTllzQU9XaktNa3dHb2VjZ05hRWdVSzBfZmZKTlpRYmNBVnZnTjFZX0xLdGlaenZtQTJWZ3lCaW05dm9iYzJFbVIyb0dPc2YzSGNScXFTTXpmbXBjeXJLS2J3S2xQQWkwZ3Z1eDZhTjFqbF9ZOW5PaGliajg2dHlVNVhtWUhnTzdmdHFvWVRZcnhScjAwSXU4dTVvUld1UjAtYkhXUDFTWVlDZjBuNWJKSnB2a1BPd3lrdVlSUzlQTWZNeHdOdkRCYU9LTElLSk5pVmVFZm4zNUFvaGZYU0wyMUlXeDhUaXdmalVRcUtkS2xNa3hYME8wYXlQZTFpT0RTcU03WmV2b1pxdk5TSk1KUy1YVUNUSWtjQWxpZW1CMUdfRWRKSVoyX3hsMWJTd1hmVlpyQXRzeml2VXUxbEdpX1VEaXpHR0FCN2JmT1k1cGVMODBJX2lWZERfR0c5X2g4MEdoNkdvb1o5dDA4Q0pHRlltRWpDaE5QdXBSY2VhZVlHQVZfci1xM3NXSEIwNGZoMWNqck5aOW9XOXV5RGRZbThvSk80dzBRMEx1cjV4RFZBSkw1RWxDclJ3c3NIX1pEbVE2WXZMWjRmb0tPdlAtYWgyVU8xOGZ3YjZMejQ3?oc=5",
+   "time": "2026-12-26T05:10:40Z",
+   "location": null,
+   "id": "c180c02bb7fc8c4f"
   },
   {
    "title": "อเมริกาใต้อ่วม เจอน้ำท่วมหนัก “เอลนีโญ” จ่อซ้ำเติม ยาวถึงปี 2027",
@@ -541,20 +597,6 @@
    "time": "2026-12-26T03:36:09Z",
    "location": null,
    "id": "35b5e4ffaca587db"
-  },
-  {
-   "title": "เหตุดินถล่มที่เกิดจากฝนตกหนักในเอกวาดอร์ คร่าชีวิตผู้คนไปแล้วอย่างน้อย 17 ราย",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnNZcjNBektVeUxJTTFmUGcyRVFDS0RvSDZmaW84V0FfbG1jeDVSLXhNNEtRdWlXbHI2am8zTDlRZjRvaHY1SDR1QVpSQzVFc1RSUFNZdXE1Y040OWNVRHk5TWdocklOMUE5Y3RGY29UMDRTOC1yU3V5T0lqbGc4REFJOFdKN3BDZnNuMmxidmF5R052RXc?oc=5",
-   "time": "2026-12-26T03:30:52Z",
-   "location": null,
-   "id": "891a147c617b5bf4"
   },
   {
    "title": "ค่าฝุ่นวันนี้ PM 2.5 พุ่งเกินมาตรฐาน กระทบต่อสุขภาพ มีแนวโน้มเพิ่มขึ้น | สวพ.FM91",
@@ -622,6 +664,31 @@
    }
   },
   {
+   "title": "ย้อนรำลึกเหตุการณ์สึนามิ 22 ปี ณ หาดป่าตอง กะทู้ ภูเก็ต 26 ธันวาคม 2569",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMijgZBVV95cUxNdmR2Nk5USXhmSnU1UHg4aDJXLXl5bjJDU3hwc1c0RDZXUHhzNi15R0VOcWJua2dmQU9VSFBsb19sOXh6TUVSOGcwYVlRMjBKWDlDV0VaTWI4YU9oZ2Jpd3VFdEotYnhpdEdYM3dOdjYxQlloLWJuZVVxSkRsZ0NfY3FCM0o2R2Zsb2EtOVNhTUVWS08xb2dxYTdoS3h6UnFpbjhiY0w5VE5UZTY5XzVocGdjamlMUF9NY2w3S2tEMkZqTE9lUTNpUVkxUGlCUC0xV1RrQjhkVUlVQW9VMVItQlY0VzRaUWZEUmFlS3g3UVRpbEdJQ09lejEzY1NpVGFENGx5eWx2MEppOWJqSUk4LVZUcUdaQkpYMWZZNXBuNGZsOGl4eEVtSkdjS3N5MFA1Z1pRajRaaDhwVFZiSzBIY2ZIcVJSQ2lFWDg0Y2ljd05DcmpGdTVYZVhlaXNEMUVyNzI5dHo5ZC1IbHVtcUg4ajZGRU1NZ0ZCQUVqMU5KU1JRTlZ3enp6d1lUdnlPWDJ0c1d1YVRQY3NuNXJXSUd2aHZRempjMDBKY0UxZUVYTFRLZEZOdzJIc041VWJDMXJXZ1o4bzk3QnhpTlhKbmp1M0M1VlhSb25uNjN0cHNIWWRZSVd6dWxsSlhQUWtESlJqRUtLRlRWd3dVbk9HZHhMcWxjTFp2MVc0RU9vcjZScndjVEx4bHB3NEJqYm9XTGN3eF9zamdPMnAzN1o0UXN1cmhtTk56VHg3YmJKbFlrRVFmNTBoUHA1MzVoUlk3dzc0SVpIRGZXVnBRN0xJaHVWNGU4ZHZCekxtRGRIMGVUNEpxbE80RGdxcFA2elJHSUttbEc2TDdPQmFyaU56THAyWmRheDdFWU5pNDJxTmFhMFFveWlkR083SHNRN1ZjQm1OOE9ldnZobUJVYlFGMG93T3B2dEtkaW1kN0NHSTdpRWlpa0djTFdjaUVLV1A1MWlKdTlxMEpMWm41dUhvWk9mN1lTTkpreS1ubnNWeGZZbmY5czRNclI3Q3dlNTdLQQ?oc=5",
+   "time": "2026-12-26T02:00:36Z",
+   "location": null,
+   "id": "f21da63881650364",
+   "area": {
+    "code": "TH83",
+    "level": "province",
+    "name": "จ.ภูเก็ต",
+    "bbox": [
+     98.262,
+     7.767,
+     98.441,
+     8.199
+    ]
+   }
+  },
+  {
    "title": "ค่าฝุ่น PM 2.5 กรุงเทพวันนี้ 26 ธ.ค. 69 ภาพรวมปานกลาง พบ 6 เขตพุ่งเกินมาตรฐาน",
    "summary": "",
    "category": "news",
@@ -634,31 +701,6 @@
    "time": "2026-12-26T01:52:00Z",
    "location": null,
    "id": "d43a4f85db653e7d",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
-  },
-  {
-   "title": "สรุปค่าฝุ่น กรุงเทพวันนี้ PM2.5 สีส้มพุ่ง หนองแขม - ปทุมวัน - บางพลัด",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "bangkokbiznews",
-   "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03LU1DSXBEQjVnTlBLQXZrM1ZlemZJOFdxUE8yMENfcXlOV3FlVHM1ZGhWRzhsYzFjWk5mXzJrS1N1aUVHYlhQNmZNQ0VEdlNtZl8wM01PLTBjWXlrN084UlBMbTByQQ?oc=5",
-   "time": "2026-12-26T01:37:00Z",
-   "location": null,
-   "id": "6966b0d5f22a3159",
    "area": {
     "code": "TH10",
     "level": "province",
@@ -750,20 +792,6 @@
    "id": "5cf0faf80532c338"
   },
   {
-   "title": "เมืองหลวงคองโกเจอฝนถล่มหนัก 4 วัน ทำน้ำท่วม-ดินถล่ม คร่าชีวิตอย่างน้อย 115 ศพ สูญหายอีก 12 คน",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Thairath.co.th",
-   "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtSWJpOFV3dE1RbkltOHZ5eGNMX1NWbnVEWDFWVlhZbGdnS04zVEhleFFTa25Id0NaSEE1TGRfWnYzckwwaW5zeElJY2hEZFZXV1UyWVdnZnJtbTg?oc=5",
-   "time": "2026-12-25T17:29:05Z",
-   "location": null,
-   "id": "a6e3d7e60d5767f2"
-  },
-  {
    "title": "แผ่นดินไหว ขนาด 2.7 ประเทศเมียนมา (Myanmar)",
    "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.เมือง จ.แม่ฮ่องสอน ประมาณ 172 กม.",
    "category": "official",
@@ -782,20 +810,6 @@
     "precision": "epicentre"
    },
    "id": "4f71ac9623645f34"
-  },
-  {
-   "title": "ความคืบหน้าเหตุการณ์ดินถล่มในเปรู: มีผู้เสียชีวิตอย่างน้อย 64 ราย และสูญหาย 60 ราย",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmZOWXNhakVYMURNMG9YLTAtdklIcDByam1PREhrTzZveGQ2YVpYdjN0Z0xONmhaR3RFTHNGcEd0aDEwYlpWT0M0QnpqQ2RFMGtxRFBUVkNYc2RmaFF5bWJFUWgxcC12TGxMc1o5Q2RJTndnV0xBblJjSkdpWGhabVNscmpnTVcwckg5cHFEOXRlaUMyemh4dWxR?oc=5",
-   "time": "2026-12-25T16:03:07Z",
-   "location": null,
-   "id": "965663e93b8b5667"
   },
   {
    "title": "26 ธันวาคม 2547 เหตุแผ่นดินไหวสุมาตรา 9.0 ริกเตอร์ ก่อคลื่นสึนามิถล่มไทย-เอเชียใต้ เสียชีวิตกว่า 230,000 ราย วันแห่งการรำลึกถึงผู้จากไป",
@@ -892,18 +906,18 @@
    "id": "7e98996f6dde97fb"
   },
   {
-   "title": "เหยื่อดินถล่มในเปรูพุ่ง! สังเวยแล้ว 54 ศพ-หน่วยกู้ภัยเร่งค้นหาสูญหายกว่า 60 คน | Khaosod",
+   "title": "ฝุ่น PM2.5 เย็นนี้ พุ่งเกินมาตรฐาน 9 จังหวัด กทม.-ปริมณฑลอ่วมสุด 33 พื้นที่",
    "summary": "",
    "category": "news",
-   "hazard_type": "landslide",
+   "hazard_type": "pm25",
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wa1RNZkdWQ0dZS0JTNU5aSVlKMkZ0RTZjZXYtY3kwYUZHLXlkMnd3SXpzdTFhMjRIaW9EWmE4X0NaZnFDcVJnbG0yeVh6TG1SWEN0TTNB?oc=5",
-   "time": "2026-12-25T12:28:55Z",
+   "source": "bangkokbiznews",
+   "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rRUhWN3owUXJxc1pscEs5QkE0cVpVOHBrU1R4a1pvR2hjdUlZbWU5cmVTUy16NWpxWWw3SHBCemNfbTlUQWJsNnFpRHZVSXZRS3JqZTBfM3lwWHpTampyb2ltaEFYdw?oc=5",
+   "time": "2026-12-25T11:32:00Z",
    "location": null,
-   "id": "5865007f6e8f3ed0"
+   "id": "20187c4ce4a3257e"
   },
   {
    "title": "แผ่นดินไหว ขนาด 1.6 ประเทศลาว (Laos)",
@@ -970,20 +984,6 @@
    },
    "incident_id": "fr_rss_def264890c047235f7e9",
    "id": "def264890c047235"
-  },
-  {
-   "title": "โพสต์ทั้งหมด | ยอดผู้เสียชีวิตจากเหตุดินถล่มในเปรูพุ่งสูงถึง 64 ราย ขณะที่การกู้ภัยยังคงดำเนินต่อไป",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42VnpFYVk5M0RPR2Y1Wlg3c0R3bjlENFRmRUVFOGZsbUM4dzh6ZXJTQng3NENwWlNjT1lxdnhYcE1qb3AzazUwZ0trRzRYQkpDamZnTTcyanJoOVMyX2pqMWt1enY?oc=5",
-   "time": "2026-12-25T08:01:36Z",
-   "location": null,
-   "id": "c1bf8cac43f8f5aa"
   },
   {
    "title": "ทะเลสาบในป่าแอมะซอนเริ่มแห้งเหือด ท่ามกลางภัยแล้งรุนแรงจากเอลนีโญ",
@@ -1284,20 +1284,6 @@
    }
   },
   {
-   "title": "เปรูสลด! ยอดดับพุ่ง 64 ราย เหตุดินถล่มทางหลวง สูญหายอีก 60 คน เร่งค้นหาผู้รอดชีวิต",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "The Bangkok Insight",
-   "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyZnhlSmowTTd4OWFmdXBjZzZzLXBDajlEaHVCNmFCSFlzaVJZOTkwWnZQV05pOUgtQVRPY1ZUSHVjYnpJdGVscmZaRHRkaU1JUlpXeV9IbnMyN1Myem05N0hKMFNzeEt1T3c?oc=5",
-   "time": "2026-12-25T01:52:20Z",
-   "location": null,
-   "id": "9ff68445c4b70c60"
-  },
-  {
    "title": "เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 'กทม.' อ่วม 34 พื้นที่ เกินค่ามาตรฐาน",
    "summary": "",
    "category": "news",
@@ -1369,88 +1355,6 @@
     "precision": "epicentre"
    },
    "id": "b518243bbd4455e8"
-  },
-  {
-   "title": "\"ผอ.อผศ.\" ลงพื้นที่ปทุมธานี เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม มอบถุงยังชีพ 350 ชุด ย้ำดูแลสิทธิ–สวัสดิการเต็มกำลัง",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "topnews.co.th",
-   "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11a3hRWjRJdlZWaHpab2JBcHFnbE5PUFVKaHl4NlJpLW5vRC1vTFBMOFdDbTdZenRJVG16aFNWQm9aQ1VpUkZJUlhmbzhjQzg?oc=5",
-   "time": "2026-12-24T16:07:13Z",
-   "location": null,
-   "area": {
-    "code": "TH13",
-    "level": "province",
-    "name": "จ.ปทุมธานี",
-    "bbox": [
-     100.332,
-     13.916,
-     100.951,
-     14.276
-    ]
-   },
-   "incident_id": "fr_news_e2c8fbaa67b9f6d608db",
-   "id": "e2c8fbaa67b9f6d6"
-  },
-  {
-   "title": "เนปาลยืนยันผู้เสียชีวิตเกือบ 4,500 รายจากเหตุดินถล่ม",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcXEzYUNTalZNNE1Tcmd1WUJHbFd6WkNzeHJFZmVsbDIxZkhoWnFULW92N0t2ZE5Xd0RCRzM3U0IzUUo0TElnZ2NXZTF0OGptZUhQamwzVzFOdFg3NlplUWxYZGphazJDZkh2QTBvV3hmRjJtMjdiYmdJVXZnU2g2d3MzcXlrajhv?oc=5",
-   "time": "2026-12-24T14:29:23Z",
-   "location": null,
-   "id": "e3db956bb1c55bbd"
-  },
-  {
-   "title": "ยอดผู้เสียชีวิตจากอุทกภัยและดินถล่มในเนปาลทะลุ 4,500 รายแล้ว",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUFZREF1dXRjcEZWREVIOHZ0bW40Tl8tcjJRN3FJM3g0S2h0cVJZRDd0bmFyQzlJYm1oOWJKeFV4dmxvVS1vTWE2eGx5aXZmS2N2LVFkRDNSTmlIbWpiX1dlR2wxWUJYaXYxbmtqUjQ1RnRJaFhGN2FCc2ZxV2Jieng2V182SmJsMXVxbGVGUVdZbEU5eVFuY2lWR1o?oc=5",
-   "time": "2026-12-24T14:25:16Z",
-   "location": null,
-   "id": "7f9f6ae6c4f74df4"
-  },
-  {
-   "title": "ดินถล่มเปรูฝังถนนมรณะ ยอดดับ สูญหายพุ่ง",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Workpoint TV",
-   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pRVVoOHBZdXEwbWJBZjRvOVNCZlZuMW5nUjJtOUdtQ3JpT1B2MTdVSzhGQmRSVWVOZ1dLRWdWd3loRzBnX1pWZng4a2hYV0ZzOHBtS2JrVQ?oc=5",
-   "time": "2026-12-24T13:00:17Z",
-   "location": null,
-   "id": "7c5f52dd5f2bffd8"
-  },
-  {
-   "title": "สหรัฐประกาศภาวะฉุกเฉินที่รัฐนิวเจอร์ซีรับพายุฤดูหนาว",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "storm",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "www.topnews.co.th",
-   "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56dDhpamhNb1FOcVZvVlIzS056QVZuYTlFUnhpNTZlZkU5RGFJUE9KZFpWZ21YM3A4MDFUSnlaWmFwYXpnYnVGdS13QmcxV2M?oc=5",
-   "time": "2026-12-24T12:21:16Z",
-   "location": null,
-   "id": "e7b3293af80e4a39"
   }
  ]
 }
