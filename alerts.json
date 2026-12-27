@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-27T18:02:16Z",
+ "updated_at": "2026-12-27T22:12:55Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -19,16 +19,30 @@
   "flood": 23,
   "flash_flood": 0,
   "storm": 10,
-  "landslide": 9,
-  "earthquake": 6,
+  "landslide": 8,
+  "earthquake": 7,
   "wildfire": 0,
   "drought": 6,
   "pm25": 12,
-  "heat": 1,
+  "heat": 2,
   "tsunami": 13,
   "other": 0
  },
  "items": [
+  {
+   "title": "เตือนภัยวันหยุดยาว รับมือระวังเพลิงไหม้",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "heat",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "Thairath.co.th",
+   "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oMDA4YlA4dzZrWXFZSkJCUnNQTnFKV3R4Q0tqOVNycnNDazVrOHNlWncxNThFd1owSy15a1BFNWpkcHAxV3JNSmNZUkl3eW5JUHpYR2w5b25EN3I5NjZLejl3ZlpDXzA4a0FhQmM3T1kxa3dp?oc=5",
+   "time": "2026-12-27T21:55:00Z",
+   "location": null,
+   "id": "6e320140f5003910"
+  },
   {
    "title": "กรมอุตุนิยมวิทยา. . 📣 ประกาศกรมอุตุฯ ฉ.7\nอากาศหนาวเย็นบริเวณประเทศไทยตอนบน และคลื่นลมแรงบริเวณอ่าวไทย\nมีผลกระทบถึง 29 ธ.ค.\n\n❄ ประเทศไทยตอนบน\nยังคงมีอากาศหนาวเย็นไปถึง 29 ธค\nหลังจากนั้นมวลอากาศเย็นอ่อนกำลังลง\nและอุณหภูมิจะค่อยๆ สูงขึ้น\n\n🌊 คลื่นลม\nคลื่นลมอ่าวไทย สูง 2 - 4 เมตร\nบริเวณฝนฟ้าคะนอง คลื่นสูงมากกว่า 4 เมตร\nเรือเล็กงดออกจากฝั่ง\n\nขอให้ประชาชนดูแลรักษาสุขภาพ เนื่องจากสภาวะอากาศที่เปลี่ยนแปลงอย่างรวดเร็ว\n\n#กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
    "summary": "",
@@ -98,6 +112,26 @@
    "time": "2026-12-26T01:05:00Z",
    "location": null,
    "id": "d7687e4b86f0142a"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 1.8 ประเทศเมียนมา (Myanmar)",
+   "summary": "ทางทิศตะวันออกเฉียงเหนือของ อ.แม่สาย จ.เชียงราย ประมาณ 5 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17627",
+   "time": "2026-12-27T18:50:59Z",
+   "magnitude": 1.8,
+   "location": {
+    "name": "ประเทศเมียนมา (Myanmar)",
+    "lat": 20.475,
+    "lng": 99.914,
+    "precision": "epicentre"
+   },
+   "id": "c415344de5cd4bc2"
   },
   {
    "title": "การก่อสร้างคันดินเพื่อป้องกันดินถล่มกำลังเร่งดำเนินการก่อนฤดูฝนจะมาถึง",
@@ -782,20 +816,6 @@
    },
    "incident_id": "fr_news_22a88e67e6f09cb49d2f",
    "id": "22a88e67e6f09cb4"
-  },
-  {
-   "title": "เปรูสลด! ยอดดับพุ่ง 64 ราย เหตุดินถล่มทางหลวง สูญหายอีก 60 คน เร่งค้นหาผู้รอดชีวิต | The Bangkok Insight",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NczgxT3pqaXRyNTg0dTVDMVM4RXVwTlZoVnB0aXh5bmp2ZmRJdVlxUGc4dEFWTnYyUzYtQ3dybXItazVVMzR0bGxLRnZrY0Naa0ZpUERR?oc=5",
-   "time": "2026-12-26T17:18:28Z",
-   "location": null,
-   "id": "d6505934f2aec129"
   },
   {
    "title": "แผ่นดินไหว ขนาด 3.9 หมู่เกาะอันดามัน ประเทศอินเดีย (Andaman Islands, India Region)",
