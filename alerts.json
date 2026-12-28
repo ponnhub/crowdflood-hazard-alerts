@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-28T02:09:53Z",
+ "updated_at": "2026-12-28T09:45:16Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -16,19 +16,33 @@
   "other"
  ],
  "counts": {
-  "flood": 22,
+  "flood": 17,
   "flash_flood": 0,
-  "storm": 10,
-  "landslide": 8,
-  "earthquake": 9,
-  "wildfire": 0,
+  "storm": 11,
+  "landslide": 10,
+  "earthquake": 10,
+  "wildfire": 1,
   "drought": 7,
   "pm25": 12,
-  "heat": 2,
-  "tsunami": 5,
-  "other": 1
+  "heat": 3,
+  "tsunami": 10,
+  "other": 0
  },
  "items": [
+  {
+   "title": "“รมช.เจเศรษฐ์” สั่ง ปภ. เตรียมพร้อมรับมืออากาศหนาว 28-29 ธ.ค. นี้ ยอดดอยต่ำสุด 2 องศาฯ เตือนอ่าวไทยคลื่นสูง 2-4 เมตร - พรรคภูมิใจไทย : พูดแล้วทำ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "ภูมิใจ ไทย",
+   "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tZDZDNzZCUUppd19wZFBkN1lhSU9NbFNhRXhhZW9vdnhvZ2Z4bHh4bGxBeDBJSDlXX1hmYk9GZjlFcmt0SUJXVzBvOA?oc=5",
+   "time": "2026-12-28T07:28:00Z",
+   "location": null,
+   "id": "4e1bfdbb65a9b055"
+  },
   {
    "title": "“กรมอุตุฯ” ประกาศฉบับที่ 9 ไทยตอนบนอากาศหนาว ใต้ฝนตกหนัก 28-29 ธ.ค. ระวังลมแรง คลื่นสูงกว่า 4 เมตร เรือเล็กควรงดออกจากฝั่ง",
    "summary": "",
@@ -56,6 +70,20 @@
    "time": "2026-12-27T21:55:00Z",
    "location": null,
    "id": "6e320140f5003910"
+  },
+  {
+   "title": "โพสต์ทั้งหมด | ญี่ปุ่นเจอแผ่นดินไหว 7.6 แมกนิจูด เตือนภัยสึนามิ 6 จังหวัด",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "high",
+   "urgent": true,
+   "official": true,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CbUFSWjllVWJROXA1NnFQVkNnV2c3RHF1V1JBRXB0QjRNdENTUGpMZWhTOGRBTEUta1JPWGRZVi10WDA3TlFFVmo0OHJ4ZGdRVEVDdmU1aFhIdmI5d25lajhxaFg?oc=5",
+   "time": "2026-12-27T08:18:32Z",
+   "location": null,
+   "id": "a495a384dac8dbff"
   },
   {
    "title": "กรมอุตุนิยมวิทยา. . 📣 ประกาศกรมอุตุฯ ฉ.7\nอากาศหนาวเย็นบริเวณประเทศไทยตอนบน และคลื่นลมแรงบริเวณอ่าวไทย\nมีผลกระทบถึง 29 ธ.ค.\n\n❄ ประเทศไทยตอนบน\nยังคงมีอากาศหนาวเย็นไปถึง 29 ธค\nหลังจากนั้นมวลอากาศเย็นอ่อนกำลังลง\nและอุณหภูมิจะค่อยๆ สูงขึ้น\n\n🌊 คลื่นลม\nคลื่นลมอ่าวไทย สูง 2 - 4 เมตร\nบริเวณฝนฟ้าคะนอง คลื่นสูงมากกว่า 4 เมตร\nเรือเล็กงดออกจากฝั่ง\n\nขอให้ประชาชนดูแลรักษาสุขภาพ เนื่องจากสภาวะอากาศที่เปลี่ยนแปลงอย่างรวดเร็ว\n\n#กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
@@ -86,18 +114,281 @@
    "id": "b3ae1be0a58e6aa2"
   },
   {
-   "title": "กรมอุตุฯ เตือน “ไทยตอนบน” หนาวระลอกใหม่ อุณหภูมิลด 2-5 องศา ใต้รับมือฝนหนัก-คลื่นสูง",
+   "title": "กรมอุตุนิยมวิทยาเตือน 27-29 ธ.ค. 2569 อุณหภูมิลด 1-3 องศา ภาคเหนือมรสุมฝนฟ้าคะนองหนัก",
    "summary": "",
    "category": "news",
    "hazard_type": "storm",
    "severity": "high",
    "urgent": true,
    "official": true,
-   "source": "ข่าวหุ้นธุรกิจออนไลน์",
-   "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oMExVbUN2dFpjTWtBNHZVRHlzTzZOMWlQZHFEOVlUUEo4V0xsc21EOC13akhfNFNMOW0wQ0Zjd2s1X0VGWFNORjZucw?oc=5",
-   "time": "2026-12-26T03:19:51Z",
+   "source": "Head Topics",
+   "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ydFN5aDU2cnZTbWQtRHRraUJwWWppbDBzX2JIWkxRdFM1cDB5am9vZEt0aFlfRkJEb2xCR1NYZzQ4YjI1emFyQzBnMW9wVXViRE45Vm9rbVhSYlFCaFdmMTdISGEtdmc1cTdvZVJ3?oc=5",
+   "time": "2026-12-27T01:13:00Z",
    "location": null,
-   "id": "c302c8d1a8b0e2b6"
+   "id": "1685bbe376ad699f"
+  },
+  {
+   "title": "ปภ. เกาะติดไฟป่า-ฝุ่น PM2.5 พบจุดความร้อน37จว. เร่งคุมพื้นที่เสี่ยง เตรียมรับมือ 24 ชม.",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "wildfire",
+   "severity": "high",
+   "urgent": false,
+   "official": true,
+   "source": "มติชนออนไลน์",
+   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XUnJManF1dGI0ZXVQVXg1bHIxSVZKUWxLTnNHaGVzdmJYaUZDQVU5dUxBRXUzZDBMN1JrUUkzamdHWjNsMFBUcWVtbExOZWd0TjA0VDcyOUs?oc=5",
+   "time": "2026-12-28T09:28:24Z",
+   "location": null,
+   "id": "48cf0cf4a4622d5c"
+  },
+  {
+   "title": "ภาพวินาที ดินถล่มในอินโดนีเซีย",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "BBC",
+   "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sTVZwNW1RQVctSGNzWFV6ZVBCVnZ6S0NaSHJDeTh2eG1pbFhSbFdPNWM3OHpIdGFCekQ2LXJROXZ2S2lpaVRzV2pKTGVxYXJBVW9XNnJOSFdROE3SAWBBVV95cUxQZms2dUoya0E0WmxRM09DbEFfeTFDM2REWUZwczRCazBMTFFPQ3pZbmI0TmpWY2ZQTWFmdHZTRjl6azhrTWcyOHg3bGFEVlhuMlFyWU0xaVZBUDdnbzBpeTg?oc=5",
+   "time": "2026-12-28T09:01:12Z",
+   "location": null,
+   "id": "f33fd93c4bb40708"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 2.8 ประเทศเมียนมา (Myanmar)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.ฝาง จ.เชียงใหม่ ประมาณ 135 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17629",
+   "time": "2026-12-28T07:55:25Z",
+   "magnitude": 2.8,
+   "location": {
+    "name": "ประเทศเมียนมา (Myanmar)",
+    "lat": 20.797,
+    "lng": 98.319,
+    "precision": "epicentre"
+   },
+   "id": "ac706a18da6656d3"
+  },
+  {
+   "title": "หิมะถล่มแคชเมียร์หนักเป็นประวัติการณ์! ฝนกระหน่ำ-ดินถล่มซ้ำ คร่าชีวิตแล้ว 12 ราย",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "แนวหน้า",
+   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PLURBUUZyVzVhMnM0M0hybWQ2WHRHZDRwOW9PLW92RGZtd0ZkS0xrZzRWclp1RE4wSlVCTTlRQ2NBVENyenQyS1NoUTFVbVhsb1luLWZZdw?oc=5",
+   "time": "2026-12-28T07:44:07Z",
+   "location": null,
+   "id": "9f631f548bb4b659"
+  },
+  {
+   "title": "กรมอุตุนิยมวิทยา. . 📡 คาดหมายลักษณะอากาศ 7 วันข้างหน้า\n\n⛈ ภาคใต้\nยังคงมีฝนตกต่อเนื่อง\nช่วงวันที่ 31 ธ.ค. - 1 ม.ค. อาจมีฝนตกหนักบางพื้นที่ และมีการกระจายตัวเพิ่มขึ้น\n\n❄️ ประเทศไทยตอนบน\nอุณหภูมิสูงขึ้น แต่ยังคงมีอากาศหนาวเย็นในตอนเช้า\n\nขอให้ประชาชนดูแลรักษาสุขภาพ เนื่องจากสภาวะอากาศที่เปลี่ยนแปลงอย่างรวดเร็ว\n\n#กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "high",
+   "urgent": false,
+   "official": true,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMioAdBVV95cUxPZ3RJdnB4UHZUTUpVNmlSaHhKVGF6bnMzNEhPU0w3d0EzdGpWc2lmNFZDZVdzTFliZGtBYTRCYldKcmJpX3RPVmw0VVROcmMtelNBV3lHV2ZJUHpUMDNVSExQdmZRV29XLUV5OEJ1em9vZDJCMnJMN2k5SzdaOThTaHZkOF8yMUhWYm9nQWhpclVDWm80b0hUcmI1dXFrdVhUMEdJNnVHV1I0WUZtQngxQldJdVgtdVYyUDRGN1pTM242UDlzZ0c0dmd0d0tkaVo5TV81RzFsTU1pemo0SVM4QS1sTlNfanliLVhwYUp0eHFodndpTkd0SGxfNmdOV3pCMlpxa0t2YnFOOGdIN1F5MWJvYXNWZHJPbTVydEthakd3Z25DLU42ZDdlWUFFVFowT2ZZRHlWYWM5djlaTERra0d6T1NoTnRYSHNXSUtvNVlMQ2NKOENvVXdlQ3JFbHZxVXFvbjFHUG5idmdmZm1XT3k1QmxRaXZQeEdkU0VsT2g2UmVqWUhCUUJpYVJ5NW42VG40MkZjb09na3huSkNidUVNMXExS3lwa3pKeXFkMmtKbjA4N09CMnRlcHVSeWxoTGp4MG9kOFY5S2VzdC1BZVRqLTZId0R6VVFKNkZEVVBDelZHMU5ydjZHWHlobVJQOENmNGZuVl8xZEdINnZ3Zl9TVzlGdENXamVubWRsSGU4VWowdW1LeWpTQ21OcUp2SUNjMXRBOUpnMC0wNExiWDZEQ3hqTjFycktaVE9ZZS1jZlI0NVYyNkpoNkJ5U1JDb3JQc1puWldFYW1YT0p1VkpDZFZUUHdEZnFjV0xLY0ZqcHl1enBtNDJJdHdHQllrMVhnVHI0TjlUcDdmY2ZndDRCQVNJeWswWDV3MkR1ak9lbFprSkV3TjlGN2llZ1dKeDk2cmJkUXBrenNwbVlnSFZBMC1uQXdvZFpsMGxjdjRoUENxeUZDSFRZRGs2ZjNiQUlmRmdreVIwNDdpYlNZNGxIS2pDMkZLYlFXbUwyWDNWX2h5Um9GUU9CdHJnNVZJbDg4LTZsejA5VjN6RHFOMEljQ1Jod1ZxQzdwb0E3dmJJNHFRVnlOVTd1STRlZmFqV2FMWjRnQnJsSTNwT1ZDdDNxWVBtN2ZieVd2TE1vNjREV0NqeFEzd0JHNUgybUVHZjN5WHcza3RhT29xNnBqWWRScmdfQzBISjRkVE1TNXNkTGVaYXNWMHJBZnI4dkR6?oc=5",
+   "time": "2026-12-28T07:03:23Z",
+   "location": null,
+   "id": "b9ecf1e3563af262"
+  },
+  {
+   "title": "กรุงเทพฯ ส่อวิกฤต! ดร.พี่หมีเผยน้ำกร่อยล้ำสะพานพระราม 8 แล้ว!\n\nวันที่ 27 ธันวาคม 2569 ดร.ยุทธิยง ลิ้มเลิศวาที หรือ ดร.พี่หมี เปิดเผยข้อสังเกตเกี่ยวกับสถานการณ์น้ำในแม่น้ำเจ้าพระยา หลังหลายพื้นที่ของประเทศไทยเริ่มประสบปัญหาภัยแล้ง ซึ่งคาดว่าจะยาวนานไปจนถึงเดือนเมษายน–พฤษภาคม 2570\n\nโดยระบุว่า จากการเฝ้าสังเกตแม่น้ำเจ้าพระยาบริเวณหน้าสถานีในช่วงสัปดาห์ที่ผ่านมา พบว่าน้ำกร่อยได้รุกล้ำเลยสะพานพระราม 8 ขึ้นไปแล้ว พร้อมตั้งข้อสังเกตว่า อาจเป็นผลจากการเริ่มกักเก็บน้ำจืดทางตอนบนไว้ใช้ในภาคเกษตรกรรม\n\nดร.พี่หมีระบุว่า จากประสบการณ์ที่เฝ้าสังเกตตลอดหลายปีที่ผ่านมา ในช่วงเดือนธันวาคมถึงเมษายน น้ำประปาฝั่งพระนครมักมีรสกร่อย เนื่องจากอิทธิพลของน้ำทะเลหนุน โดยเฉพาะในช่วงที่ปริมาณน้ำจืดจากทางตอนบนลดลง\n\nขณะที่ประชาชนฝั่งธนบุรีมีความได้เปรียบด้านแหล่งน้ำดิบ เนื่องจากระบบผลิตน้ำประปาฝั่งตะวันตกอาศัยน้ำจากลุ่มน้ำแม่กลอง ซึ่งมีแหล่งกักเก็บน้ำขนาดใหญ่ในจังหวัดกาญจนบุรี แตกต่างจากฝั่งพระนครที่พึ่งพาน้ำดิบจากแม่น้ำเจ้าพระยาเป็นหลัก\n\nทั้งนี้ เมื่อวันที่ 24 ธันวาคม 2569 สำนักงานทรัพยากรน้ำแห่งชาติ (สทนช.) ได้ประ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "drought",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMilAdBVV95cUxPTTY2cnZZeW5iU2E3dm92ZlFuWEIwQ0ZicGtIOElwWndTWlFpWDB1SFg1emRQQ1E4OHBaSEl2VkgyOXUzMTBkRWhCemxCSF9jREQ4UHplYlA3UFZ3RXdEWUE4QWZEUDlCMDAyN1VkOEl3eUhOMHd5M3Vmd3BEMXNmdUJNUmxDY2tZM0Rlb2VUYzl2SE94V3Vzb0s3c2tpOFlsU041akd3Y3VjVFJhWXI4WnEta1FvV05pMFkyMll0cUtQQzhqaGFyU0hYcW9nRVVNLWd3bGpQcFlfVElnVDNhMUNZZU5tUkpDNFJxeENqaEZjQVEteUlZWHRLT2loaW1VN19HeWU5RVJXVGJUNktYR1IwcUNiR3FBM25hQ2xSaDVLUkhReUdYQUJ5V184V3VvWklnNVVWUVFlZlZuMWJwU3N0VXhHLXktQ3V1QVJhNkp6LVdiUGVSYnA2YWtzVC1hZVRZWkFOTm1OcHh6TF94VU54M3I5OTd4bjUteThtRXUxLUg0U3BWb2NTUjRDY25Tb0hUSzhlYnRrdl9FLUpKeDBxWFpZTWJfSkFaMFZOeGhfdDdRQXZ6cm0wcnJkc3JFakhQeE1DTE9sOGFyWkVyRGYxNXcyS1ZIS2VhOU5RNlNqeUdlQ0tvdVBXQ1MwVWVfeUQ5bWttOU9lWGtZdDZXUzl6b2ZvOTFqY203MkxicHBDQVN5RGJ3eDZKSGpsQml1Q0lBeUdtVHZVeHp0ZFhJR3FYUWItZXdvcUdxQzdhSWZkaER6NFhCU2Z6X2NrZjRkbVhiOXkwNjVXSDQ5bGlwYUNwVXNRamdLYUZTQjVEX1JrMDNzUkVxSm5seEVnRUlGUElSeFFjaE03WFdLcWs2VzJzdVVXTFpwSlBpQXVyRGRVV2o3VVpBc0E1MDZvWnZkWlFOcUtuMlYzcDVJNDZDVFotTHZnYnY5QXJDSy1QQ3Nzdnp3SzJXWExScG1HR1FZQl9OaTBvM3VPQUc4UzhveXVyaXNwMHNSaUNtcDZKdDk0TFFIekFubXZJdGozNFpfOVQwbkItdU9ud1dWY0V3YUswelQtUVNZQnBLSzF4SDIzbW02bU9NeTIxb1NDZ1ZfdExla0xYVy1GY0xfcFllbm5fVjFLWnc1NHZiRTJQeUZ5d0VWNWRVenNnQnc3MThTbkdFOHBhd1FpWUNydDY1VjBVSUVLNGtHUmRBT0o5clVmOGVH?oc=5",
+   "time": "2026-12-28T06:14:36Z",
+   "location": null,
+   "id": "76e7c873fb8fb46e"
+  },
+  {
+   "title": "หมดยุคเตือนแค่ฝนตกหนัก แล้วบอกให้ชัดว่า ‘ประชาชนต้องทำอะไร’",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "เดลินิวส์",
+   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04WWxrWmZCelg4UXV5ZHdESGloY1lWeVREbFJ5SjZLb0p5WHhLalA4bWtYdmVQdWhvMmlvZWFFd0RlZ1hhMnBWX1VGNE5zdHM2T004?oc=5",
+   "time": "2026-12-28T06:06:00Z",
+   "location": null,
+   "id": "870b96c9c5033868"
+  },
+  {
+   "title": "หิมาลัยเสี่ยงเกิดหิมะและดินถล่มเพิ่ม หลังมีหิมะและฝนตกหนักเป็นประวัติการณ์",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "BBC",
+   "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKNmhFdDhDbzh4SmU0VXdRYVFJWFo3aVFMMWFDQllrX01tR0VzZzVpc1RfeU1fRkI0RGNiUVE0V2l0TmxTd2h5bmVyZ3VCcGJLMDRISmRyUnE0MXfSAWBBVV95cUxOMFR5RFAwVDhVd2VtclNKNjBFYVdEMTFCUmhyMEVXeXIxX3M1R2VnSkJlclpIbnVqUC1NUW5jbHFuM2ZyUDVWLXF1QThETk5DN0lhSHpDM3lhd3pjTGphUEo?oc=5",
+   "time": "2026-12-28T05:11:12Z",
+   "location": null,
+   "id": "626aaa5a40b4cd85"
+  },
+  {
+   "title": "หิมะ-ฝนตกหนักเทือกเขาหิมาลัย เสี่ยงเกิดหิมะ-ดินถล่ม ดับแล้วอย่างน้อย 12",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "มติชนออนไลน์",
+   "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oUy1SMV9KMlRBWGhGREEyaTEwTi0yNjdseGdqSzh3djVqdUVJbk1LWC10a3ZDaVBmdTZqYjJndWMtZ1ZhQWlRQzQ2dzExUlZDaThEODV3dWl6U28?oc=5",
+   "time": "2026-12-28T04:55:29Z",
+   "location": null,
+   "id": "0385a1ad8984bd76"
+  },
+  {
+   "title": "“เอกวาดอร์” อ่วม เจอสองภัยพิบัติส่งท้ายปี ดินถล่ม-น้ำท่วมรุนแรง",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "TNN Thailand",
+   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TVGNjWUhINFF1ZVpOd0loWm9KaTMzeW9JaDRENVhHa1JGYjlwYThJWDBhMFlzRGNZZlRib1lfRU4ycXpLbXhEUHBraktLUXZwVEhF?oc=5",
+   "time": "2026-12-28T04:30:00Z",
+   "location": null,
+   "id": "7c14485740de2486"
+  },
+  {
+   "title": "คิดสั้น! ดร.พี่หมีซัดขุดเจ้าพระยา 2 ทิ้งน้ำจืดลงทะเล สวนวิกฤตภัยแล้ง!\n\nดร.ยุทธิยง ลิ้มเลิศวาที หรือ ดร.พี่หมี แสดงความเห็นถึงสถานการณ์น้ำของประเทศไทย หลังหลายพื้นที่เริ่มประสบปัญหาภัยแล้ง ซึ่งคาดว่าจะต่อเนื่องไปจนถึงเดือนเมษายน–พฤษภาคม พร้อมวิพากษ์แนวคิดของนักการเมืองที่มองว่าน้ำเป็นอุปสรรคต่อสังคม จนนำไปสู่แนวคิดขุดแม่น้ำเจ้าพระยา 2 เพื่อระบายน้ำจืดลงสู่ทะเล\n\nดร.พี่หมีมองว่า แนวคิดดังกล่าวเป็นการคิดระยะสั้น ขณะที่ประเทศไทยกำลังเผชิญความท้าทายด้านความมั่นคงทางน้ำ ทั้งปัญหาภัยแล้งและน้ำทะเลหนุน ซึ่งส่งผลกระทบต่อคุณภาพน้ำประปาของประชาชนในกรุงเทพมหานคร\n\nโดยระบุว่า จากการเฝ้าสังเกตแม่น้ำเจ้าพระยาบริเวณหน้าสถานีในช่วงสัปดาห์ที่ผ่านมา พบว่าน้ำกร่อยล้ำเลยสะพานพระราม 8 ขึ้นไปแล้ว พร้อมตั้งข้อสังเกตว่า อาจเป็นผลจากการเริ่มกักเก็บน้ำจืดทางตอนบนไว้ใช้ในภาคเกษตรกรรม\n\nนอกจากนี้ ในช่วงเดือนธันวาคมถึงเมษายนของหลายปีที่ผ่านมา น้ำประปาฝั่งพระนครมีรสกร่อยเป็นระยะ สะท้อนถึงความสำคัญของการบริหารจัดการและสำรองน้ำจืดให้เพียงพอในช่วงฤดูแล้ง\n\nข้อสังเกตของ ดร.พี่หมี สะท้อนความย้อนแย้งของแนวคิดบริหารจัดการน้ำ ท",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "drought",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMi3wdBVV95cUxPQWV2WWhzV3FsOTY2dlVhbEdrbTh4TVNzckltS1duU2Z3Sk1Lamp5SGpud3RxSFYyUE8zQjRRNG5Tcmc2UkJpb1VobTM4cm9ZUWxoYzkwdFdQT3o4N0lYQTVFNk83azVWSE1wQ0dGTnJVcER5RTdXVjQwNEwyYjZ4ZXhaMGtuNmZLWmMtUGxRdFRxQ1hvdVBkM0NseXpJcmZ4cmNtXzMwcmpWSTJ4c01mNWwtbENrMG5XRmJpWWREMnhIYmo2OWlnQmZEOXpIQ0M0MEYtS3lCbTNUdFgwb1paWUN2dU5ZVWM0ZUhULUozT0VtYk1LanBVWjc4dlp0aWVXNnpfY0xOV0NkbE9zdUtTbGdLb3IyT1c3QkdxcVFwVk9EXzI2R01NaU52UVBxanBzNi1ndmNqdWE2blh0c1hoMGI2NmM1MHhnemY1SUhLUElXZzN6R0ZQVGdJcGNfVEo4TUtTdEwwcFRDS3BmR192cVBHX2thR1pTSGx6WFB6VmJ3ZDFhZ05HUEVuMWFIYWN4X3JibW9SU283M0VFT2VzRzZtT0JOQ1RfS2puYlV0dVVFMUJndzBGeHpUR3NLQndwYmVJQ0hta2YycUFtcXhGSmg2NHZnNkd4UDYxNUloXzFHUDhMQmhBTnAtUi1YQmJDVzByUVR2SGwtSUh0aUxnYzUycXE2Wkt4SmNfQjZrOXZad0dXS2xWXy11Vk4zd2VDbDVQbE9TclVtRHJrRklmVEtTQUwyQVlOdGZ3MXRtNW1wM0s5NGdqODR5UU1hbXJ6Zmtoam40UDlsaFhkWkpkbGp1SEY4dEl3Z0xQTmY3M1RWZFlNdkRZaHRvb0hoTVVrSnBEZmt1aE9qSkVYc29oX1pWSGpydGtmSVlLTXUyU1c3YWROQVFlamJlTk1laDlWblBfUDR0RUVEbVhRVXhiNTZrYWw0OWY2TU9IcDY3VV9lYjgzOGc2V25NVlg4TkR1NnBycXlGc1JPZHM2TnBDcU9rTnVBSHNZSEZMNi02S3hmRjhjQ2NPLW9zYzRKeHJXNC1zeXFtTlZjWUJsQzNESjdoT1Y0UTByQTN6c2dqam1ZUGhuOVlhR19ucWpsM1A2RTZJY1RmXy1ramt4cndmUkxGM0tiZ2JFM1NnbHEzMndJY0p3T0ktSXdQemJ5SFphSXVMZXEwTkpYX01WZWl4Z3pGTXNfb3hVUWtMcWNkdlVkS054S2s4UEFIUWZTRWQ2bXF0c215ZHlNYXJDcVJNV0V5ZlVzWmdRNlJtQkNPNDdVTDJIcE81cEpxN3p1ZERBNDBpUVlQR1Q2eXZicE5R?oc=5",
+   "time": "2026-12-28T04:00:09Z",
+   "location": null,
+   "id": "7186098b48e66395",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
+   "title": "คิดสั้น! ดร.พี่หมีซัดขุดเจ้าพระยา 2 ทิ้งน้ำจืดลงทะเล สวนวิกฤตภัยแล้ง!",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "drought",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "News1Live",
+   "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtYmtUdl9QUFhjQ3ZOcEpYc1ZkbTZub0d1cXRqZDdOODlBU2doVG12a29ZQUFkRHZtQzVFTDhvZXNPRWRUbG5vNGZFQlFEcGoyLWVaNg?oc=5",
+   "time": "2026-12-28T04:00:00Z",
+   "location": null,
+   "id": "2471902e40451ed2"
+  },
+  {
+   "title": "ย้อนรอยปี 2569 ภัยพิบัติไม่เลือกฤดู จาก PM2.5 น้ำท่วม 58 จังหวัด สู่โศกนาฏกรรมใหญ่",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "TNN Thailand",
+   "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pOTRKclBJZzBUMW1MbzdRNldaRGdnNUV3QUVqUUN4OHczM0R3V2xXN2pTMEcwU25nMXNhZ0gxdnE4eEM2cnh0Q0U1cG4yakNVVy1kQ1lZWHBTZU5m?oc=5",
+   "time": "2026-12-28T03:08:49Z",
+   "location": null,
+   "id": "a24e3cdc9d2b38b2"
+  },
+  {
+   "title": "เมียนมาระทึกเช้านี้! แผ่นดินไหวขนาด 3.5 ลึก 10 กม. ห่าง อ.แม่สะเรียง จ.แม่ฮ่องสอน 136 กม.",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "สยามรัฐ",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FcjJhbUVPNk5tLWQ2R25wM1pyVzY2RWphVDhnSXZkdk1jUVlrMXZranp3ZGVrNTR6cnAxS1hONFV5dU5FdTh0czczZHN1QUV3clRWWW1n?oc=5",
+   "time": "2026-12-28T02:32:19Z",
+   "location": null,
+   "id": "3b460924ad498702",
+   "area": {
+    "code": "TH5804",
+    "level": "amphoe",
+    "name": "อ.แม่สะเรียง จ.แม่ฮ่องสอน",
+    "bbox": [
+     97.344,
+     17.994,
+     98.209,
+     18.593
+    ]
+   }
+  },
+  {
+   "title": "คุณภาพอากาศดี เช้านี้กทม.ค่าฝุ่นไม่เกินมาตรฐานทุกพื้นที่",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "เดลินิวส์",
+   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XbF9QUEluOGJQRnBjU1hvZTJRbTZ2TGFYc0hTZmtqYUYwdWFrTUw5YVY5QVVnNzJPN3pzSVlaVzZUQVdoU3FkNHRnaWZ6SkRYbm1j?oc=5",
+   "time": "2026-12-28T02:15:00Z",
+   "location": null,
+   "id": "244f6acd208cbfed",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
+   "title": "ดงทับ: บริเวณที่เกิดดินถล่มอาจก่อให้เกิดความเสี่ยงต่อการเกิดอุบัติเหตุทางจราจร",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaHQtWkFRd3laX05UaV9TNlJRaWFVR003QW5seC0wbWRoVllxODRMczZSaUUxNDV2TUZKcVAtQ0Z4b1lYOWY3LTJ6ZkE3aG8xWUNCa2VqT2Iwd1d6SnY3UGdfQjR2MkZHZDRncDZLeFhWdDlhaWc5T0hOallVVXhhZXMyVVI5QVZmZ3c?oc=5",
+   "time": "2026-12-28T02:09:38Z",
+   "location": null,
+   "id": "fcbd7ebe97611900"
   },
   {
    "title": "แผ่นดินไหวเมียนมา ขนาด 3.5 เช้านี้ ลึก 10 กม. ห่างแม่สะเรียง แม่ฮ่องสอน 136 กิโลเมตร",
@@ -151,6 +442,32 @@
    "time": "2026-12-28T01:00:00Z",
    "location": null,
    "id": "5b5232404d36721d"
+  },
+  {
+   "title": "น้ำท่วมนครศรีธรรมราช ฝนถล่ม น้ำทะเลหนุน ท่วมปากนคร-แหลมตะลุมพุก",
+   "summary": "",
+   "category": "flooding",
+   "hazard_type": "flood",
+   "severity": "low",
+   "urgent": false,
+   "official": false,
+   "source": "ไทยแทบลอยด์",
+   "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Fa0dUWXEzRl9hdmFaeTJlR3RxM0dUMHJMTV9ZckxMd0k4RXllV096dnZYZUZHQVZrVWY0VDNPdmlWRDMwQTJzWEZSN1VlT3pL?oc=5",
+   "time": "2026-12-28T00:40:52Z",
+   "location": null,
+   "area": {
+    "code": "TH80",
+    "level": "province",
+    "name": "จ.นครศรีธรรมราช",
+    "bbox": [
+     99.234,
+     7.838,
+     100.337,
+     9.323
+    ]
+   },
+   "incident_id": "fr_news_57b557a74abbc225aff1",
+   "id": "57b557a74abbc225"
   },
   {
    "title": "ปรากฏการณ์เอลนีโญขั้นรุนแรงกำลังจะถึงจุดสูงสุด ส่งผลให้เกิดภัยแล้งรุนแรงและน้ำเค็มรุกเข้ามาในภาคใต้ของเวียดนาม",
@@ -260,6 +577,20 @@
    "id": "8243fb7d15b45964"
   },
   {
+   "title": "22 ปีหลังภัยสึนามิ ชาวอินโดนีเซียมองสู่อนาคตที่ปลอดภัยยิ่งขึ้น",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "VOV5.VN",
+   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRFRMQXFjZkszek1ZZ1paeG00UVc2bVBrRHc0eXo1T2VjUWstVEhfY0l0YjktbUpsQ3hvWWVXQnNmMS15RFE3WjROdUJWQTI1Y09CVS0tUnRNRDBGeXczeUJOdmN0cnk2bHpnUEQ3TGppVXVYVWkzQW5yc1RYMUpkT1JnZ2g3bkFXclhORTg2NGt1TWd0Ung4LWtIakgyb1phcXJ1Q3BFY2tuckI2MERtc2ZveURnVmQ4UUtjcVFB?oc=5",
+   "time": "2026-12-27T13:09:00Z",
+   "location": null,
+   "id": "3a00daf6387fe778"
+  },
+  {
    "title": "แผ่นดินไหว ขนาด 2.9 ประเทศเมียนมา (Myanmar)",
    "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.แม่สาย จ.เชียงราย ประมาณ 96 กม.",
    "category": "official",
@@ -303,6 +634,34 @@
      13.955
     ]
    }
+  },
+  {
+   "title": "พายุหิมะถล่มซัปโปโร! รถไฟ-เที่ยวบินหยุดชะงัก | Workpoint News Daily | 27 ธ.ค. 69",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Workpoint TV",
+   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WVlB5YklCWjhZZE13YWVTc0VtNll5RE1UZXNuRXkyUjJZQVJSc3hMQUt3Z2Rmc3RLTnFfYlp3ZVFWTlduMXpTOFRYdjdPMlRqWWd2V0FnNA?oc=5",
+   "time": "2026-12-27T12:00:04Z",
+   "location": null,
+   "id": "49ac1b8b9fb10851"
+  },
+  {
+   "title": "ครบรอบ 22 ปี สึนามิถล่มชายฝั่งอันดามัน ย้อนเหตุการณ์ช็อกที่ยังอยู่ในใจ | มุมข่าว",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53bktVWlBnT2k3dzlCUnc2MVFyWjNweEEzcVhDd0xaRV9BNlNXZmpZMjZpY0dIbnl3Y0gwZDZGb2ZuaXFEWUhWU3N3TTVnLVpURGptdDBR?oc=5",
+   "time": "2026-12-27T11:33:29Z",
+   "location": null,
+   "id": "4f6881f15b9ebb5c"
   },
   {
    "title": "แผ่นดินไหว ขนาด 1.8 ประเทศลาว (Laos)",
@@ -424,7 +783,7 @@
    "title": "ปี 2026: ภัยพิบัติทางธรรมชาติเพิ่มมากขึ้น และขาดฉันทามติในระดับนานาชาติ",
    "summary": "",
    "category": "news",
-   "hazard_type": "drought",
+   "hazard_type": "heat",
    "severity": "medium",
    "urgent": false,
    "official": false,
@@ -831,31 +1190,6 @@
    "id": "d1491064c0be0191"
   },
   {
-   "title": "ค่าฝุ่นกทม.ไม่สูงเกินมาตรฐานทุกพื้นที่ ภาพรวมคุณภาพอากาศดี",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "เดลินิวส์",
-   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2OE5iREhDRElVRzdqQm96cm1fN3ZqWk8yUHFiM0M1U3Y5QUUxRW04MlZpdjN0TzdaMFBnbW5mZHBhYjFtblR0WXF3aURJZ1VJM3JB?oc=5",
-   "time": "2026-12-27T02:00:00Z",
-   "location": null,
-   "id": "67c22fbbeb15c921",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
-  },
-  {
    "title": "เช้านี้คุณภาพอากาศ กทม. อยู่ในเกณฑ์ดี ค่าฝุ่น PM 2.5 ไม่เกินค่ามาตรฐาน",
    "summary": "",
    "category": "news",
@@ -921,6 +1255,31 @@
    "id": "9c211ee6fd693085"
   },
   {
+   "title": "กทม. ยกระดับคุม PM2.5 ใช้ Super Station วิเคราะห์ต้นทาง-สแกน 200 โรงงาน-WFH",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Head Topics",
+   "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IWFBxUENaTVlTdU1XSVpHT05qTmdhTDBKOVVYbzQxcm9UMVhnVEY3YXJFQ1Q3UXE3WjN5MVdSRWxtU3Fad09pN2xmMHZYV1k1Y2RRS1NGcldEckRfMWJBcEU1cUo3QmFtMWpTaA?oc=5",
+   "time": "2026-12-27T00:34:00Z",
+   "location": null,
+   "id": "d173804f849f7a3a",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
    "title": "น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิท คลองด่าน สมุทรปราการ รถติดหนัก | Khaosod",
    "summary": "",
    "category": "flooding",
@@ -959,6 +1318,20 @@
     "precision": "epicentre"
    },
    "id": "bb77fae6a43d9516"
+  },
+  {
+   "title": "หญิงหน่อย รำลึก 22 ปีสึนามิ เล่าภารกิจบีบหัวใจ เป็นความสูญเสียยิ่งใหญ่ พร้อมคารวะจิตอาสาทุกคน",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "แนวหน้า",
+   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPTks5QVZadXh1a2RuWmZPWTB4RVRMdlQtU3dIVldWU3lUekY1RE1mdEw1ZzR0aW50cmVVU0hhSTE4THJJekFPUjVVMWlxQUpORzRnTEU3MA?oc=5",
+   "time": "2026-12-26T15:01:21Z",
+   "location": null,
+   "id": "b2b52927599930b5"
   },
   {
    "title": "“แด๊กซ์ Rock Rider” เผยเคยโอน 1.5 แสน ช่วยน้ำท่วมเชียงรายผ่านมูลนิธิ “กัน จอมพลัง” แซวเจ็บ “อย่าบอกนะว่าผมก็ถือหุ้นตู้คีบตุ๊กตา | มาดามเม้าท์",
@@ -1008,11 +1381,11 @@
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "TrueID",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05YVo3STNxRldHWndrQWxnWlEzRmdCb2NMT0pBUzM4S0lOYnlNMmphNHZYU3VLdjg5clFyaWtuT1hPcVV2T2tsbWdxU2lBN1lnZFZPa0lB?oc=5",
-   "time": "2026-12-26T12:53:00Z",
+   "source": "TNN Thailand",
+   "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84MW4zMHhET3duM3EwRjlwY3hXU0NTYXIyVFdMYmJEdHNSTDdfOHlybDhNaTdSanFyVktzYWJMVWloTXdVQnlndlhxS0xPOVFhMHlFeERYLW1QV0ZH?oc=5",
+   "time": "2026-12-26T12:53:17Z",
    "location": null,
-   "id": "35cded6b1cd854ee"
+   "id": "7b37b991e83301a4"
   },
   {
    "title": "รำลึก 22 ปี สึนามิ 'อ.ธรณ์' เล่าความสูญเสียครั้งประวัติศาสตร์ และภาพที่ไม่มีวันลืม",
@@ -1049,18 +1422,32 @@
    "id": "c4ef727b878e95be"
   },
   {
-   "title": "อินเดีย: หิมถล่มและดินถล่มคร่าชีวิต 7 ราย",
+   "title": "เทศบาลเมืองป่าตองจัดพิธีรำลึกสึนามิ ครบรอบ 22 ปี ไว้อาลัยผู้สูญเสีย",
    "summary": "",
    "category": "news",
-   "hazard_type": "landslide",
+   "hazard_type": "tsunami",
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVVfcVlkejFiUG1vTXp6ZkYtbm9GTVMwem56TW9rV3JmUWQ2d1ZBVk1OMV9OTEZPVWpXWGtnTy12WHFaSFBZZ3h0R2dDYWFPdGVzODhtRVpWQlNUblU1NkhkOVByVERURlJDdmlCOFVoQ2JxNU1GOU5XUHRacnp5YQ?oc=5",
-   "time": "2026-12-26T11:33:05Z",
+   "source": "อมรินทร์ทีวี ช่อง 34",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90Wi1oYVNhOHBuUUo2VDkxZlFVR1ZCSHUxLVh4N1poTjJXa3hYUERTVzM0eEFKVUdSZWI5VkNZVFpXRFF1eVVJQVplSGhPSmxpSm1TekNR?oc=5",
+   "time": "2026-12-26T11:44:00Z",
    "location": null,
-   "id": "9149d23faf087154"
+   "id": "41d827a5bab74793"
+  },
+  {
+   "title": "22 ปีแห่งความทรงจำ! รำลึก“สึนามิอันดามัน” 26 ธ.ค. 2547",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Workpoint TV",
+   "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwN0c3WDRiTjVaY045S0JpZEFSNC1jUnA4YTFUanVzOTFtcE9TRDV6R3BJdmNwSEMwRXRQcVhMd2VfNGVRdUZGc0RDaUc5R1VwTzZ3dGZuRGhXSDBtTmxDMF9EZw?oc=5",
+   "time": "2026-12-26T11:35:34Z",
+   "location": null,
+   "id": "bf9b1c06d5d3a711"
   },
   {
    "title": "เอกวาดอร์วิกฤต! น้ำมันรั่วปนเปื้อนแม่น้ำ ฝนถล่มดินถล่มดับ",
@@ -1075,6 +1462,31 @@
    "time": "2026-12-26T11:19:19Z",
    "location": null,
    "id": "c53911d9eb946525"
+  },
+  {
+   "title": "ภูเก็ตรำลึก 22 ปีสึนามิหาดป่าตอง ย้ำไม่ลืมความสูญเสีย พร้อมรับมือภัยพิบัติ",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "tsunami",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Matichon Online",
+   "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnU2twTzBhaXFEZWsyeTFJMkdjNUY4Um03dFVIeUZaZmlaTjZubnM4TU5ib21rQzRsWWViNHN3ZmNKMzgwYy1CNkdWaXB2LUV1aXNBNHpBY2E2YUpMdDFzbVJCWQ?oc=5",
+   "time": "2026-12-26T11:11:14Z",
+   "location": null,
+   "id": "6fd9d04fa3eacef7",
+   "area": {
+    "code": "TH83",
+    "level": "province",
+    "name": "จ.ภูเก็ต",
+    "bbox": [
+     98.262,
+     7.767,
+     98.441,
+     8.199
+    ]
+   }
   },
   {
    "title": "“แด๊กซ์” โพสต์แซวแรง! เคยโอน 1.5 แสนช่วยน้ำท่วมเชียงราย ลั่นอย่าบอกนะถือหุ้นตู้คีบตุ๊กตา",
@@ -1101,385 +1513,6 @@
    },
    "incident_id": "fr_news_e40a15fc4697722d3e30",
    "id": "e40a15fc4697722d"
-  },
-  {
-   "title": "ถนนพระราม 2 น้ำทะเลหนุนสูง พบน้ำท่วมขังไหล่ทาง รถเล็กยังสัญจรได้ตามปกติ",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "Thairath.co.th",
-   "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WemoxOVdjU3psRzFmWDVwelJZdUp3ejh5dU42NkVObXluNGhFcHNSR3VRdUd0cUJPZjBpMVR2SERNYnNGc0hvaU1iTGR0Y0RqMjZrWEtWQkJ2WHprUzRxYVlHMA?oc=5",
-   "time": "2026-12-26T09:45:00Z",
-   "location": {
-    "name": "ถนนพระราม 2",
-    "lat": 13.66,
-    "lng": 100.45,
-    "precision": "road"
-   },
-   "incident_id": "fr_news_fbdbecd63ae91d5e63f2",
-   "id": "fbdbecd63ae91d5e"
-  },
-  {
-   "title": "รำลึก 22 ปี สึนามิ สู่การพัฒนาระบบเฝ้าระวังแผ่นดินไหว",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "tsunami",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "The Active",
-   "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XNE56bmJrczhLZ1Nycms0eHI5RHdTby0yVFU5aXo5SkcxVUY2X1RUcm5yVHBRV3VnTTlQLUtlVUQzOXducTlpNjJ5dUd2S1hyblRabHNzUlg1SW0tZkZUbERBdEw?oc=5",
-   "time": "2026-12-26T09:32:19Z",
-   "location": null,
-   "id": "aa09a66099056a74"
-  },
-  {
-   "title": "เอลนีโญถล่มเอกวาดอร์! ดินสไลด์ดับ 17 ศพ น้ำท่วมหนักตัดขาดเมือง เร่งเปิดศูนย์พักพิง",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Workpoint TV",
-   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ONGpva1ZkVkxmX0VFSVVYR0k1NzJiNlpJZC01UWp0cTVxMFFtOGlTSE82cjkyTXZPZ0cweWp4Q3FvdmMxY2lJdjk3N0taWU9hNS13RWdCVQ?oc=5",
-   "time": "2026-12-26T09:13:44Z",
-   "location": null,
-   "id": "800128fa7d304039"
-  },
-  {
-   "title": "ธ.ก.ส.ปล่อยกู้เกษตรกรเยียวยาน้ำท่วมสูงสุด 5 แสนบาท พักหนี้สูงสุด 12 เดือน",
-   "summary": "ธ.ก.ส. เดินหน้าช่วยเหลือเกษตรกรลูกค้าผู้ประสบอุทกภัย ผ่านสินเชื่อเพื่อเยียวยา ดอกเบี้ย 0% สำหรับ 6 เดือนแรก และโครงการพักชำระหนี้สูงสุดไม่เกิน 12 เดือน นายฉัตรชัย ศิริไล ผู้จัดการธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.) เปิดเผยว่า จากสถานการณ์อุทกภัยฉับพลันในหลายพื้นที่ ซึ่งส่งผลกระทบต่อการดำเนินชีวิต การประกอบอาชีพ ที่อยู่อาศัย และทรัพย์สินของประชาชน ธ.ก.ส. จึงดำเนินการ 2 โครงการช่วยเหลือตาม",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "ข่าวสด",
-   "source_url": "https://www.khaosod.co.th/economics/news_10514416",
-   "time": "2026-12-26T08:43:39Z",
-   "location": null,
-   "area": {
-    "code": "TH23",
-    "level": "province",
-    "name": "จ.ตราด",
-    "bbox": [
-     102.252,
-     11.563,
-     102.905,
-     12.752
-    ]
-   },
-   "incident_id": "fr_rss_1972af883b21a3a1df6d",
-   "id": "1972af883b21a3a1"
-  },
-  {
-   "title": "โพสต์ทั้งหมด | แฟนๆคอมเมนต์สนั่น! แด๊กซ์ โพสต์แซวตัวเอง หลังโอน 1.5 แสนช่วยน้ำท่วมเชียงราย กับ กัน จอมพลัง",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWswODhkLVhYM2Q0aWk1TE1KaGRXZWw1Tm05bndOTUZxbGVtQUdwNm16VXpzU0stdWVqRDg5VlI3TGFxNHcxRWo5aUFfWXBMdjVwc3VjYkZkX05DSGN1cHVRZ1g?oc=5",
-   "time": "2026-12-26T08:43:25Z",
-   "location": null,
-   "area": {
-    "code": "TH57",
-    "level": "province",
-    "name": "จ.เชียงราย",
-    "bbox": [
-     99.259,
-     19,
-     100.578,
-     20.465
-    ]
-   },
-   "incident_id": "fr_news_4ba6c91d3038c8c1d7fd",
-   "id": "4ba6c91d3038c8c1"
-  },
-  {
-   "title": "เตรียมเสื้อหนาว! เตือน 68 จว. - กทม. รับมืออากาศหนาวเย็น ลมแรง อุณหภูมิลดฮวบ 8 องศาฯ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "storm",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "bangkokbiznews",
-   "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjZC0xQ0w2NGZlNXNscmlXNGl2d2xYUXJaRC12c1V5Q2VzLXhIMkV4N2NXSFc5NFN2MXo4d2hpY0xSRHVfcHFOSVhpaElRUUgtQk9DVFkzdU1STGs5S3VxS0V2TmVTdw?oc=5",
-   "time": "2026-12-26T08:38:00Z",
-   "location": null,
-   "id": "caed5feb93d1131e"
-  },
-  {
-   "title": "ดินถล่มเอกวาดอร์ที่เกิดจากฝนตกหนัก คร่าชีวิตผู้คน 17 ราย",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "www.thaifrx.com",
-   "source_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQeHlwR3RCd2lQNnBIUngxNnpVaV9lVWRGd1lsZmp3NTVwdFVndjFFNmxfRVR6LWNaSjgxS2NVQlg5QmpBaXlWR1FLVjFHV2g2OEdKMEJadnBnd2gtNXpTZHJzdndFZ0ZCeGZvLXJQYlUwS21CQzRtY1pCQlN4eGI0RGRYTnpzZ2RYN1VMRmhnM0p4QUxsSHpGcG8yWTZGOWN6aXFUTUszM19yRGpmbEJlM1J1ZnpQVngyMlJWUXR5VUZXb1JMN1EwaDY0cUJNdkczNEkyejNzb0IxTnlSRzJzRWVLMUZKWk50T3ZNNlZ1ZmE4SHpYWTJvTFhpU3RxYl96UWFSUUlLamlqbkhUVWRWM0stTWljaG5GT3BCX0VSdVh2ZTZaMy14ODFvZERGUW1uSzRuTnh3ZXZVMTQ2aWlzUXhjaDJGUQ?oc=5",
-   "time": "2026-12-26T07:44:31Z",
-   "location": null,
-   "id": "62d9f12ae90a250b"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 1.7 ประเทศลาว (Laos)",
-   "summary": "ทางทิศตะวันตกเฉียงเหนือของ บ้านน้ำช้าง ต.ขุนน่าน อ.เฉลิมพระเกียรติ จ.น่าน ประมาณ 10 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17621",
-   "time": "2026-12-26T07:34:32Z",
-   "magnitude": 1.7,
-   "location": {
-    "name": "ประเทศลาว (Laos)",
-    "lat": 19.625,
-    "lng": 101.155,
-    "precision": "epicentre"
-   },
-   "id": "9ba4f162a7046741"
-  },
-  {
-   "title": "บทเรียนปี 2026 วงการประกันภัยไทย: ปีแห่ง ‘พายุความเสี่ยงรอบด้าน’ และจุดเปลี่ยนที่ต้องปรับตัวสู่ปี 2027",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "storm",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Head Topics",
-   "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IV3VsLUh2X0dWdnBZcnpYbEJzeHR0UEJva09EZ2wyNUxackUxclVVREx5aTlkUno2RjZSTkstMFVmcmVVdmdRVUlIR0o0Z2NLN3E1U0QtX2FfOU5hbXhSa25iOGpsdkNtVFVwTkVR?oc=5",
-   "time": "2026-12-26T07:22:00Z",
-   "location": null,
-   "id": "e141ba0dcb2a7995"
-  },
-  {
-   "title": "สัญญาณเตือนจากทะเล! ฝนไม่ตกแต่น้ำท่วมชลบุรี–สมุทรปราการ ถึงเวลาประเทศไทยวางแผนย้ายเมือง! เมื่อวันที่ 25 ธันวาคม 2569 เกิดปรากฏการณ์น้ำทะเลหนุนสูงในพื้นที่ชายฝั่งอ่าวไทย ทั้งจังหวัดชลบุรีและสมุทรปราการ",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "storm",
-   "severity": "high",
-   "urgent": false,
-   "official": false,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxPQlVxVmVraW9OWlc0Zk9zd0k5OVlhNHNuLXNwWGNqY0N0ZC1sRml1aGdkU2lJaXgzVC1FT05Mc0c2cXdUWk9kZzh6Wjg4UW5qNnpXSDVGWndTNjhsZ1Q0WHVXYlpNWU5WR1hudU5fWTl0RnlZRzNSUVhUVHFQeUtVejFlTEZ3cTg5MUw5U04zdGxOQndnR2hFNWlVNTBncjgwck0zYjRBTkRibmhXMVBiVk9JQURIWEVjYV9kZVFDVU5rdm1FWjhST3FORFlISENVazZpRDM4cHdHSTNIOHZzS1A5TUhQb0FuZHlPNVFRYmFQaC15bWZkVnVLTHFKSjNrWmQ4ck5mbWxjdXM0bjlkQ1V5WkVmN1NFaGxQSkdvYjFsQ1JaUVNHRHFJcVV6ZGNUNkNMbi1HOS1MY1hHYXhRaGdCWVA0Vjg5OExyaHFReEx0cThWQ1NhRTVGNTc4aW9YcUtCQmVRN3ppSkJWbnlNWVp2SThaSHVRdTZpbXdGTEZvWUlYNUozYjdEMGZ2dGhWelpQMlg5Qk1ZMTE2dU9meElteXFvbENZUmYtcm5MMldLQnNVRzNXSl92REhxcjdjbVpEVzVNZXIxaV9FYlQ4REh3U25ZYlV4VUJ5OGNjNmU5SE40dGx3ajhBR1ZJeVY5LUlCRXV4dXNlcFJ6a1IxNnFnZGY1R21qRk1aTDVqVHNZclk0dENyamprQllqbEN1RGI4cGh0eXJNUnhEaG9NS1NSeVhKWVZNTmRjbzdZcFJRRWhadENWUk5mYW95UjgxbzA2dHlueHlkYjdPRnBQeDFyUkI0OFFWX0pwQjlyYV92b2JvZmlCaTRGWkdmUFN4N3RRSFY1TGk2ZDFzQkJldXNRcmNDcFMtSjM2cFBwRk1jcHRvV25tYjBOQl9ocm84MDl1NzNBdklHOWZwTVNGMzlqckY0cHNhYnU1T2pnYWRvckdWN2xsYnRjS3BRQ0dEbno2b0FWWTZxTS0xWGRUYk4wbVJnYjljdnM5OW9LUU84bWtMYUxITmkzZzR2bWdJV2pHOWRyOVVRem9FdkdpWFU3R015RjJleUxBd3diRWc2RWhBeDdjVTdQZGZPTWNuMnpMbk1OaHVULTlEb0ZJTGV1VUZxOEpCVUp5cDRidFdiZmt0Z1B1X2E5VFFLemFBMkJySzhIY000THdTMktpV2duajZSWDBZSDZ6OE9HamtNOTdJMHZBWE5SNm02d0MyQlcxdGE3anZzN2dwMThXOW0ydGVXSjNZQ0lNMktoU2xDRm5zUGg3T2MyMnhURHZ5MFhjbFJzUlVya0t5Q2dzQjVYVDh6VjBaV0c1c21VSjMxWURUcFJ0TFE0QXdVQXdsRWVyX2lDOUdONzVRUkF1LUYzM2Y?oc=5",
-   "time": "2026-12-26T07:00:09Z",
-   "location": {
-    "name": "สะพานชลมารควิถี",
-    "lat": 13.3538932,
-    "lng": 100.9679681,
-    "precision": "place"
-   },
-   "incident_id": "fr_news_65f893bb56bf7f131a84",
-   "id": "65f893bb56bf7f13"
-  },
-  {
-   "title": "แด๊กซ์ ROCK RIDER เคยโอน 1.5 แสน ช่วยน้ำท่วมเชียงราย ลั่นอย่าบอกว่าได้ถือหุ้นตู้คีบตุ๊กตา",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "Thairath.co.th",
-   "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5udWdUNXJObG5UcDlMM0h2RVJBR2FxWWNDR2FER3RSTUVQWS04c2lfY1JzNWN2dFgwc1Zfd29OSG1pVVpBeGw2MlA0bGhMTnVqc2UwelVfRUV3UTNzTEE?oc=5",
-   "time": "2026-12-26T05:59:44Z",
-   "location": null,
-   "area": {
-    "code": "TH57",
-    "level": "province",
-    "name": "จ.เชียงราย",
-    "bbox": [
-     99.259,
-     19,
-     100.578,
-     20.465
-    ]
-   },
-   "incident_id": "fr_news_52d733e8b24d7cc6265e",
-   "id": "52d733e8b24d7cc6"
-  },
-  {
-   "title": "นายก อบจ.สุพรรณบุรี เร่งแก้ปัญหาภัยแล้งและผักตบชวาขวางทางน้ำ หลังเกษตรกรร้องเรียนสูบน้ำเข้าคลองไม่ได้",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "สยามรัฐ",
-   "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15QXk1V0IxQ0NfcGR3SlpRdWpTRXFFa0xIZFN6ZFB0VGxJYk5yY0VZU2NDUU4xdjd2cmJhNjVDNzFMN3lscDhOS3h1Vi1SaU0?oc=5",
-   "time": "2026-12-26T05:57:26Z",
-   "location": null,
-   "id": "31687dbdc8788d10",
-   "area": {
-    "code": "TH72",
-    "level": "province",
-    "name": "จ.สุพรรณบุรี",
-    "bbox": [
-     99.276,
-     14.064,
-     100.28,
-     15.08
-    ]
-   }
-  },
-  {
-   "title": "ปี 2027 ภัยแล้งส่อรุนแรง กชน.เร่งสำรองน้ำทั่วประเทศเตรียม 8 มาตรการรับมือ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "TNN Thailand",
-   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxUjlmMjNycFZ1Y1BiaHZSRmVDYXdMU2lYTlBLcEV5RnN0dVBxZllGUjhNUDBCa0REV3FKcXlfREFSTmtZZEpFanVWTkRwRmZPSXRj?oc=5",
-   "time": "2026-12-26T05:30:00Z",
-   "location": null,
-   "id": "0fdb20253e79d3ae"
-  },
-  {
-   "title": "อเมริกาใต้อ่วม เจอน้ำท่วมหนัก “เอลนีโญ” จ่อซ้ำเติม ยาวถึงปี 2027",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "flood",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "TrueID",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GcGZ2SF9fTmFueGU4akVmZ1dORG5oajV5VWl0bmVCTURFVFRmQ05MTFEzZEMtUElUZ2toZmFjQkRkeUxxLXVHWldmN2NnOWhUQUhKc25R?oc=5",
-   "time": "2026-12-26T05:00:00Z",
-   "location": null,
-   "id": "c4259fd2ccbd5c18"
-  },
-  {
-   "title": "26 ธันวาคม พ.ศ. 2569 ครบรอบ 22 ปี สึนามิประเทศไทย เหตุการณ์ที่คนไทยไม่เคยลืม",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "tsunami",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "www.topnews.co.th",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4R05kaWdjQVlHdWJhQWRxUGlfcEpwd1FKNWZQcEVGWmZpUUdUVGFzTk5EaExNSGRvQ3BPVlIyaHk1OTJnUlpkdlZHVzBOLXlmV3BHMlR3?oc=5",
-   "time": "2026-12-26T03:54:29Z",
-   "location": null,
-   "id": "36f1b52b806849b6"
-  },
-  {
-   "title": "เหตุดินถล่มที่เกิดจากฝนตกหนักในเอกวาดอร์ คร่าชีวิตผู้คนไปแล้วอย่างน้อย 17 ราย",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "landslide",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnNZcjNBektVeUxJTTFmUGcyRVFDS0RvSDZmaW84V0FfbG1jeDVSLXhNNEtRdWlXbHI2am8zTDlRZjRvaHY1SDR1QVpSQzVFc1RSUFNZdXE1Y040OWNVRHk5TWdocklOMUE5Y3RGY29UMDRTOC1yU3V5T0lqbGc4REFJOFdKN3BDZnNuMmxidmF5R052RXc?oc=5",
-   "time": "2026-12-26T03:30:52Z",
-   "location": null,
-   "id": "891a147c617b5bf4"
-  },
-  {
-   "title": "น้ำทะเลหนุนสูง! เทศบาลเมืองชลบุรี แนะเลี่ยงเส้นทางท่วมขัง",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "flood",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "แนวหน้า",
-   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16Z2Z3cXVhZzdadXR5eHpMemg1RVBWYVNRTmdpMFhOMjF0cVM5bHdKMk5SZ2lDQ3lRUW5VR29vc1Q1RE12RVBaUWRXRGZBbW5aNDB0eTJ6dw?oc=5",
-   "time": "2026-12-26T03:00:19Z",
-   "location": null,
-   "area": {
-    "code": "TH20",
-    "level": "province",
-    "name": "จ.ชลบุรี",
-    "bbox": [
-     100.775,
-     12.598,
-     101.717,
-     13.589
-    ]
-   },
-   "incident_id": "fr_news_21b6b61dd50cfc68b68c",
-   "id": "21b6b61dd50cfc68"
-  },
-  {
-   "title": "“อนุทิน” ย้ำยกระดับระบบเตือนภัย ลดความสูญเสียจากภัยพิบัติ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "other",
-   "severity": "high",
-   "urgent": false,
-   "official": true,
-   "source": "ททบ. 5",
-   "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZjZ3aG43Tm1xcVAtWnBTelBZMW1OTkwwMGdEdHcwbWtZU19xMXRYNFk4ZU4yLTktN29rZllHU2hKd0l5VWtweVJ0MV8zMThPZUlERjJ2QlFUSGRFLWY0U1o0ZnZKSTVFQ0U1NmVDZ2Exb3hjZFpvRTBzNXRaZGo5Y0Y5a1Y?oc=5",
-   "time": "2026-12-26T02:59:00Z",
-   "location": null,
-   "id": "ea4245798700a4cf"
-  },
-  {
-   "title": "โพสต์ทั้งหมด | เช้านี้ (26 ธ.ค.69) ฝุ่นละออง PM2.5 กทม. ค่าเกินมาตรฐาน 5 พื้นที่",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95SDUyTFRiTjBvYnRtbXZabzJsSUFQT0M5akhJUjhDeURzM3ZPSDdWUVNaQmhEOWlpTWFpQWhZbkc2cWdPRWpDOWJVLWNDV1JrTjZtS3lOTmNqYU93TUpCaGI4TkU?oc=5",
-   "time": "2026-12-26T02:20:23Z",
-   "location": null,
-   "id": "203dfb3526298604",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
-  },
-  {
-   "title": "กทม. เช้านี้ ฝุ่น PM 2.5 แนวโน้มลดลง หนองแขม-ปทุมวัน-บางพลัด นำโด่ง",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "แนวหน้า",
-   "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZOFZIcmJLVFpXRUlEX3hmTG4yZ1JfZmc0eFEydnpxZ2hzYjNDYmxsSzFWaDlFX25WVklrT3pfQXhKT0lDR1duV2tBQnI?oc=5",
-   "time": "2026-12-26T02:10:15Z",
-   "location": null,
-   "id": "babe8a49ea8aeba7",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
   }
  ]
 }
