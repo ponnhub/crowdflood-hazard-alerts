@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2026-12-29T18:41:50Z",
+ "updated_at": "2026-12-29T23:55:57Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -22,9 +22,9 @@
   "landslide": 12,
   "earthquake": 13,
   "wildfire": 3,
-  "drought": 8,
-  "pm25": 11,
-  "heat": 2,
+  "drought": 1,
+  "pm25": 12,
+  "heat": 1,
   "tsunami": 0,
   "other": 0
  },
@@ -72,20 +72,6 @@
    "id": "0fa28695f9d9f108"
   },
   {
-   "title": "“รมช.เจเศรษฐ์” สั่ง ปภ. เตรียมพร้อมรับมืออากาศหนาว 28-29 ธ.ค. นี้ ยอดดอยต่ำสุด 2 องศาฯ เตือนอ่าวไทยคลื่นสูง 2-4 เมตร - พรรคภูมิใจไทย : พูดแล้วทำ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "storm",
-   "severity": "high",
-   "urgent": true,
-   "official": true,
-   "source": "ภูมิใจ ไทย",
-   "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tZDZDNzZCUUppd19wZFBkN1lhSU9NbFNhRXhhZW9vdnhvZ2Z4bHh4bGxBeDBJSDlXX1hmYk9GZjlFcmt0SUJXVzBvOA?oc=5",
-   "time": "2026-12-28T07:28:00Z",
-   "location": null,
-   "id": "4e1bfdbb65a9b055"
-  },
-  {
    "title": "“กรมอุตุฯ” ประกาศฉบับที่ 9 ไทยตอนบนอากาศหนาว ใต้ฝนตกหนัก 28-29 ธ.ค. ระวังลมแรง คลื่นสูงกว่า 4 เมตร เรือเล็กควรงดออกจากฝั่ง",
    "summary": "",
    "category": "news",
@@ -98,6 +84,51 @@
    "time": "2026-12-28T01:45:00Z",
    "location": null,
    "id": "dfb812328d0f9937"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 1.7 ประเทศเมียนมา (Myanmar)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.ปางมะผ้า จ.แม่ฮ่องสอน ประมาณ 53 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17638",
+   "time": "2026-12-29T21:32:50Z",
+   "magnitude": 1.7,
+   "location": {
+    "name": "ประเทศเมียนมา (Myanmar)",
+    "lat": 19.961,
+    "lng": 98.047,
+    "precision": "epicentre"
+   },
+   "id": "b6fb29b0ea0d901d"
+  },
+  {
+   "title": "ขอนแก่นพบฝุ่น PM2.5 เกินมาตรฐาน 29 ธ.ค. เตือนอีสานเฝ้าระวังถึง 5 ม.ค. 2570",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "ขอนแก่นลิงก์ Khon Kaen Link",
+   "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CUjBIUEFNYXI2NmRuU0hDQXIta3hKTkZ4ODB3clhOMnpueXR4Y1lmMkJxWW9pVGRRcmV3MkZOc2ZWX0lZZnFIaXFzdXh3Y0FkdW9kMQ?oc=5",
+   "time": "2026-12-29T19:59:31Z",
+   "location": null,
+   "id": "67b1cb379cb7074a",
+   "area": {
+    "code": "TH40",
+    "level": "province",
+    "name": "จ.ขอนแก่น",
+    "bbox": [
+     101.751,
+     15.634,
+     103.184,
+     17.073
+    ]
+   }
   },
   {
    "title": "แผ่นดินไหว ขนาด 3.3 ประเทศเมียนมา (Myanmar)",
@@ -146,20 +177,6 @@
    "id": "c8562d0c3009bd01"
   },
   {
-   "title": "ดานัง: เพื่อรับมือกับสถานการณ์ภัยแล้งในปี 2027 อ่างเก็บน้ำพลังงานน้ำจะสำรองน้ำไว้ใช้ได้นานสามเดือน",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkI0emRlVE9rWEFNWjA2dDl3UEUyc1hzTlVGYUdZY3JCdGN3eURvNzQ5dHJRTkNkVHg4VlJrRlJUNXN2dGJ2MnhrZDVHUlYxcTdDVTZxS2RhTlJHLVdhdG9vS2lIQ1QxdE1EQl80RHhzb21CRXlDdHFjbFhKbXdkRVV3MmVMN1ZLbW12U09uby1xdmxTOXpBSnIxV3hhTHp2aDRWQUFIWS15RWZFaW1temNXaUc?oc=5",
-   "time": "2026-12-29T13:38:46Z",
-   "location": null,
-   "id": "516cfb65cd2758ca"
-  },
-  {
    "title": "แผ่นดินไหว ขนาด 1.4 ต.ประตูป่า อ.เมืองลำพูน จ.ลำพูน (Tambon Pratu Pa, Amphoe MueangLamphun, Lamphun)",
    "summary": "",
    "category": "official",
@@ -192,6 +209,20 @@
    "time": "2026-12-29T12:19:00Z",
    "location": null,
    "id": "71f5bed012b0af11"
+  },
+  {
+   "title": "'จุลพันธ์' กำชับ สนร.ญี่ปุ่น ติดตามแผ่นดินไหวคุมาโมโตะ ยืนยันแรงงานไทยยังปลอดภัย",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "LINE TODAY",
+   "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvbDV1VkdBcEhtY3BPakVrYWd6dmNkNnRPYnFSbjFZX2JVa1dNMjI2VElUSUlNejJHX2RCcnVMUDFrVmF0TFlVZzViUVY4V2E4YkNWX2F3RWhNNll1SFpiclAzWDU?oc=5",
+   "time": "2026-12-29T11:49:09Z",
+   "location": null,
+   "id": "062058581872b6b0"
   },
   {
    "title": "แผ่นดินไหว ขนาด 3.2 มณฑลยูนนาน, ประเทศจีน (Yunnan, China)",
@@ -232,20 +263,6 @@
     "precision": "epicentre"
    },
    "id": "8dfdb03dfefd929c"
-  },
-  {
-   "title": "จากประสบการณ์การเลี้ยงกุ้งของชาวบ้านในท้องถิ่น สู่แนวทางแก้ไขปัญหาภัยแล้งและปัญหาดินเค็ม",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Vietnam.vn",
-   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTVJ3Z05KMHE4aFVZWjl1Qk1GX3BkYmVCNzhrVUhJUGpSSWwzWnFzMnNRRTduenNaQjZ6ZEJzNWYzQmxzVEJnMXRpUU1rNEY1dk93OGEyRFFZRmczUG54Uld0SDRNQzNxQURTWDA4TjBKWkdmVHBRSWprVnlTeUZyU01YS3lLREhSeWFPRG93ZXJZb2lzQi1yWQ?oc=5",
-   "time": "2026-12-29T09:55:01Z",
-   "location": null,
-   "id": "9dbbc44b7357dd95"
   },
   {
    "title": "ครม. ไฟเขียว 6,528 ล้านบาท ป้องกันน้ำท่วม-ดินถล่ม 17 จังหวัดภาคเหนือ",
@@ -330,20 +347,6 @@
    "time": "2026-12-29T07:01:15Z",
    "location": null,
    "id": "6b966ac1e742b7be"
-  },
-  {
-   "title": "สำนักข่าวไอเอ็นเอ็น : innnews. . หนาวไม่สุด ร้อนรอแล้ว! เอลนีโญแรง เสี่ยงเจออะไรบ้าง? : 31-12-69 | คลิปเด็ด\n\n#เอลนีโญ  #ฤดูหนาว  #อากาศร้อน  #ภัยแล้ง   #กรมอุตุนิยมวิทยา  #พยากรณ์อากาศ  #สภาพอากาศ   #INNNews",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "high",
-   "urgent": false,
-   "official": true,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMikgdBVV95cUxNaWxkNWJhYnR6Q055YV9TbkpINmxXcERNbzUyNnp1U3hNaDhXS1dTUk5KS2NGRWZsTlBfalR0NVlxQ2o4ZDlWanhpaGVzbF9aNE1ibFBYekxwZXJIOHRBSDdCenpTWHJGNFpoU2ZKWlZGVUZ2Nm5XNExhRWtVTWZybDZpZmNBWWxtZjZCay16TGdzUEw0RGh4YmhtUUJfN2N0cUt6OE1hZVBvWmpmVWZ0MldIXzh6ejNCZ282dDl0VzYwZk1yU3NnZW5pX3lCcTVjbXdUXzM1WnpuZS1uU0NSUUdRZlhiMFNiZWpBN0xCZF94eDZJTHFETHd4X0RZWW5EUjY4amVRMkd2aUlrbXAyTzA2S3NvdTU4b3R4NFRpcERodXVYek9Cdy1QTVZrT0xzQ3laRk1ZaVRkOFFwVnpJZHFhdy03RWo4S191djVya0piTHZJbFRPOThlWEFaS3VBYkI3bWFOUFFkNmVHU1pQazlmaEg5U3JFR3VxQ21RNElWaURYeF9FWWpsX2E2Rm41V0o1b1M0Q0dNemZ4d245c0YxQnVnc2ZxaXoyanVwdENiT3A0MFhkUFZ0LTdDWExPczMteXBEVFppN19zRXhrUHkwWTV0Vlh4TjBmclhwN014SFZPcUhYdF9NcENRc2VyUERYYXJURE96R2tMZWM4VE1yRkRpbHNXYThEV0tFd2JaYTJwVkktc1pTUTljc1RHNWZtTHlSUUJZclh3YzBlV2g5b3NkYll2cXZfSFByRVdUaVZzM3h5aXhURjF2bjBRbUV2aURtXy1NNFpzaEpMdmc5RXdtc3E3eS1fenJJaER1XzNsWmlJM2lSN1pmcEZaaGxYWjl6dmdzMVlvbDNGZHVTVWlYVllLUFR6em0zS0kxU3ZEdzBaOFczNThBTnJtR2ttWlUtb3JmU01BZDlqRm9WZmpSZlk2bmZCWEZab2MtSDJXc29rNlpfMGp6YzBNR1RvUC1sb29Fcl8zT0xQODA2bkVLMHVGWml5WVExYmUzN2JPV28yem9aNTJRd2NSaEN3WGk0OVJDcXhjLW93RWw0MFFUZ2NxRUlzYWtxV2h6Wmg1anVFTWtfNV94TEQ4U3lxWUp0eU9VOEpHeHNsaGxiMWRZVnMyV1JpU0xGYmVwY1RSblFubGxVbUVRWkNYcTI2bVJ3dU41MmttaERESmFxcEFqbi1TOWFNdVlmVXVKUQ?oc=5",
-   "time": "2026-12-29T07:01:06Z",
-   "location": null,
-   "id": "659a9765a04ed40b"
   },
   {
    "title": "“ก็อดซิลลา เอลนีโญ” จ่อเขย่าโลกปี 2027 ภัยพิบัติอาจถี่และหนักขึ้น",
@@ -456,31 +459,6 @@
    "time": "2026-12-29T04:50:49Z",
    "location": null,
    "id": "8b09b5b944250d2d"
-  },
-  {
-   "title": "ผู้ว่าฯ ร้อยเอ็ด ติดตามแผนบริหารจัดการน้ำลุ่มน้ำชี เตรียมรับมือภัยแล้งปี 2569/70 กำชับสำรองน้ำประปาและจัดสรรน้ำภาคเกษตรให้เพียงพอ",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "NBT CONNEXT",
-   "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlcXJKZ3NmX1FIS1dTZm82a1RvVjhDM0lSNVpVQVo4TExLTUI5YkxtSXNYSlNIMjY5N1VGVEZ6c1Z6ZVllSmZtQkt2amowVzNIVENqU2ExLVZ2OHhGSW5BS1dPdWJwTktqQ3k2TA?oc=5",
-   "time": "2026-12-29T04:09:32Z",
-   "location": null,
-   "id": "ddbf5fb302973aa5",
-   "area": {
-    "code": "TH45",
-    "level": "province",
-    "name": "จ.ร้อยเอ็ด",
-    "bbox": [
-     103.274,
-     15.407,
-     104.348,
-     16.471
-    ]
-   }
   },
   {
    "title": "30 จังหวัดจมฝุ่นพิษ ‘นครปฐม’ อ่วมเตือนสีแดงอันตรายต่อสุขภาพ เมืองกรุง PM2.5 เกินมาตรฐาน 41 พื้นที่",
@@ -610,7 +588,7 @@
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "Thairath.co.th",
+   "source": "thairath.co.th",
    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nZlluVkxSQjJxZEl2WmNrSnZvOUNSZEh1Xy1Qc1ZQYlBTZUlKZ1Y1Sm02dHVMN3k2UVF0di1oeHpFMzRJV3J6NFJkUFR2bVp6dEpjdUtVS1dvd0dPTFE4VlhsYw?oc=5",
    "time": "2026-12-29T00:59:33Z",
    "location": null,
@@ -642,6 +620,31 @@
    "id": "ab40cbb57db29f3c"
   },
   {
+   "title": "กรุงเทพธุรกิจ. . เตรียมรับมือ ‘ฤดูซอมบี’ หน้าหนาวแต่ร้อนจัด-ฝุ่นพิษยาว | กรุงเทพธุรกิจNEWS\n.\nเตรียมรับมือ “ฤดูซอมบี” เมื่อหน้าหนาวปีนี้กลับ ร้อนจัด ผสานสภาวะ “ฝาชีครอบ” จนดันฝุ่น PM2.5 พุ่งสะสมลากยาวถึง 3 เดือนเต็ม!\n.\nAnnouncer | Thananan Yoktham\nEditor | Sasiprapa Ketsuphan\n.\n#ฤดูซอมบี #PM25 #ฝุ่นพิษ #ฝาชีครอบ #เอลนีโญ #หน้าหนาวร้อน #สิ่งแวดล้อม #สุขภาพ #อากาศกรุงเทพ #กรุงเทพธุรกิจNEWS #กรุงเทพธุรกิจSustain  #กรุงเทพธุรกิจClimate",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Facebook",
+   "source_url": "https://news.google.com/rss/articles/CBMi1AdBVV95cUxNRnRYT0lHV3lrSXprSkk4d3MzRmZ0bkJmUkJiRXQ4cFE5cVpHSGc2c2Q0aFNBOERMUW1Hc0RER3VtcXBZSTZwT3E4VVlpaE1HN3NaTkNic1h3ZnM2V2JiLUdvR09xRVF4S1IzX3l6Zno3Vkg3ejhhU3BhTmpKTWYxUnpXaG53TTYyRDVzQW54MlFzT21UT094LVlDck5CS28yMFBHV2toanlZOXlzdWVHMkMyVEE3dHZvMEZ4X2NNV0Q2WVZpUERvaWtYRGxsdzBHb2VWbkFaTlNCSFlLTHZZNEp4V1NyMGlHSHpORnlhdzNoSWUtek5uTmlkTVZrcGd3aFVmQURPdkY5Wld6SUdNNkZpd21iMzhZeWJzemRJMTdLd3RLSURSQTRieTB3bXJmMUVRNEluZ213d2pwZy11dkpscXEzOEdFdFc4ZjJBVFViUVBIeWx1ZEJZUzVQSXFoT3lDcUdXSWdBR3prN0JXRVhfa1NWVlpPOUtiMHNyZmU2RVFDcWIzYzZxVVZWZTBXSGt5Um5CeGpZNllQWDdNeHpjUW5kV3dVVGwzS1JiSXNXNnc2Ti01TjQ4T0R3V2plVG90SVROM2Q5TW1YM016M1VRNUZ0aXE3YUZuRWpfZUtUTjFPd2gzNV9hZjFnT2xGQlFieGN2TXNCLXhCRDAxaXl1WjVVa18xczlKeEU2OWlwWTUtbEVxd2xiSXpYZ0gtTmY2YTJycDByeFh5d1YtQm5POWxEdWlTb2ZFSFdrT01GRjhmZE5GS29iZnhvSURmaTUtM0FmM3Fqak9qaFd5dDQxdHRLWmRkX2ZpWTNQWkFuM2VsSFh2UzA2YUhka2F5ZnpfOUQtNzRNNklUSGZPVVVjMENJZGVJY2o1U2FVdlQySHhjTmF0SDVIcFloVVJlbEpqN3FBOXRhYWNOTUlSSTFBWU5McUpLUVMwakxFaDBRNVdacjZMOGNtUXhrVC1vTlRYc25XeG11ZXkyNDV0U3pVSjRmUTBSZmVjdDNsSWNaTUlpd0wxOWI0VzR0VlE4bWRuRGhSVjNYa2RyOHNrNmJXaEJVSUpGYndMVUE1cC1BWnlYZHR6RE9CbGwxS01zSlJhY0QtOFNCQkotRTNlUjIweElzUXVhc3Z0b1ZlbnNxZnREc0xENmVfQ0ltNUFQaldZTExzYTdXM2wzTHU2c2xUQjFWb0lNTTJFT3dObFZwMEd2YXJScEp3bkFMT01VS3lOOGw0UTRfeTlFVHJ1cnJfMi0xNE5nVXkwU0UzQzh1SVNZajBXSHZlNktSTE5JYW02aw?oc=5",
+   "time": "2026-12-29T00:00:28Z",
+   "location": null,
+   "id": "efb5b6bb9ab16b84",
+   "area": {
+    "code": "TH10",
+    "level": "province",
+    "name": "กรุงเทพมหานคร",
+    "bbox": [
+     100.328,
+     13.493,
+     100.939,
+     13.955
+    ]
+   }
+  },
+  {
    "title": "โพสต์ทั้งหมด | กรมอาเซียน มอบห้องสมุดอาเซียนแห่งที่ 34 ที่พัทลุง ฟื้นฟูหลังน้ำท่วม ยกระดับการเรียนรู้เยาวชน",
    "summary": "",
    "category": "flooding",
@@ -666,26 +669,6 @@
    },
    "incident_id": "fr_news_416520d925ea49c5c973",
    "id": "416520d925ea49c5"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 1.7 ประเทศเมียนมา (Myanmar)",
-   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.ฝาง จ.เชียงใหม่ ประมาณ 78 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17632",
-   "time": "2026-12-28T20:26:04Z",
-   "magnitude": 1.7,
-   "location": {
-    "name": "ประเทศเมียนมา (Myanmar)",
-    "lat": 20.525,
-    "lng": 98.833,
-    "precision": "epicentre"
-   },
-   "id": "bb9443c70757649d"
   },
   {
    "title": "แผ่นดินไหว ขนาด 2.1 ต.เขาพัง อ.บ้านตาขุน จ.สุราษฎร์ธานี (Tambon Khao Phang, Amphoe BanTaKhun, SuratThani)",
@@ -808,34 +791,6 @@
    "id": "947db531d4cc6416"
   },
   {
-   "title": "คริสต์มาสไม่หนาวแล้ว บราซิลฉลองส่งท้ายปีท่ามกลางคลื่นความร้อน",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "heat",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "springnews",
-   "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42Q3pRbjRZeEU0cWhQY25iTlFubHRDSXlXcXV2X2tIMHNGMVgwUmhBR1dSellESU1VekotRXlsQmk5OEtkZnlCNHVWZDYwRlpGdy1UbmMzM3VrM1lrOTlFWkptdGd4b05sejM2Si1oQW56aXM?oc=5",
-   "time": "2026-12-28T10:36:00Z",
-   "location": null,
-   "id": "fd4dd4e63e85c342"
-  },
-  {
-   "title": "เลือกเครื่องฟอกอากาศ PM 2.5 ดูค่า CADR และไส้กรองยังไง",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "TrueID",
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mZ3R4V1Zyd2QyS1BTa3k4Y05JMExpcnkwME9sX1dlLWVoUlFsRkVualdMUDNMNnMxaXZVVDZWejY4Y1psSUFHZHI5RkQzMGFLVXlHYUpR?oc=5",
-   "time": "2026-12-28T09:45:53Z",
-   "location": null,
-   "id": "5d230e14e05bef7a"
-  },
-  {
    "title": "ปภ. เกาะติดไฟป่า-ฝุ่น PM2.5 พบจุดความร้อน37จว. เร่งคุมพื้นที่เสี่ยง เตรียมรับมือ 24 ชม.",
    "summary": "",
    "category": "news",
@@ -898,20 +853,6 @@
    "id": "9f631f548bb4b659"
   },
   {
-   "title": "เมื่อธรรมชาติไม่ต้องออกไปตามหา “สยามคูโบต้า-ชุมชนฮักหนองดู่” ลุยปลูกป่า 3,000 ต้น พลิกภัยแล้งสู่มรดกสีเขียวของชุมชนในโครงการ KUBOTA Forest For Life - เทคโนโลยีชาวบ้าน",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "ข่าวสด",
-   "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QekRFbzRpYzM4S2xrUldNSUl4UF9LM2xBRWhBRTNQblBYTUtQRUdhc3JWVzdVd3ExQ0xJcTFEejJxM2d2d2hETk4zeV90dFBtSG1kS2p4dzgxVHF5RzRhNmpBZmpGU0V1eUl2ZlpmMzFfZHlxZUppaDRR?oc=5",
-   "time": "2026-12-28T07:34:05Z",
-   "location": null,
-   "id": "977cb490788292c3"
-  },
-  {
    "title": "หมดยุคเตือนแค่ฝนตกหนัก แล้วบอกให้ชัดว่า ‘ประชาชนต้องทำอะไร’",
    "summary": "",
    "category": "news",
@@ -961,50 +902,11 @@
    "severity": "medium",
    "urgent": false,
    "official": false,
-   "source": "TNN Thailand",
-   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TVGNjWUhINFF1ZVpOd0loWm9KaTMzeW9JaDRENVhHa1JGYjlwYThJWDBhMFlzRGNZZlRib1lfRU4ycXpLbXhEUHBraktLUXZwVEhF?oc=5",
+   "source": "TrueID",
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJclBFTWZMelQ1S0ZYUi1VeEtTelhTSVFvc3VVbjl1LUppZ21JUWVfeGhCdHQ4OVhkV2thVERhczc2YnB4Ylo1Q2JwWkFiUHlhWGFyRmV3?oc=5",
    "time": "2026-12-28T04:30:00Z",
    "location": null,
-   "id": "7c14485740de2486"
-  },
-  {
-   "title": "คิดสั้น! ดร.พี่หมีซัดขุดเจ้าพระยา 2 ทิ้งน้ำจืดลงทะเล สวนวิกฤตภัยแล้ง!\n\nดร.ยุทธิยง ลิ้มเลิศวาที หรือ ดร.พี่หมี แสดงความเห็นถึงสถานการณ์น้ำของประเทศไทย หลังหลายพื้นที่เริ่มประสบปัญหาภัยแล้ง ซึ่งคาดว่าจะต่อเนื่องไปจนถึงเดือนเมษายน–พฤษภาคม พร้อมวิพากษ์แนวคิดของนักการเมืองที่มองว่าน้ำเป็นอุปสรรคต่อสังคม จนนำไปสู่แนวคิดขุดแม่น้ำเจ้าพระยา 2 เพื่อระบายน้ำจืดลงสู่ทะเล\n\nดร.พี่หมีมองว่า แนวคิดดังกล่าวเป็นการคิดระยะสั้น ขณะที่ประเทศไทยกำลังเผชิญความท้าทายด้านความมั่นคงทางน้ำ ทั้งปัญหาภัยแล้งและน้ำทะเลหนุน ซึ่งส่งผลกระทบต่อคุณภาพน้ำประปาของประชาชนในกรุงเทพมหานคร\n\nโดยระบุว่า จากการเฝ้าสังเกตแม่น้ำเจ้าพระยาบริเวณหน้าสถานีในช่วงสัปดาห์ที่ผ่านมา พบว่าน้ำกร่อยล้ำเลยสะพานพระราม 8 ขึ้นไปแล้ว พร้อมตั้งข้อสังเกตว่า อาจเป็นผลจากการเริ่มกักเก็บน้ำจืดทางตอนบนไว้ใช้ในภาคเกษตรกรรม\n\nนอกจากนี้ ในช่วงเดือนธันวาคมถึงเมษายนของหลายปีที่ผ่านมา น้ำประปาฝั่งพระนครมีรสกร่อยเป็นระยะ สะท้อนถึงความสำคัญของการบริหารจัดการและสำรองน้ำจืดให้เพียงพอในช่วงฤดูแล้ง\n\nข้อสังเกตของ ดร.พี่หมี สะท้อนความย้อนแย้งของแนวคิดบริหารจัดการน้ำ ท",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Facebook",
-   "source_url": "https://news.google.com/rss/articles/CBMi3wdBVV95cUxPQWV2WWhzV3FsOTY2dlVhbEdrbTh4TVNzckltS1duU2Z3Sk1Lamp5SGpud3RxSFYyUE8zQjRRNG5Tcmc2UkJpb1VobTM4cm9ZUWxoYzkwdFdQT3o4N0lYQTVFNk83azVWSE1wQ0dGTnJVcER5RTdXVjQwNEwyYjZ4ZXhaMGtuNmZLWmMtUGxRdFRxQ1hvdVBkM0NseXpJcmZ4cmNtXzMwcmpWSTJ4c01mNWwtbENrMG5XRmJpWWREMnhIYmo2OWlnQmZEOXpIQ0M0MEYtS3lCbTNUdFgwb1paWUN2dU5ZVWM0ZUhULUozT0VtYk1LanBVWjc4dlp0aWVXNnpfY0xOV0NkbE9zdUtTbGdLb3IyT1c3QkdxcVFwVk9EXzI2R01NaU52UVBxanBzNi1ndmNqdWE2blh0c1hoMGI2NmM1MHhnemY1SUhLUElXZzN6R0ZQVGdJcGNfVEo4TUtTdEwwcFRDS3BmR192cVBHX2thR1pTSGx6WFB6VmJ3ZDFhZ05HUEVuMWFIYWN4X3JibW9SU283M0VFT2VzRzZtT0JOQ1RfS2puYlV0dVVFMUJndzBGeHpUR3NLQndwYmVJQ0hta2YycUFtcXhGSmg2NHZnNkd4UDYxNUloXzFHUDhMQmhBTnAtUi1YQmJDVzByUVR2SGwtSUh0aUxnYzUycXE2Wkt4SmNfQjZrOXZad0dXS2xWXy11Vk4zd2VDbDVQbE9TclVtRHJrRklmVEtTQUwyQVlOdGZ3MXRtNW1wM0s5NGdqODR5UU1hbXJ6Zmtoam40UDlsaFhkWkpkbGp1SEY4dEl3Z0xQTmY3M1RWZFlNdkRZaHRvb0hoTVVrSnBEZmt1aE9qSkVYc29oX1pWSGpydGtmSVlLTXUyU1c3YWROQVFlamJlTk1laDlWblBfUDR0RUVEbVhRVXhiNTZrYWw0OWY2TU9IcDY3VV9lYjgzOGc2V25NVlg4TkR1NnBycXlGc1JPZHM2TnBDcU9rTnVBSHNZSEZMNi02S3hmRjhjQ2NPLW9zYzRKeHJXNC1zeXFtTlZjWUJsQzNESjdoT1Y0UTByQTN6c2dqam1ZUGhuOVlhR19ucWpsM1A2RTZJY1RmXy1ramt4cndmUkxGM0tiZ2JFM1NnbHEzMndJY0p3T0ktSXdQemJ5SFphSXVMZXEwTkpYX01WZWl4Z3pGTXNfb3hVUWtMcWNkdlVkS054S2s4UEFIUWZTRWQ2bXF0c215ZHlNYXJDcVJNV0V5ZlVzWmdRNlJtQkNPNDdVTDJIcE81cEpxN3p1ZERBNDBpUVlQR1Q2eXZicE5R?oc=5",
-   "time": "2026-12-28T04:00:09Z",
-   "location": null,
-   "id": "7186098b48e66395",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
-  },
-  {
-   "title": "คิดสั้น! ดร.พี่หมีซัดขุดเจ้าพระยา 2 ทิ้งน้ำจืดลงทะเล สวนวิกฤตภัยแล้ง!",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "drought",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "News1Live",
-   "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtYmtUdl9QUFhjQ3ZOcEpYc1ZkbTZub0d1cXRqZDdOODlBU2doVG12a29ZQUFkRHZtQzVFTDhvZXNPRWRUbG5vNGZFQlFEcGoyLWVaNg?oc=5",
-   "time": "2026-12-28T04:00:00Z",
-   "location": null,
-   "id": "2471902e40451ed2"
+   "id": "bb129004ecb490dc"
   },
   {
    "title": "ย้อนรอยปี 2569 ภัยพิบัติไม่เลือกฤดู จาก PM2.5 น้ำท่วม 58 จังหวัด สู่โศกนาฏกรรมใหญ่",
@@ -1097,6 +999,20 @@
    "id": "57b557a74abbc225"
   },
   {
+   "title": "สภาพอากาศวันนี้ 28 ธ.ค. วันนี้ทั่วไทยอากาศเย็นถึงหนาว ลมแรง อุณหภูมิลดลงอีก!",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "storm",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "The Bangkok Insight",
+   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10WVZrc1Z1UFhQTDZhT0xGNnlQeVJWNmk3RHhRUGhvSGxNQnhDT1p0cDhGanM0TG9tTFByMTlOMURMWnhUYktack80MmtNemFTcUhhOW0tRTBCOG1fZThSY2E5TGFoSDlUNWl2Vnk3OWNfaTE3RWxvZmV3Ny0?oc=5",
+   "time": "2026-12-28T00:27:44Z",
+   "location": null,
+   "id": "cda6e0d42dd575e9"
+  },
+  {
    "title": "เช้านี้ (28 ธ.ค.) คุณภาพอากาศ กทม. อยู่ในเกณฑ์ดี ค่าฝุ่น PM 2.5 ไม่เกินค่ามาตรฐาน",
    "summary": "",
    "category": "news",
@@ -1120,26 +1036,6 @@
      13.955
     ]
    }
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 3.5 ประเทศเมียนมา (Myanmar)",
-   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.แม่สะเรียง จ.แม่ฮ่องสอน ประมาณ 136 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17628",
-   "time": "2026-12-28T00:08:02Z",
-   "magnitude": 3.5,
-   "location": {
-    "name": "ประเทศเมียนมา (Myanmar)",
-    "lat": 18.378,
-    "lng": 96.661,
-    "precision": "epicentre"
-   },
-   "id": "249ed0f737d1fedf"
   }
  ]
 }
