@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "areas_source": "Royal Thai Survey Department via OCHA HDX COD-AB (CC BY-IGO 3.0)",
- "updated_at": "2027-01-02T17:06:33Z",
+ "updated_at": "2027-01-02T21:37:31Z",
  "hazard_types": [
   "flood",
   "flash_flood",
@@ -18,11 +18,11 @@
  "counts": {
   "flood": 7,
   "flash_flood": 5,
-  "storm": 10,
-  "landslide": 0,
-  "earthquake": 8,
+  "storm": 9,
+  "landslide": 1,
+  "earthquake": 9,
   "wildfire": 1,
-  "drought": 5,
+  "drought": 6,
   "pm25": 11,
   "heat": 1,
   "tsunami": 2,
@@ -72,6 +72,60 @@
    "id": "93631e7bd70bf1a2"
   },
   {
+   "title": "แผ่นดินไหว ขนาด 1.9 ประเทศเมียนมา (Myanmar)",
+   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.ปางมะผ้า จ.แม่ฮ่องสอน ประมาณ 62 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17658",
+   "time": "2027-01-02T18:49:52Z",
+   "magnitude": 1.9,
+   "location": {
+    "name": "ประเทศเมียนมา (Myanmar)",
+    "lat": 20.007,
+    "lng": 97.958,
+    "precision": "epicentre"
+   },
+   "id": "5f6df7cc1af39d7a"
+  },
+  {
+   "title": "แผ่นดินไหว ขนาด 3.6 ประเทศเวียดนาม (Vietnam)",
+   "summary": "ทางทิศตะวันออกเฉียงใต้ของ อ. โขงเจียม จ.อุบลราชธานี ประมาณ 221 กม.",
+   "category": "official",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": true,
+   "source": "กรมอุตุนิยมวิทยา",
+   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17659",
+   "time": "2027-01-02T18:36:30Z",
+   "magnitude": 3.6,
+   "location": {
+    "name": "ประเทศเวียดนาม (Vietnam)",
+    "lat": 14.978,
+    "lng": 107.523,
+    "precision": "epicentre"
+   },
+   "id": "225081306e187041"
+  },
+  {
+   "title": "กรุงเทพมหานครและปริมณฑล ค่าฝุ่นละออง PM 2.5 ยังปรับตัวสูงขึ้นเกินมาตรฐานต่อเนื่อง เนื่องจากสภาพอากาศปิดและจมตัว",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "pm25",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "NBT CONNEXT",
+   "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zYmUtRFJabEp2QkFaQzFjNzNBejYwb2hLNWRnUVVlSzNDMC1uSEZlOWNNcWRwSzBoQzVUYjNpaGZSZ0xkWmVnTHFhVnBVRzVtZ05GaFFKMEtNTW1WSDlvUWhHSEhkVjBkZlZ6ZA?oc=5",
+   "time": "2027-01-02T16:14:26Z",
+   "location": null,
+   "id": "7d66b92d77d245ae"
+  },
+  {
    "title": "สายเอเชีย ขาเข้ากรุงเทพฯ แน่นหนา รถชน 3 คัน ที่อยุธยา ท้ายแถวสะสมยาว 5 กม.",
    "summary": "",
    "category": "flooding",
@@ -110,6 +164,20 @@
    "time": "2027-01-02T15:00:01Z",
    "location": null,
    "id": "8c10489039bee027"
+  },
+  {
+   "title": "เนื่องจากปัญหาดินถล่มที่ยังแก้ไขไม่หมด การจราจรบนทางด่วนลาซอน-ฮัวเลียนจะถูกจำกัดจนถึงกลางปี ​​2027",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "landslide",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWFFQ3ZLWUZZeUZ5clh1aVNMY19Fb2lDNGtyT1JrWF96VGZzMDBMNmQtVmJxUjM0S3lSMDlvSHRVNWU4d0VtQy1YRnQxOG10SFJrcW9oeXhSOGNBOUViYVV1UDRUc2s5OEw1SEhoX3pkOEdPZFZZNlZYVmZRY2JUSldVXzlmR29RcW5FaExLUHZDb0x6c29EQURrdDdQbWhlWWxBdFlMVm90U2hu?oc=5",
+   "time": "2027-01-02T13:59:23Z",
+   "location": null,
+   "id": "f6e9ddccdd91c883"
   },
   {
    "title": "แผ่นดินไหว ขนาด 2.3 มณฑลยูนนาน, ประเทศจีน (Yunnan, China)",
@@ -367,26 +435,6 @@
    "id": "7c255441e40433e0"
   },
   {
-   "title": "แผ่นดินไหว ขนาด 1.9 ประเทศเมียนมา (Myanmar)",
-   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.ปางมะผ้า จ.แม่ฮ่องสอน ประมาณ 48 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17654",
-   "time": "2027-01-02T03:34:23Z",
-   "magnitude": 1.9,
-   "location": {
-    "name": "ประเทศเมียนมา (Myanmar)",
-    "lat": 19.916,
-    "lng": 98.051,
-    "precision": "epicentre"
-   },
-   "id": "b34a3927771def3d"
-  },
-  {
    "title": "กทม. เตือนฝุ่น PM2.5 เกินมาตรฐาน “ปทุมวัน” อ่วมสุด",
    "summary": "",
    "category": "news",
@@ -485,6 +533,20 @@
      13.955
     ]
    }
+  },
+  {
+   "title": "ในเดือนมกราคม ปี 2027 พื้นที่สูงตอนกลางและภาคใต้ของเวียดนามได้รับคำเตือนถึงภัยแล้งและการขาดแคลนน้ำที่เพิ่มขึ้น",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "drought",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "Vietnam.vn",
+   "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0ZsZl9oMkt2MnFtUmtFYWw2VVhMVWltSkJLdHN0eUdmeWNwSGREdmMtbHFkS1N2cUQ5UWdQdnNOSjlCT1I4YnRHd0FNZU5Wdm1ibFZqdnVVNVRRdXZOVWN1VkR4bzQtajdzQkQ2NWUyQzdDVi1zX1Q3Uk9pRm13a21NT1VhTnIxbHY5VE4tbDhReG1UUHFWcWZVS0s?oc=5",
+   "time": "2027-01-02T01:36:05Z",
+   "location": null,
+   "id": "1c3850b3d5ae7ea0"
   },
   {
    "title": "ฝุ่น PM 2.5 กรุงเทพฯ เช้านี้เกินมาตรฐานทุกพื้นที่ เริ่มมีผลกระทบต่อสุขภาพ",
@@ -636,6 +698,20 @@
    "id": "3133d64613942612"
   },
   {
+   "title": "ลิซ่า - เตนล์ - แบมแบม - มินนี่ นำทีมไอดอล K-POP ให้กำลังใจคนไทย หลังแผ่นดินไหว รูปที่ 17",
+   "summary": "",
+   "category": "news",
+   "hazard_type": "earthquake",
+   "severity": "medium",
+   "urgent": false,
+   "official": false,
+   "source": "kapook.com",
+   "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBVGRYU1FQQVpTZW11aFZTc2hGay1TdHNNTnBVZm13c3BLLXMyR0VRMURCRFZFRzMtV3k1TncwY1dSUFpTTnJRWTloNkNUQnFYcWNWMDRLUnlkTHM?oc=5",
+   "time": "2027-01-01T21:47:41Z",
+   "location": null,
+   "id": "85660021f8b7e476"
+  },
+  {
    "title": "ดินไหว 6.1 นอกชายฝั่งชวาตะวันออก สะเทือนถึงยกยาการ์ตา-โล่งใจไร้เตือนสึนามิ | Khaosod",
    "summary": "",
    "category": "news",
@@ -708,26 +784,6 @@
    },
    "incident_id": "fr_news_a3604bed3446fd71faaa",
    "id": "a3604bed3446fd71"
-  },
-  {
-   "title": "แผ่นดินไหว ขนาด 2.2 ประเทศเมียนมา (Myanmar)",
-   "summary": "ทางทิศตะวันตกเฉียงเหนือของ อ.ปางมะผ้า จ.แม่ฮ่องสอน ประมาณ 66 กม.",
-   "category": "official",
-   "hazard_type": "earthquake",
-   "severity": "medium",
-   "urgent": false,
-   "official": true,
-   "source": "กรมอุตุนิยมวิทยา",
-   "source_url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17649",
-   "time": "2027-01-01T15:12:59Z",
-   "magnitude": 2.2,
-   "location": {
-    "name": "ประเทศเมียนมา (Myanmar)",
-    "lat": 20.051,
-    "lng": 97.95,
-    "precision": "epicentre"
-   },
-   "id": "834b246c9cd360fd"
   },
   {
    "title": "ญี่ปุ่นเตือนหิมะตกหนักสุดสัปดาห์นี้ ฮอกไกโดเสี่ยงพายุหิมะ | Workpoint News Daily | 1 ม.ค. 70",
@@ -873,31 +929,6 @@
    "id": "ac42c87bee56f5a5"
   },
   {
-   "title": "ฝุ่น PM 2.5 พุ่ง กทม.เกินมาตรฐานทุกพื้นที่ ระดับสีแดงมีผลกระทบต่อสุขภาพ 8 พื้นที่",
-   "summary": "",
-   "category": "news",
-   "hazard_type": "pm25",
-   "severity": "medium",
-   "urgent": false,
-   "official": false,
-   "source": "Thai PBS",
-   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ocWR2dmZoNUl3bC1lNEt5X2FLOGZSeDk1bDBBVjhwM3Q2NmxCc2pseHdTaGJMRHBXb3FVLTNKczFNZ1h5SGE1djBnRFJLMzk0RURVdmpfamk?oc=5",
-   "time": "2027-01-01T01:31:31Z",
-   "location": null,
-   "id": "4be7aaaa167c3ea6",
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   }
-  },
-  {
    "title": "ประมวลภาพวิกฤต น้ำท่วมสตูล น้ำท่วมหนักสุดในรอบ 50 ปี รูปที่ 9",
    "summary": "",
    "category": "flooding",
@@ -922,32 +953,6 @@
    },
    "incident_id": "fr_news_6a8e8a133dba8db0dde8",
    "id": "6a8e8a133dba8db0"
-  },
-  {
-   "title": "โพสต์ทั้งหมด | ทุลักทุเล การเดินเย็นนี้! พหลฯ-ม.กรุงเทพ-รังสิตภิรมย์ จากฝนตกหนัก น้ำท่วมขัง",
-   "summary": "",
-   "category": "flooding",
-   "hazard_type": "storm",
-   "severity": "low",
-   "urgent": false,
-   "official": false,
-   "source": "LINE TODAY",
-   "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40UXZKYnlNWDA0a05HdkIyOWpGTE5QYUZ4NS01UXhFNFE0dEVmelBWcGJkWFZRcVM0UWhfVU9BQkJXSkVuZGNaZTFxaTZCb0ZpYnQ0MThQc09rbUFZNkhxTGR3VGM?oc=5",
-   "time": "2026-12-31T18:54:51Z",
-   "location": null,
-   "area": {
-    "code": "TH10",
-    "level": "province",
-    "name": "กรุงเทพมหานคร",
-    "bbox": [
-     100.328,
-     13.493,
-     100.939,
-     13.955
-    ]
-   },
-   "incident_id": "fr_news_949bebef0441fc08f866",
-   "id": "949bebef0441fc08"
   }
  ]
 }
